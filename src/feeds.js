@@ -25,6 +25,5 @@ export async function loadFeed(url) {
   );
   return entries
     .filter(({ link }) => /^https?:\/\//.test(link)) // feeds are untrusted: no javascript: links
-    .sort((a, b) => b.published.localeCompare(a.published))
-    .slice(0, 40);
+    .sort((a, b) => b.published.localeCompare(a.published));
 }

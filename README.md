@@ -10,11 +10,16 @@ Add a line to `feeds.json` (the "Add a feed" link on the site opens it) and comm
 "Column name": "https://example.com/rss.xml"
 ```
 
+## Old articles
+
+Each update saves new articles to the `archive` branch, one file per month, so they stay available in the month filter after leaving the feed. Articles are kept per feed URL: changing a feed's URL starts a new history. Deleting the branch deletes the archive and stops updates.
+
 ## Publish
 
 1. Push to a **public** GitHub repository, on the `master` branch.
-2. In Settings → Pages, set Source to **GitHub Actions**.
-3. In the Actions tab, run "Refresh and deploy".
+2. Create an `archive` branch. It can be empty.
+3. In Settings → Pages, set Source to **GitHub Actions**.
+4. In the Actions tab, run "Refresh and deploy".
 
 GitHub pauses scheduled Actions after 60 days without a commit. Re-enable it from the Actions tab.
 

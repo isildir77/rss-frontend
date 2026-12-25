@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # to save old articles on the archive branch
   pages: write
   id-token: write
 
@@ -25,6 +25,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: archive
+          path: archive
       - uses: actions/setup-node@v7
         with:
           node-version: 26
@@ -34,6 +38,15 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npx astro build --site "${{ steps.pages.outputs.origin }}" --base "${{ steps.pages.outputs.base_path }}"
+      - name: Save new articles to the archive branch
+        working-directory: archive
+        run: |
+          git add .
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Save new articles'
+          git push
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

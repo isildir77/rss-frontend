@@ -1,0 +1,10 @@
+---
+import Article from '../../Article.astro';
+import { columns } from '../../columns.js';
+
+export const partial = true;
+export const getStaticPaths = () =>
+  columns.flatMap(({ months }, feed) => months.map(({ month, articles }) => ({ params: { feed: String(feed), month }, props: { articles } })));
+---
+
+{Astro.props.articles.map((article) => <Article {...article} />)}

@@ -1,21 +1,7 @@
 ---
 import '@fontsource-variable/newsreader';
-import feeds from '../../feeds.json';
-import { loadFeed } from '../feeds.js';
-
-const columns = await Promise.all(
-  Object.entries(feeds).map(async ([name, url]) => {
-    try {
-      return { name, articles: await loadFeed(url) };
-    } catch (error) {
-      console.warn(`${name}: ${error.message}`);
-      return { name };
-    }
-  }),
-);
-
-// A failed build leaves the last published page online, which beats publishing an empty one.
-if (!columns.some((column) => column.articles)) throw new Error('No feed could be loaded');
+import Article from '../Article.astro';
+import { columns } from '../columns.js';
 
 const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
 ---
@@ -39,38 +25,50 @@ const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
       <button type="button">Light / dark</button>
     </header>
     <main>
-      {columns.map(({ name, articles }) => (
+      {columns.map(({ name, articles, months }, feed) => (
         <section aria-label={name}>
-          <div>
+          <div class="top">
             <h2>{name}</h2>
-            {articles && <select aria-label={`Filter ${name} by month`} autocomplete="off"><option value="">All dates</option></select>}
+            {months.length > 0 && (
+              <select aria-label={`Filter ${name} by month`} autocomplete="off">
+                <option value="">Latest</option>
+                {months.map(({ month }) => <option value={`${feed}/${month}/`}>{month}</option>)}
+              </select>
+            )}
           </div>
-          {!articles && <p>This feed couldn’t be loaded. It will be tried again at the next update.</p>}
-          {articles?.map(({ title, link, image, description, published, tags }) => (
-            <article>
-              {image && <img src={image} alt="" loading="lazy" onerror="this.remove()" />}
-              <h3><a href={link}>{title}</a></h3>
-              <p>{description}</p>
-              {tags.length > 0 && <ul aria-label="Tags">{tags.map((tag) => <li>{tag}</li>)}</ul>}
-              {published && <time datetime={published}>{new Date(published).toUTCString()}</time>}
-            </article>
-          ))}
+          <div class="articles">
+            {!articles && <p>This feed couldn’t be loaded. It will be tried again at the next update.</p>}
+            {articles?.slice(0, 40).map((article) => <Article {...article} />)}
+          </div>
         </section>
       ))}
     </main>
     <script is:inline>
-      for (const time of document.querySelectorAll('time')) {
-        time.textContent = new Date(time.dateTime).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
-      }
+      const showLocalTimes = (root) => {
+        for (const time of root.querySelectorAll('time')) {
+          time.textContent = new Date(time.dateTime).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+        }
+      };
+      showLocalTimes(document);
 
       for (const select of document.querySelectorAll('select')) {
-        const articles = [...select.closest('section').querySelectorAll('article')];
-        const months = articles.map((article) => {
-          const time = article.querySelector('time');
-          return time && new Date(time.dateTime).toLocaleDateString([], { month: 'long', year: 'numeric' });
-        });
-        for (const month of new Set(months)) if (month) select.add(new Option(month));
-        select.onchange = () => articles.forEach((article, i) => { article.hidden = select.value && months[i] !== select.value; });
+        const section = select.closest('section');
+        const list = section.querySelector('.articles');
+        const latest = [...list.children];
+        for (const option of [...select.options].slice(1)) {
+          option.text = new Date(`${option.text}-15`).toLocaleDateString([], { month: 'long', year: 'numeric' });
+        }
+        select.onchange = async () => {
+          const { value } = select;
+          const response = value && (await fetch(value).catch(() => ({ ok: false })));
+          const html = response.ok && (await response.text());
+          if (select.value !== value) return; // another month was picked while this one loaded
+          if (!value) list.replaceChildren(...latest);
+          else if (response.ok) list.innerHTML = html;
+          else list.textContent = 'This month couldn’t be loaded. Reload the page and try again.';
+          showLocalTimes(list);
+          section.scrollTop = 0;
+        };
       }
 
       document.querySelector('button').onclick = () => {
@@ -82,7 +80,7 @@ const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
   </body>
 </html>
 
-<style>
+<style is:global>
   :root {
     color-scheme: light dark;
     --page: light-dark(#faf6ec, #1c1916);
@@ -123,7 +121,7 @@ const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
   }
   section { overflow-y: auto; padding: 0 1.25rem; scrollbar-width: thin; scrollbar-color: light-dark(#d8cdb5, #4a4338) transparent; }
   section + section { border-left: 1px solid var(--line); }
-  section div { position: sticky; top: 0; padding: 1rem 0 0.75rem; background: var(--page); }
+  .top { position: sticky; top: 0; padding: 1rem 0 0.75rem; background: var(--page); }
   h2 { margin-bottom: 0.35rem; font-size: 1.15rem; font-weight: 600; }
   article { padding-bottom: 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
   img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; margin-bottom: 0.6rem; background: var(--line); }

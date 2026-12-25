@@ -1,0 +1,11 @@
+---
+const { title, link, image, description, published, tags } = Astro.props;
+---
+
+<article>
+  {image && <img src={image} alt="" loading="lazy" onerror="this.remove()" />}
+  <h3><a href={link}>{title}</a></h3>
+  <p>{description}</p>
+  {tags.length > 0 && <ul aria-label="Tags">{tags.map((tag) => <li>{tag}</li>)}</ul>}
+  {published && <time datetime={published}>{new Date(published).toUTCString()}</time>}
+</article>
