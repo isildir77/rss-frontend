@@ -43,7 +43,7 @@ const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
         <section aria-label={name}>
           <div>
             <h2>{name}</h2>
-            {articles && <select aria-label={`Filter ${name} by date`} autocomplete="off"><option value="">All dates</option></select>}
+            {articles && <select aria-label={`Filter ${name} by month`} autocomplete="off"><option value="">All dates</option></select>}
           </div>
           {!articles && <p>This feed couldn’t be loaded. It will be tried again at the next update.</p>}
           {articles?.map(({ title, link, image, description, published, tags }) => (
@@ -65,12 +65,12 @@ const { GITHUB_REPOSITORY, GITHUB_REF_NAME } = process.env;
 
       for (const select of document.querySelectorAll('select')) {
         const articles = [...select.closest('section').querySelectorAll('article')];
-        const days = articles.map((article) => {
+        const months = articles.map((article) => {
           const time = article.querySelector('time');
-          return time && new Date(time.dateTime).toLocaleDateString([], { dateStyle: 'medium' });
+          return time && new Date(time.dateTime).toLocaleDateString([], { month: 'long', year: 'numeric' });
         });
-        for (const day of new Set(days)) if (day) select.add(new Option(day));
-        select.onchange = () => articles.forEach((article, i) => { article.hidden = select.value && days[i] !== select.value; });
+        for (const month of new Set(months)) if (month) select.add(new Option(month));
+        select.onchange = () => articles.forEach((article, i) => { article.hidden = select.value && months[i] !== select.value; });
       }
 
       document.querySelector('button').onclick = () => {
