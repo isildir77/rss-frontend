@@ -1,5 +1,6 @@
 {
   "Financial Times": "https://www.ft.com/rss/home",
   "The Economist": "https://www.economist.com/latest/rss.xml",
-  "The New York Times": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+  "The New York Times": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+  "The Guardian - INTL": "https://www.theguardian.com/international/rss"
 }
