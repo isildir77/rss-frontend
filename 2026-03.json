@@ -1,0 +1,17 @@
+{
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html",
+   "title": "A New Jersey Teen Finds Treasure, and More, in Abandoned Storage Units",
+   "link": "https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html",
+   "published": "2026-03-31T20:19:37.000Z",
+   "description": "Michael Haskell, 17, set out to make some money from his locker dives. He ended up learning about life.",
+   "image": "https://static01.nyt.com/images/2026/04/02/multimedia/ST-STORAGE-TEEN-stills-01-gjfl/ST-STORAGE-TEEN-stills-01-gjfl-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "Storage",
+    "Art",
+    "Antiques"
+   ]
+  }
+ ]
+}
