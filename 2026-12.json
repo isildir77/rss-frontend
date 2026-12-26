@@ -156,6 +156,26 @@
  ],
  "https://www.economist.com/latest/rss.xml": [
   {
+   "id": "6b13c091-e752-4be4-9f8f-98b21edbcad7",
+   "title": "Donald Trump thinks Greenland is American now",
+   "link": "https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now",
+   "published": "2026-12-26T16:43:35.000Z",
+   "description": "A year on, the episode has damaged America’s credibility",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "19097572-17d0-4962-b85f-c87181d133f7",
+   "title": "Kenya joins a burgeoning club of African oil producers",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
+   "published": "2026-12-26T16:37:33.000Z",
+   "description": "The move could help its economy in the long term",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
+  {
    "id": "32e4395d-5c61-42b2-ab08-f1f42b6c1782",
    "title": "The billable hour’s days are numbered",
    "link": "https://www.economist.com/by-invitation/2026/12/26/the-billable-hours-days-are-numbered",
@@ -3173,15 +3193,41 @@
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
    "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "published": "2026-12-26T15:37:45.000Z",
-   "description": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+   "published": "2026-12-26T20:26:42.000Z",
+   "description": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
    "tags": [
     "Israel",
     "Netanyahu, Benjamin",
     "Eisenkot, Gadi"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+   "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
+   "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+   "published": "2026-12-26T20:07:48.000Z",
+   "description": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
+   "tags": [
+    "Actors and Actresses",
+    "Television",
+    "Content Type: Personal Profile"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "published": "2026-12-26T17:51:00.000Z",
+   "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+   "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Russian Invasion of Ukraine (2022)",
+    "Missiles and Missile Defense Systems",
+    "Defense and Military Forces"
    ]
   },
   {
@@ -3232,21 +3278,8 @@
    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
    "tags": [
     "Russian Invasion of Ukraine (2022)",
-    "Deaths (Fatalities)",
-    "Mediazona (Web Site)"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "published": "2026-12-26T13:11:02.000Z",
-   "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-   "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
-   "tags": [
-    "Russian Invasion of Ukraine (2022)",
-    "Missiles and Missile Defense Systems",
-    "Defense and Military Forces"
+    "Defense and Military Forces",
+    "Deaths (Fatalities)"
    ]
   },
   {
@@ -3276,6 +3309,19 @@
    ]
   },
   {
+   "id": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
+   "title": "Fixing American Education, One Child at a Time",
+   "link": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
+   "published": "2026-12-26T12:00:12.000Z",
+   "description": "If you want to help struggling kids bewildered by math, here’s your chance.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26kristof-zgmt/26kristof-zgmt-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "Innovation",
+    "Tutors and Tutoring",
+    "Philanthropy"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
    "title": "What I Hate Most About A.I.",
    "link": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
@@ -3302,16 +3348,16 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-   "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
-   "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-   "published": "2026-12-26T10:00:58.000Z",
-   "description": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
+   "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
+   "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
+   "link": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
+   "published": "2026-12-26T10:01:45.000Z",
+   "description": "The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg",
    "tags": [
-    "Actors and Actresses",
-    "Television",
-    "Content Type: Personal Profile"
+    "Volcanoes",
+    "Travel and Vacations",
+    "National Parks, Monuments and Seashores"
    ]
   },
   {
@@ -3551,6 +3597,123 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+   "title": "Newcastle United v Manchester City: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+   "published": "2026-12-26T20:40:45.000Z",
+   "description": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park⚽️ Live scores | Table | Top scorers | Email Tom hereThe players are out …Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [D...",
+   "image": "https://i.guim.co.uk/img/media/c2e9a7f5618cc43c1a6bc376d341ff6de5c8e481/266_0_2580_2063/master/2580.jpg?width=140&quality=85&auto=format&fit=max&s=ab4eec029b8752e8b9295835e29e1bf5",
+   "tags": [
+    "Premier League",
+    "Newcastle United",
+    "Manchester City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+   "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+   "published": "2026-12-26T20:00:30.000Z",
+   "description": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great ideaThere has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won the...",
+   "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&quality=85&auto=format&fit=max&s=177ff0fb831e5b13c5b25bd2200be4e1",
+   "tags": [
+    "Football",
+    "Premier League",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+   "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+   "link": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+   "published": "2026-12-26T19:41:09.000Z",
+   "description": "Hull ain’t a bad place to be, though visitors beware – Liverpool became the latest to depart east Yorkshire without a Premier League win. They will rue chances missed, Alexis Mac Allister’s header the only conversion of a series of opportunities befo...",
+   "image": "https://i.guim.co.uk/img/media/1f860a865932f1850fb730322f9e85f69c28cdfa/309_118_1522_1218/master/1522.jpg?width=140&quality=85&auto=format&fit=max&s=2dcc7c9014e86129619ed3d0fab69622",
+   "tags": [
+    "Premier League",
+    "Hull City",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+   "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+   "published": "2026-12-26T17:24:42.000Z",
+   "description": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Je...",
+   "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce",
+   "tags": [
+    "Democrats",
+    "Jeffrey Epstein",
+    "US Congress"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+   "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+   "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+   "published": "2026-12-26T17:13:45.000Z",
+   "description": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turn...",
+   "image": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=140&quality=85&auto=format&fit=max&s=4b5e86343646351e7559157de2ef8873",
+   "tags": [
+    "Premier League",
+    "Fulham",
+    "Brighton & Hove Albion"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+   "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+   "link": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+   "published": "2026-12-26T17:11:51.000Z",
+   "description": "David Moyes might have expected chants of “sacked in the morning” from unforgiving Sunderland fans, having overseen their club’s relegation from the Premier League in 2017. He would not have expected some Everton supporters to join in, but that was t...",
+   "image": "https://i.guim.co.uk/img/media/66f76cdea231c45e6dd9af11a752dc7c206f640f/302_0_4350_3480/master/4350.jpg?width=140&quality=85&auto=format&fit=max&s=2a4eeffaef01ba7fef5fa1af5c0eebff",
+   "tags": [
+    "Premier League",
+    "Everton",
+    "Sunderland"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+   "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+   "link": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+   "published": "2026-12-26T17:11:09.000Z",
+   "description": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Totte...",
+   "image": "https://i.guim.co.uk/img/media/4a4231367a2d50f34e2029cd53cb5c0a268cd7c4/118_0_1570_1256/master/1570.jpg?width=140&quality=85&auto=format&fit=max&s=31ed01d2a2cad1d1ad9036678966173a",
+   "tags": [
+    "Premier League",
+    "Tottenham Hotspur",
+    "Bournemouth"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+   "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+   "link": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+   "published": "2026-12-26T17:04:46.000Z",
+   "description": "Root taken to hospital but returns after given all-clear‘He was in a bit of pain. He did ice his arm’Ground staff at Centurion’s SuperSport Park are to remove the metal stakes holding down the boundary after Joe Root fell on one, injuring a shoulder,...",
+   "image": "https://i.guim.co.uk/img/media/b5ce9e8908b037d930184e4b0207d7207556d6ec/28_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=38a70453f0e491d0a1505912e4524ae2",
+   "tags": [
+    "England in South Africa 2026-27",
+    "England cricket team",
+    "South Africa cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+   "published": "2026-12-26T16:44:55.000Z",
+   "description": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attendersAnimal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting, as thousan...",
+   "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=140&quality=85&auto=format&fit=max&s=fb83c6ec6e2564018a13dbe36d83ab0e",
+   "tags": [
+    "Hunting",
+    "UK news",
+    "Animals"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
    "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
    "link": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
@@ -3594,7 +3757,7 @@
    "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
    "link": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
    "published": "2026-12-26T15:53:43.000Z",
-   "description": "Robinson sets tone as hosts are dismissed cheaplyProteas captain hits 84 before innings subsidesFor much of the day a meaty fog plumed from the chimney of the burger restaurant that sits yards from Centurion’s boundary rope and drifted beefily across...",
+   "description": "Robinson sets tone as hosts are dismissed cheaplyProteas captain hits 84 before innings subsidesFor much of the day a meaty fog plumed from the chimney of the burger restaurant that sits just yards from Centurion’s boundary rope and drifted beefily a...",
    "image": "https://i.guim.co.uk/img/media/66c6f5b641a32490815035df5a0e1c8ebbf33287/0_0_4906_3925/master/4906.jpg?width=140&quality=85&auto=format&fit=max&s=6ff808b3d3b4ecca2a8b4c7ca18252b7",
    "tags": [
     "England in South Africa 2026-27",
@@ -3698,7 +3861,7 @@
    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
    "link": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
    "published": "2026-12-26T14:49:08.000Z",
-   "description": "Managers and sporting directors spend days fine-tuning plans to facilitate the kind of admirable rebuild Aston Villa have undergone this season. It does not just happen by accident, and it is why the future king is not alone among Villa supporters in...",
+   "description": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters ...",
    "image": "https://i.guim.co.uk/img/media/3c1015cf244b33e9798706273eb8eb5639ddbe7f/565_0_3150_2520/master/3150.jpg?width=140&quality=85&auto=format&fit=max&s=12b896a6b329cbd16a9767f101c31c8a",
    "tags": [
     "Premier League",
