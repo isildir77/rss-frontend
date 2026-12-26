@@ -1,6 +1,69 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "published": "2026-12-26T09:33:47.000Z",
+   "description": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "9e6def1b-13f7-42bb-899a-a4dd7c20beda",
+   "title": "China on course for $300bn tax record after crackdown on wealthy",
+   "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20.000Z",
+   "description": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34d2e9ed-1632-4b01-943a-9076308513bf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+   "title": "Stop checking your phone and embrace Twixtmas",
+   "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+   "published": "2026-12-26T05:00:20.000Z",
+   "description": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F205d3f69-4ced-48b2-9b14-9b8276ab9d14.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "3e47a7c6-3589-4a17-94bb-ffaef8096e51",
+   "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+   "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20.000Z",
+   "description": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c77b516-7133-4f13-a4fb-a82104f1b9f8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "ea3b5169-6bbb-448d-a143-76088743c921",
+   "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+   "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20.000Z",
+   "description": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fce50715b-6b9e-4120-8b04-213fc46b3213.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "0a46674e-284c-41e4-8e62-940ac12d5900",
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10.000Z",
+   "description": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f201f80-eb2f-41d8-a42a-338ca152fa6b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "39e2236b-b402-4c71-9476-c1bde3c6e13c",
+   "title": "Luxury yachts prove no safe harbour from cyber attack",
+   "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10.000Z",
+   "description": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9ccaef0c-c885-4851-af15-8da8da26f0bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "c490e10a-9e34-400b-9f79-5254abefd263",
    "title": "The wild year in the world’s hottest stock market",
    "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
@@ -83,6 +146,16 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "cc4ef590-5968-448b-9be5-bc319d8250c7",
+   "title": "Behind the scenes in 2026",
+   "link": "https://www.economist.com/incoming/2026/12/26/behind-the-scenes-in-2026",
+   "published": "2026-12-26T09:43:56.000Z",
+   "description": "A year of The Weekend Intelligence",
+   "tags": [
+    "Incoming"
+   ]
+  },
   {
    "id": "d8cf0b32-357f-4a3d-8682-bf3433e82c6b",
    "title": "How fast do you lose fitness?",
@@ -3060,6 +3133,32 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "title": "Photos: Christmas Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "published": "2026-12-26T08:04:20.000Z",
+   "description": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
+   "tags": [
+    "Christmas",
+    "United States",
+    "Africa"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+   "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+   "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+   "published": "2026-12-26T04:12:17.000Z",
+   "description": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Law and Legislation",
+    "Christmas"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
    "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
@@ -3070,19 +3169,6 @@
     "Russian Invasion of Ukraine (2022)",
     "Missiles and Missile Defense Systems",
     "Defense and Military Forces"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-   "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-   "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-   "published": "2026-12-26T01:21:41.000Z",
-   "description": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
-   "tags": [
-    "United States Politics and Government",
-    "Law and Legislation",
-    "Christmas"
    ]
   },
   {
@@ -3109,19 +3195,6 @@
     "Capitalism (Theory and Philosophy)",
     "Income Inequality",
     "Generation Z"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "published": "2026-12-25T22:14:02.000Z",
-   "description": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
-   "tags": [
-    "Christmas",
-    "United States",
-    "Africa"
    ]
   },
   {
@@ -3270,6 +3343,521 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+   "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+   "published": "2026-12-26T10:15:35.000Z",
+   "description": "⚽️ Aston Villa v Leeds kicks off top-flight programme⚽️ Live scores | Premier League table | Top scorers | Mail usThe January transfer window is just days away now and United are one of the teams expected to do significant business. It could be make or...",
+   "image": "https://i.guim.co.uk/img/media/cf56e18a295bba6ae81fa25f87d8845c6aef4c32/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=aa50d446c7edea4b88468096c588a460",
+   "tags": [
+    "Football",
+    "Sport",
+    "Premier League"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+   "title": "South Africa v England: second men’s cricket Test, day one – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+   "published": "2026-12-26T10:11:54.000Z",
+   "description": "Over-by-over updates from Centurion, 8am (GMT) start Marco Jansen: ‘People ask if I play basketball’ | Email James here4th over: South Africa 18-1 (Ackerman 12, Bedingham 6) Ackerman counterpunches two fours for the Proteas! Atkinson is pinged throug...",
+   "image": "https://i.guim.co.uk/img/media/87c7bac49db0799d9c0756f79009d03c3a6a9f92/163_0_3582_2867/master/3582.jpg?width=140&quality=85&auto=format&fit=max&s=e0e722636d4b0a35882f6289007bf81a",
+   "tags": [
+    "England in South Africa 2026-27",
+    "Cricket",
+    "England cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+   "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
+   "link": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+   "published": "2026-12-26T10:00:20.000Z",
+   "description": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourismAt dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa River, expecting the familiar safari ritual of dusty...",
+   "image": "https://i.guim.co.uk/img/media/3c3c21b0a1a74d651da61abaef3fec098d521d67/0_1667_3811_3049/master/3811.jpg?width=140&quality=85&auto=format&fit=max&s=309011484f611eeb97233eef487cb4b1",
+   "tags": [
+    "Global development",
+    "Conservation and indigenous people",
+    "Conservation"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+   "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+   "published": "2026-12-26T10:00:19.000Z",
+   "description": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollutionIt is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night ...",
+   "image": "https://i.guim.co.uk/img/media/9b718466b35c840a1ea8831fc51d370db335ec37/0_170_5184_4146/master/5184.jpg?width=140&quality=85&auto=format&fit=max&s=4d23880cd03080d592025c7cb14bbcdb",
+   "tags": [
+    "Scotland",
+    "Astronomy",
+    "Space"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "title": "China hopes boosting childcare will address looming demographic crisis",
+   "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "published": "2026-12-26T10:00:18.000Z",
+   "description": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling ...",
+   "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c",
+   "tags": [
+    "China",
+    "Population",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/edmund-de-waal-author-potter-latest-book-how-to-begin",
+   "title": "Edmund de Waal: ‘I built my own kiln and was firing it with propane gas. There was an explosion. I survived’",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/edmund-de-waal-author-potter-latest-book-how-to-begin",
+   "published": "2026-12-26T10:00:18.000Z",
+   "description": "The author and potter on his paralysing fear of technology, harsh words from a bank manager, and his dog’s 4am wake-up callsBorn in Nottingham, Edmund de Waal, 62, became a potter’s apprentice and then studied English literature at the University of ...",
+   "image": "https://i.guim.co.uk/img/media/f3b666533eebbe73be7fff468416c6c3317e51d7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=63f4f0bb769810f72398bd6b083d6063",
+   "tags": [
+    "Life and style",
+    "Edmund de Waal",
+    "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+   "title": "The big books quiz of 2026",
+   "link": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+   "published": "2026-12-26T09:00:18.000Z",
+   "description": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/17fa0fa75df61b4c3aaa1179471a26a5cfdfa2ce/0_57_3484_2787/master/3484.png?width=140&quality=85&auto=format&fit=max&s=ea455332b431f5e8c44fc29351017e80",
+   "tags": [
+    "Fiction",
+    "Books",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+   "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+   "published": "2026-12-26T09:00:17.000Z",
+   "description": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubsUnregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccoun...",
+   "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&quality=85&auto=format&fit=max&s=090971c2f0a79223a28579d82c15ca47",
+   "tags": [
+    "Gambling",
+    "Premier League",
+    "Business"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+   "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+   "link": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+   "published": "2026-12-26T09:00:17.000Z",
+   "description": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=140&quality=85&auto=format&fit=max&s=631678ebe35cf76dbccb8e23e512fa23",
+   "tags": [
+    "Film",
+    "Television",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+   "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+   "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+   "published": "2026-12-26T08:16:12.000Z",
+   "description": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer termTen days before Christmas in Westminster, the UK’s rough sleeping capital, ...",
+   "image": "https://i.guim.co.uk/img/media/44dad67b435a85f09343ab528f0ad3d514ec8cb8/454_0_4535_3628/master/4535.jpg?width=140&quality=85&auto=format&fit=max&s=1b235bbab3d5722ceeb7ffb98eff328b",
+   "tags": [
+    "Homelessness",
+    "London",
+    "Andy Burnham"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+   "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+   "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+   "published": "2026-12-26T08:08:26.000Z",
+   "description": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as artIn the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in T...",
+   "image": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=140&quality=85&auto=format&fit=max&s=cb63c1be619c5f774a878379c99ef5bb",
+   "tags": [
+    "Italy",
+    "Wine",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "published": "2026-12-26T08:08:11.000Z",
+   "description": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology  Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and unite...",
+   "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Technology",
+    "Computing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+   "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+   "published": "2026-12-26T08:01:16.000Z",
+   "description": "Mushroom trips! Foot fetishes! Season two of this remarkable detective show is full of oddball characters and moments of tender beauty. It deserves to be hugeThere is a very solid argument for calling Sterlin Harjo the most underappreciated showrunne...",
+   "image": "https://i.guim.co.uk/img/media/55a1d4189ec85eef845519dacde4a8ab28abe005/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=3f4e603628f23493d5ec63ac6f92384b",
+   "tags": [
+    "Television",
+    "Culture",
+    "Television & radio"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+   "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+   "published": "2026-12-26T08:01:16.000Z",
+   "description": "This documentary about the King’s (formerly Prince’s) trust is a total tear-jerker – and the interactions between Elba and the royal are hugely telegenicI hope you’ve finished drying your eyes and blowing your nose after the unexpected tear-jerker th...",
+   "image": "https://i.guim.co.uk/img/media/6ed72ce57050296cc9989b79a90a977100103d47/615_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=9ec6cef10ce2004e212ab5c551b1f4d6",
+   "tags": [
+    "Television & radio",
+    "Culture",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+   "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
+   "link": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+   "published": "2026-12-26T08:00:18.000Z",
+   "description": "In this week’s newsletter: We had our say last week. Now, it’s over to you to reveal what’s rocked your cultural worlds over the past 12 months• Don’t get The Guide delivered to your inbox? Sign up hereMerry Christmas! I hope you got the remote contr...",
+   "image": "https://i.guim.co.uk/img/media/0a6d2e7298f70cdc3d6b553663d6734365c304eb/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=66ea69eb0367d5edb4405504385fe0db",
+   "tags": [
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "published": "2026-12-26T08:00:17.000Z",
+   "description": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the CaribbeanDonate to the charity appeal hereJust yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Mel...",
+   "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
+   "tags": [
+    "Hurricane Melissa",
+    "World news",
+    "Climate crisis"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "published": "2026-12-26T08:00:16.000Z",
+   "description": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions ...",
+   "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
+   "tags": [
+    "Global economy",
+    "Economics",
+    "Business"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+   "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+   "published": "2026-12-26T08:00:16.000Z",
+   "description": "When the Big Brother presenter was called ‘aggressive’ by Mariella Frostrup on the reality show, it ignited a national conversation about the prejudice black women face. But what was her experience of it – and are they really pals now?“Look at my nec...",
+   "image": "https://i.guim.co.uk/img/media/6abc946b050e640878affe28e774dfcd8cd7ade5/0_849_3508_2806/master/3508.jpg?width=140&quality=85&auto=format&fit=max&s=51d93dbf96de44f7f65f4dedde9779e9",
+   "tags": [
+    "I'm a Celebrity ...",
+    "Reality TV",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+   "title": "Year in wildlife – in pictures",
+   "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+   "published": "2026-12-26T08:00:16.000Z",
+   "description": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/7be6ba46c5a3d0a7fbb1c7381fd78256c1168460/893_328_3502_2801/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=dbe29bcfa47f11663f4580bbeee9560f",
+   "tags": [
+    "Animals",
+    "Wildlife",
+    "Zoology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "published": "2026-12-26T07:27:33.000Z",
+   "description": "El Niño-related weather disasters have caused havoc in Latin AmericaAt least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.The climate ph...",
+   "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
+   "tags": [
+    "El Niño southern oscillation",
+    "Peru",
+    "Ecuador"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "published": "2026-12-26T07:15:27.000Z",
+   "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a...",
+   "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
+   "tags": [
+    "Boko Haram",
+    "Chad",
+    "Islamic State"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/how-old-is-santa-and-who-invented-christmas-crackers-the-kids-quiz",
+   "title": "How old is Santa and who invented Christmas crackers? The kids’ quiz",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/how-old-is-santa-and-who-invented-christmas-crackers-the-kids-quiz",
+   "published": "2026-12-26T07:00:17.000Z",
+   "description": "Five multiple-choice questions – set by children – to test your knowledge, and a chance to submit your own junior brainteasers for future quizzes​Submit a questionMolly Oldfield hosts Everything Under the Sun, a podcast answering children’s questions...",
+   "image": "https://i.guim.co.uk/img/media/a8bfe6d6b94ddb17251d1cff4969386c4a830a3b/0_0_1335_1068/master/1335.jpg?width=140&quality=85&auto=format&fit=max&s=cbda04e7b2e93711d6c7fd56171b5cab",
+   "tags": [
+    "Family",
+    "Life and style",
+    "Quiz and trivia games"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+   "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+   "published": "2026-12-26T07:00:16.000Z",
+   "description": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to surviveIn October this year, I enrolled as a student at the Islamic University of Gaza. I registered for m...",
+   "image": "https://i.guim.co.uk/img/media/d2300862762ed8aa211b30ddd6761038c0586472/840_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=55baa0f74aa4b9224a2c60c1ddd813e9",
+   "tags": [
+    "Palestine",
+    "Gaza",
+    "Universities"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-links-joan-jett-and-diana-princess-of-wales-the-saturday-quiz",
+   "title": "What links Joan Jett and Diana, Princess of Wales? The Saturday quiz",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-links-joan-jett-and-diana-princess-of-wales-the-saturday-quiz",
+   "published": "2026-12-26T07:00:16.000Z",
+   "description": "From agave, barley and grapes to the medieval Feast of Fools and Roman Saturnalia, test your knowledge with the Saturday quiz1 Which bird was traditionally hunted in Ireland on 26 December?    2 Which woman, in 1548, had England’s first Protestant ro...",
+   "image": "https://i.guim.co.uk/img/media/e198f761a02ead321d0e3e5fb46217db4aee45a5/236_0_3001_2400/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=47ed1279bf4a3ea905103e5683a9547a",
+   "tags": [
+    "Quiz and trivia games",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/tim-dowling-2026-in-numbers",
+   "title": "Tim Dowling’s 2026 in numbers: books read (and forgotten), sons still at home, things I didn’t fix …",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/tim-dowling-2026-in-numbers",
+   "published": "2026-12-26T07:00:15.000Z",
+   "description": "Did you know I now have an electric car? I guess you do, as I saw fit to mention it seven times in my Saturday column over the last 12 monthsAs the year’s midnight looms, it is a good time to recalibrate one’s feelings about 2026. It’s important, tho...",
+   "image": "https://i.guim.co.uk/img/media/925ca39bd26d155164c9457f74a9468828a6e6c0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d6152f5402e9c97faebd8b58b67ddcca",
+   "tags": [
+    "Family",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+   "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+   "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+   "published": "2026-12-26T07:00:14.000Z",
+   "description": "People forecast to spend £3.7bn in post-Christmas sales – 2% down on 2025 – amid shift to online spendingFewer people are expected to hit the shops for the UK Boxing Day sales, as a squeeze on household finances and the shift to spending online from ...",
+   "image": "https://i.guim.co.uk/img/media/624df28a1822542df9d2355d17703ff592481002/794_140_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=63d8b0b6ebf6c6074201f84690aee4be",
+   "tags": [
+    "Retail industry",
+    "Business",
+    "UK cost of living crisis"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
+   "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
+   "link": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
+   "published": "2026-12-26T06:27:54.000Z",
+   "description": "Travis Head falls short of half-century after fast start on day one at MCGKyle Jamieson becomes equal-fastest Black Caps bowler to 100 wicketsHistory-hunting New Zealand have taken early control of the Boxing Day Test, before persistent rain halted t...",
+   "image": "https://i.guim.co.uk/img/media/e630b51d84c199eefdce5fb01df9c60041759ed2/559_0_4717_3776/master/4717.jpg?width=140&quality=85&auto=format&fit=max&s=d4ab45a4bea39ee5a51bb3cc7b7fa66a",
+   "tags": [
+    "Cricket",
+    "Australia cricket team",
+    "New Zealand cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+   "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+   "link": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+   "published": "2026-12-26T06:00:15.000Z",
+   "description": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal?At 1.27pm on the hottest day of the hot...",
+   "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=4a9867b3f14db44de5d7ec174f3ad61e",
+   "tags": [
+    "Wildfires",
+    "Firefighters",
+    "Climate crisis"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/26/roast-potato-stir-fry-curry-spiced-roast-potato-and-turkey-biryani-recipes-maunika-gowardhan",
+   "title": "Indian-style Christmas leftovers: Maunika Gowardhan’s recipes for roast potato and spinach stir-fry, turkey biryani and curried garlic roast spuds",
+   "link": "https://www.theguardian.com/food/2026/dec/26/roast-potato-stir-fry-curry-spiced-roast-potato-and-turkey-biryani-recipes-maunika-gowardhan",
+   "published": "2026-12-26T06:00:15.000Z",
+   "description": "Perfect for the in-between period, these warming, flavourful recipes offer a welcome change from the usual meat and two vegThis in-between time over the festive break is a great opportunity to bring flavour and warmth to the table. Today’s simple Ben...",
+   "image": "https://i.guim.co.uk/img/media/05df0ca5386d7035fdcd69c773926c3524787a56/119_2151_4806_3843/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=55cbc935fdf2c879aa70ffc1b365264f",
+   "tags": [
+    "Food",
+    "Indian food and drink",
+    "Curry"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/26/christmas-with-the-in-laws-edith-pritchett-cartoon",
+   "title": "Embracing Christmas with the in-laws: the Edith Pritchett cartoon",
+   "link": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/26/christmas-with-the-in-laws-edith-pritchett-cartoon",
+   "published": "2026-12-26T06:00:14.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/a547fd3952c9871123f77aad9c35abb31352cb81/4_0_913_730/master/913.jpg?width=140&quality=85&auto=format&fit=max&s=c0262b4d1653104574648e1ef3d1a05e",
+   "tags": [
+    "Life and style",
+    "Christmas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+   "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+   "published": "2026-12-26T06:00:14.000Z",
+   "description": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of successFrom above, the Mesola forest looks like a green island in a human-made sea of fields, canals and roads. ...",
+   "image": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=140&quality=85&auto=format&fit=max&s=90bfd2f190e23cdce479a4001eaab2c3",
+   "tags": [
+    "Italy",
+    "Wildlife",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/26/how-to-turn-leftover-turkey-into-a-lip-smacking-curry-recipe",
+   "title": "How to turn leftover turkey into a lip-smacking curry – recipe| Waste not",
+   "link": "https://www.theguardian.com/food/2026/dec/26/how-to-turn-leftover-turkey-into-a-lip-smacking-curry-recipe",
+   "published": "2026-12-26T06:00:14.000Z",
+   "description": "If going cold turkey isn’t so tempting by day two, try using up those leftovers in a creamy curryI love curry, especially tikka masala, a quintessential Indian-British dish that’s perfect for Boxing Day leftovers. As my friend, the chef Alfred Prasad...",
+   "image": "https://i.guim.co.uk/img/media/c6b858a55aad8742af583ad697291f88c80ffec9/72_0_1925_1540/master/1925.jpg?width=140&quality=85&auto=format&fit=max&s=d6567af558e404678caeb1ca220330be",
+   "tags": [
+    "Food",
+    "Food waste",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/blind-date-becca-ben",
+   "title": "Blind date: ‘I accidentally pulled a face when he mentioned a mutual acquaintance’",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/blind-date-becca-ben",
+   "published": "2026-12-26T06:00:13.000Z",
+   "description": "Ben, a medical student, meets Becca, who works in science communications. They are both 26  Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/6302fe6226faf160c4c1dc3065b97f856181b06e/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=c30aa5e629f94b64571b2e79d130f068",
+   "tags": [
+    "Dating",
+    "Relationships",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "published": "2026-12-26T05:27:33.000Z",
+   "description": "Christmas Day blaze that injured eight others under investigation by local authoritiesAt least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.The Santa Catarina mi...",
+   "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884",
+   "tags": [
+    "Brazil",
+    "World news",
+    "Americas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "published": "2026-12-26T05:10:34.000Z",
+   "description": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and UkraineRussia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities ...",
+   "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "published": "2026-12-26T05:00:13.000Z",
+   "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before electionLabour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups...",
+   "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&quality=85&auto=format&fit=max&s=98a9c3250b14b8759ffff9e072417f95",
+   "tags": [
+    "Hunting",
+    "Labour",
+    "Animals"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+   "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+   "published": "2026-12-26T05:00:12.000Z",
+   "description": "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle themAccording to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-y...",
+   "image": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=91ee5fd8cda4927c61c686a864a8de6e",
+   "tags": [
+    "Marriage",
+    "Divorce",
+    "Office for National Statistics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-party-that-went-wrong-quirky-people-and-strong-cocktails-a-terrible-mix-for-christmas-drinks",
+   "title": "The party that went wrong: quirky people and strong cocktails – a terrible mix for Christmas drinks",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-party-that-went-wrong-quirky-people-and-strong-cocktails-a-terrible-mix-for-christmas-drinks",
+   "published": "2026-12-26T05:00:12.000Z",
+   "description": "The fancy dress was offensive, the opinions were objectionable and soon there was romantic drama too. It was so stressful I had to use my host’s maltese dog as a support animal‘I’m going to make my own cocktails!” said Murphy, my intense temp job col...",
+   "image": "https://i.guim.co.uk/img/media/72739f08b34c9f6e48571ad72b66e2591dfd8d41/105_0_6875_5499/master/6875.jpg?width=140&quality=85&auto=format&fit=max&s=7ef02bc15110793a1f9ec7eaa404a7b5",
+   "tags": [
+    "Life and style",
+    "Fancy dress and costume",
+    "Social etiquette"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+   "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+   "published": "2026-12-26T04:34:41.000Z",
+   "description": "Paul says he is in concussion protocol after defeatAmerican suffered second straight knockout lossLongtime rival KSI challenges YouTuber in ringIn pictures: Paul’s Christmas knockout nightmareIt didn’t take long for Jake Paul to walk back the promise...",
+   "image": "https://i.guim.co.uk/img/media/97b12adfc2c16a1d9a18a0bdff65b5c78f4962d5/181_0_6694_5359/master/6694.jpg?width=140&quality=85&auto=format&fit=max&s=c7ee8efd8af90871f7c80f83a4808f33",
+   "tags": [
+    "Boxing",
+    "Sport",
+    "US sports"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
+   "title": "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes",
+   "link": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
+   "published": "2026-12-26T03:25:14.000Z",
+   "description": "Supermaxis Wild Thing 100 and InfoTrack next out in 91-strong fleetSevere conditions force Melbourne to Hobart to be re-routed to east coastTribeca Loyal has led the way out of the heads as the 2026 Sydney to Hobart got under way on Boxing Day.Skippe...",
+   "image": "https://i.guim.co.uk/img/media/a98c0f0424c084c49bf50c80dc01649403a1446b/737_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fb9a5f509c0a56481dabca4698d466bb",
+   "tags": [
+    "Sydney to Hobart yacht race",
+    "Sailing",
+    "Australia sport"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
    "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
@@ -3284,15 +3872,28 @@
   },
   {
    "id": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+   "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
    "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
    "published": "2026-12-26T02:14:08.000Z",
-   "description": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorismThe Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classificatio...",
+   "description": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorismGet our breaking news email, free app or daily news podcastThe Iranian government has declared the Royal Australian Navy a terr...",
    "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02",
    "tags": [
+    "Australian foreign policy",
     "Australian military",
-    "Iran",
-    "Australian politics"
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+   "title": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+   "published": "2026-12-26T01:58:23.000Z",
+   "description": "Jameses are first father and son to face off in NBALeBron scores 24 as Sixers rout Lakers 126-104‘You don’t even dream about that type of stuff’Nobody has ever done family time on Christmas quite like LeBron and Bronny James did on Friday.The father ...",
+   "image": "https://i.guim.co.uk/img/media/645d4ea3368f5c5e5467924e3c0cf08bd4f54b49/402_0_3035_2428/master/3035.jpg?width=140&quality=85&auto=format&fit=max&s=35e0b6e9c4374b00a8ef32c8aa0aed81",
+   "tags": [
+    "LeBron James",
+    "Philadelphia 76ers",
+    "Los Angeles Lakers"
    ]
   },
   {
@@ -4301,6 +4902,19 @@
     "Fiction",
     "Quentin Tarantino",
     "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+   "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+   "link": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+   "published": "2026-12-24T07:00:55.000Z",
+   "description": "From cult horror Obsession to You Can See Everything, NAZA to Once Upon a Time in Harlem, this year’s favourites spanned drama, documentaries and comedy• The 50 best films of 2026 in the UK• The 50 best films of 2026 in the US• Peter Bradshaw’s film ...",
+   "image": "https://i.guim.co.uk/img/media/69012995725c3fae3ea468784b807d8d528b487d/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab2ef7cfe5dcfbee6726f893748a09",
+   "tags": [
+    "Film",
+    "You Can See Everything",
+    "The Odyssey"
    ]
   },
   {
