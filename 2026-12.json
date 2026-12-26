@@ -1,6 +1,15 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "c490e10a-9e34-400b-9f79-5254abefd263",
+   "title": "The wild year in the world’s hottest stock market",
+   "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+   "published": "2026-12-26T02:00:09.000Z",
+   "description": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c500fe0-0235-47ba-9793-ebe78b1144fe.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
    "title": "Finland says downed object was probably a Russian cruise missile",
    "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
@@ -3051,10 +3060,23 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "published": "2026-12-26T02:52:16.000Z",
+   "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+   "tags": [
+    "Russian Invasion of Ukraine (2022)",
+    "Missiles and Missile Defense Systems",
+    "Defense and Military Forces"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
    "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
    "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-   "published": "2026-12-25T22:59:39.000Z",
+   "published": "2026-12-26T01:21:41.000Z",
    "description": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
    "tags": [
@@ -3119,7 +3141,7 @@
    "id": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
    "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
    "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-   "published": "2026-12-25T20:18:49.000Z",
+   "published": "2026-12-25T20:18:50.000Z",
    "description": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
    "tags": [
@@ -3139,6 +3161,32 @@
     "Russian Invasion of Ukraine (2022)",
     "European Union",
     "Europe"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+   "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
+   "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+   "published": "2026-12-25T17:30:13.000Z",
+   "description": "The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?",
+   "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
+   "tags": [
+    "Books and Literature",
+    "Harry Potter (Fictional Character)",
+    "Transgender"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html",
+   "title": "Every Gilded Age Gets the Aesthetic It Deserves",
+   "link": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html",
+   "published": "2026-12-25T16:00:05.000Z",
+   "description": "If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.",
+   "image": "https://static01.nyt.com/images/2026/12/26/opinion/25odell/25odell-mediumSquareAt3X.jpg",
+   "tags": [
+    "Fashion and Apparel",
+    "Artificial Intelligence",
+    "High Net Worth Individuals"
    ]
   },
   {
@@ -3225,13 +3273,52 @@
    "id": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
    "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-   "published": "2026-12-25T23:49:45.000Z",
+   "published": "2026-12-26T03:09:05.000Z",
    "description": "Updates from the Boxing Day Test at the MCGGet our newsletter The Spin | Get in touch on emailNew Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve gone with the durable man. Duff...",
-   "image": "https://i.guim.co.uk/img/media/bf3ebd07e50a666c67771b97ce73ad5d390cdb53/0_0_3898_3118/master/3898.jpg?width=140&quality=85&auto=format&fit=max&s=7573d6e9b030d656fff80dbbf500f6a8",
+   "image": "https://i.guim.co.uk/img/media/fab8c1ac7a28a9a55842b86765f7af00e6604aab/1391_131_5157_4128/master/5157.jpg?width=140&quality=85&auto=format&fit=max&s=e988bb880f3d68a2a64327de64f6ceb9",
    "tags": [
     "Australia cricket team",
     "New Zealand cricket team",
     "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "published": "2026-12-26T02:14:08.000Z",
+   "description": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorismThe Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classificatio...",
+   "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=b81bb85f153c2d4ce585000d5c432a02",
+   "tags": [
+    "Australian military",
+    "Iran",
+    "Australian politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+   "title": "Kinshasa floods kill at least 115 as clogged rivers in DR Congo burst their banks",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+   "published": "2026-12-26T01:43:49.000Z",
+   "description": "Downpour causes landslides and widespread havoc in the huge city that is stricken with poor drainage and infrastructureFour days of torrential rain have flooded the Democratic Republic of the Congo’s capital Kinshasa, sweeping away roads, burying hom...",
+   "image": "https://i.guim.co.uk/img/media/4803b6fb39970337233d7c2597dc121ba913da63/139_73_2407_1926/master/2407.jpg?width=140&quality=85&auto=format&fit=max&s=8ae462f90d1fc7466033822133c74cac",
+   "tags": [
+    "El Niño southern oscillation",
+    "Democratic Republic of the Congo",
+    "Flooding"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "published": "2026-12-25T22:54:57.000Z",
+   "description": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was lik...",
+   "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029",
+   "tags": [
+    "Nato",
+    "World news",
+    "Europe"
    ]
   },
   {
@@ -3275,11 +3362,11 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
-   "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
+   "title": "NFL Christmas round-up: Allen’s late TD pass lifts Bills past Broncos as Bears clinch playoff berth",
    "link": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
    "published": "2026-12-25T21:34:43.000Z",
-   "description": "Chicago hold off Green Bay 21-19 at Soldier FieldBears reach playoffs for second successive seasonPackers slip to 8-7 despite two Jordan Love TDsD’Andre Swift rushed for two touchdowns in the second half and Chicago held off Jordan Love and the Green...",
-   "image": "https://i.guim.co.uk/img/media/303456dc536a3ceb5f50a911f2536a6956a069ba/366_0_3876_3103/master/3876.jpg?width=140&quality=85&auto=format&fit=max&s=56fe48fcc6693c46d6534bf6bfbfb1c4",
+   "description": "Buffalo end Denver’s record run in one-score gamesBills move closer to AFC’s No 1 seed with 24-20 winBears and Lions clinch playoff spots as Packers fallJosh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bi...",
+   "image": "https://i.guim.co.uk/img/media/2bf04dae2e4c8d166b19c3c5d728aa2387dabd7f/688_0_4314_3453/master/4314.jpg?width=140&quality=85&auto=format&fit=max&s=efcab013bbc1263ad902e9103ff7b815",
    "tags": [
     "NFL",
     "Chicago Bears",
@@ -3288,10 +3375,10 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-   "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
+   "title": "Wembanyama scores 41 as Spurs edge Knicks and LeBron beats Lakers on LA return",
    "link": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
    "published": "2026-12-25T20:12:19.000Z",
-   "description": "Spurs win 93-91 in rematch of June’s NBA finalsDefending champs below .500 after fourth straight lossCeltics thrash Heat by 46 for 11th straight league winVictor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victor...",
+   "description": "Spurs win 93-91 in rematch of June’s NBA finalsJames faces son Bronny in Sixers’ rout of LakersCeltics top Heat by 46 for 11th straight league winVictor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over th...",
    "image": "https://i.guim.co.uk/img/media/ed45a6bbefda65b54a39ab7af19e84f71c969039/632_0_4281_3427/master/4281.jpg?width=140&quality=85&auto=format&fit=max&s=19621b12a4695d0e481083d431a1fbd6",
    "tags": [
     "NBA",
@@ -3386,6 +3473,19 @@
    "tags": [
     "World news",
     "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "published": "2026-12-25T15:10:36.000Z",
+   "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas...",
+   "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+   "tags": [
+    "King Charles III",
+    "Monarchy",
+    "AI (artificial intelligence)"
    ]
   },
   {
@@ -4036,6 +4136,19 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+   "title": "Nigel Farage to be given taxpayer-funded armed security",
+   "link": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+   "published": "2026-12-24T12:02:41.000Z",
+   "description": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faced serious threatsNigel Farage will be protected by taxpayer-funded armed security after he repeatedly said he faced serious threats.The new provi...",
+   "image": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=140&quality=85&auto=format&fit=max&s=8a92091c522ccd093c45c64ec0b96a1e",
+   "tags": [
+    "Nigel Farage",
+    "Reform UK",
+    "Ann Widdecombe"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/lifeandstyle/2026/dec/24/the-gift-that-changed-me-the-2ft-dinosaur-that-gave-me-confidence-on-my-first-day-at-school",
    "title": "The gift that changed me – the 2ft dinosaur that gave me confidence on my first day at school",
    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/the-gift-that-changed-me-the-2ft-dinosaur-that-gave-me-confidence-on-my-first-day-at-school",
@@ -4046,6 +4159,19 @@
     "Life and style",
     "Christmas",
     "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+   "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+   "link": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+   "published": "2026-12-24T12:00:24.000Z",
+   "description": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies surviveIn the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny with prematur...",
+   "image": "https://i.guim.co.uk/img/media/c6f1b7261600847447e5fc25d7cabb46f52a483f/257_0_3839_3072/master/3839.jpg?width=140&quality=85&auto=format&fit=max&s=e202195da4d94bd9fce2563d80cb5322",
+   "tags": [
+    "Gaza",
+    "Global health",
+    "Global development"
    ]
   },
   {
@@ -4072,6 +4198,19 @@
     "Christmas food and drink",
     "Food",
     "Food waste"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+   "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+   "link": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+   "published": "2026-12-24T10:28:57.000Z",
+   "description": "Humanitarian supplies reaching territory are far below agreed minimum thresholdsIsrael has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the t...",
+   "image": "https://i.guim.co.uk/img/media/c1da532ef7528780d67a6727b100da5977757b2a/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=6bf68d91323fc03fd664a83e20c0c603",
+   "tags": [
+    "Gaza",
+    "Israel",
+    "Israel-Gaza war"
    ]
   },
   {
