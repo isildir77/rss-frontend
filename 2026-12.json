@@ -1,21 +1,48 @@
 {
  "https://www.ft.com/rss/home": [
   {
-   "id": "d82db636-c3d5-4843-bea3-8707f2d64dda",
-   "title": "Serbs vote for president to succeed Vučić in new political era",
-   "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-   "published": "2026-12-27T11:44:46.000Z",
-   "description": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5fcd72fc-b2ab-4325-b88c-a7dfe0c63e23.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "id": "8f813d2c-bb30-4ab0-8cae-f117cefe6dbb",
+   "title": "US builds up military presence near Cuba as speculation of strike mounts",
+   "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+   "published": "2026-12-27T18:13:58.000Z",
+   "description": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F23a90dba-5878-4aef-b7ed-da316823d343.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "7ed8961c-0c36-46de-b256-9e3c67005e42",
+   "title": "Kremlin’s war against Ukraine spills across borders",
+   "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:03:44.000Z",
+   "description": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F19018847-1593-48b5-a256-5d31d2dbb1f9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "919bc3ef-13a5-41d0-8871-afe4666240de",
+   "title": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:00:00.000Z",
+   "description": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F369fbde0-ea6e-4131-8f8c-479a4f8c865f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
    "id": "9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
    "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
    "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-   "published": "2026-12-27T10:27:15.000Z",
+   "published": "2026-12-27T15:37:27.000Z",
    "description": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd04712ae-58fd-40b6-9368-9bf7bfdda781.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "d82db636-c3d5-4843-bea3-8707f2d64dda",
+   "title": "Serbs vote for president to succeed Vučić in new political era",
+   "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+   "published": "2026-12-27T11:44:46.000Z",
+   "description": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5fcd72fc-b2ab-4325-b88c-a7dfe0c63e23.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -245,6 +272,56 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "261e6902-a22d-418f-bc26-6a51f5f0d4ae",
+   "title": "Cruise holidays are bigger than ever",
+   "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+   "published": "2026-12-27T17:53:34.000Z",
+   "description": "Supersize vessels are luring ever more passengers",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "55735c73-8e2e-45cb-b4d1-7d0a92d56876",
+   "title": "Can America beat China in open AI models?",
+   "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+   "published": "2026-12-27T17:29:32.000Z",
+   "description": "Amazon, Nvidia and others are taking up the fight",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "82601f1d-ea81-4493-89c6-55b889a2db17",
+   "title": "Deaths from car crashes are rising in American cities",
+   "link": "https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
+   "published": "2026-12-27T15:54:28.000Z",
+   "description": "Bigger cars are only part of the problem",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "e3216332-9fb2-48c1-b2f0-f1901dfcc640",
+   "title": "Delhi is at last getting serious about cleaning up its air",
+   "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+   "published": "2026-12-27T14:34:01.000Z",
+   "description": "India’s capital has taken the first step in a very long journey",
+   "tags": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "d718845d-ba07-41a9-a4c6-c3f0bc3f1700",
+   "title": "Venezuela could be one of Donald Trump’s greatest foreign triumphs",
+   "link": "https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
+   "published": "2026-12-27T14:01:53.000Z",
+   "description": "Progress is remarkable. But there is a long way to go",
+   "tags": [
+    "The Americas"
+   ]
+  },
   {
    "id": "6b13c091-e752-4be4-9f8f-98b21edbcad7",
    "title": "Donald Trump thinks Greenland is American now",
@@ -3282,6 +3359,71 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "published": "2026-12-27T18:07:13.000Z",
+   "description": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "Russian Invasion of Ukraine (2022)",
+    "Ukraine",
+    "Defense and Military Forces"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+   "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+   "published": "2026-12-27T17:48:19.000Z",
+   "description": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "United States Defense and Military Forces",
+    "United States Air Force"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "title": "Will Serbia’s New Government Take On Russia?",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "published": "2026-12-27T16:54:42.000Z",
+   "description": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27vid-serbia-election-kfcq/27vid-serbia-election-kfcq-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "Politics and Government",
+    "Elections",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+   "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+   "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+   "published": "2026-12-27T16:09:50.000Z",
+   "description": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Guthrie, Nancy (1942- )",
+    "Kidnapping and Hostages",
+    "Tucson (Ariz)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "published": "2026-12-27T15:36:36.000Z",
+   "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel",
+    "Eisenkot, Gadi",
+    "Politics and Government"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
    "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
@@ -3292,19 +3434,6 @@
     "Research",
     "Federal Aid (US)",
     "Federal Budget (US)"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
-   "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
-   "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
-   "published": "2026-12-27T13:01:00.000Z",
-   "description": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg",
-   "tags": [
-    "Missing Persons",
-    "Kidnapping and Hostages",
-    "Grief (Emotion)"
    ]
   },
   {
@@ -3340,9 +3469,9 @@
    "published": "2026-12-27T11:28:51.000Z",
    "description": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
    "tags": [
-    "Missing Persons",
     "Murders, Attempted Murders and Homicides",
-    "Cheerleaders"
+    "Sex Crimes",
+    "Arapahoe County (Colo)"
    ]
   },
   {
@@ -3367,8 +3496,8 @@
    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
    "tags": [
     "Russian Invasion of Ukraine (2022)",
-    "Drones (Pilotless Planes)",
-    "Budanov, Kyrylo"
+    "Ukraine",
+    "Defense and Military Forces"
    ]
   },
   {
@@ -3408,19 +3537,6 @@
     "United States Politics and Government",
     "Artificial Intelligence",
     "Midterm Elections (2026)"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "title": "Will Serbia’s New Government Take On Russia?",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "published": "2026-12-27T05:01:22.000Z",
-   "description": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
-   "tags": [
-    "Politics and Government",
-    "Elections",
-    "International Relations"
    ]
   },
   {
@@ -3881,6 +3997,301 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
+   "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
+   "published": "2026-12-27T18:50:15.000Z",
+   "description": "Updates from Sunday’s matches from 6pm GMTDenver Post casts doubt on Bryant fumble v BillsYou can send thoughts to Graham on emailFUMBLE! Panthers 0-0 Steelers 11:47, 1st quarterWorse to much better for the Steelers. On the very next play TJ Watt pun...",
+   "image": "https://i.guim.co.uk/img/media/bed62220d8f0445d327ecbce4fe0f26978e03aea/1273_0_6365_5092/master/6365.jpg?width=140&quality=85&auto=format&fit=max&s=055815a6e7d2dc97be52533229b56b8a",
+   "tags": [
+    "NFL",
+    "US sports",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+   "published": "2026-12-27T18:46:12.000Z",
+   "description": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her bodyColorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in ...",
+   "image": "https://i.guim.co.uk/img/media/d3861cb325ece29118a2a5fba00e6fb1555b860f/0_123_1806_1445/master/1806.jpg?width=140&quality=85&auto=format&fit=max&s=8072d0c4a997b49e8e8674fa79823a02",
+   "tags": [
+    "Colorado",
+    "US crime",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+   "title": "Crystal Palace v Arsenal: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+   "published": "2026-12-27T18:44:22.000Z",
+   "description": "⚽️ Premier League updates from 7pm GMT kick-off⚽️ Premier League table | Top scorers | Email ScottMikel Arteta speaks to Sky Sports. “[Max Dowman] deserves to play … he has been brilliant in training … he needs an opportunity like anybody else and he h...",
+   "image": "https://i.guim.co.uk/img/media/b6ae133e31ae095a3d9cf0f546ee0df130531cd6/331_0_3892_3113/master/3892.jpg?width=140&quality=85&auto=format&fit=max&s=4379b0e3bc419d9adb5c5d6f9212bce5",
+   "tags": [
+    "Premier League",
+    "Crystal Palace",
+    "Arsenal"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+   "title": "PDC World Darts third round: Beau Greaves and Luke Littler in action – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+   "published": "2026-12-27T18:30:00.000Z",
+   "description": "Greaves up against Jack Drayton, second in session World No 1 to take on Williams in final session of the dayGood evening and welcome to a bumper night of darts at Alexandra Palace. The world championship revs up after Christmas, with crucial game af...",
+   "image": "https://i.guim.co.uk/img/media/888b49ae215a8279ffa099c251e8d5f5ce9b3ecf/284_0_2433_1947/master/2433.jpg?width=140&quality=85&auto=format&fit=max&s=1d16388c4c64581101e0307737f3fdd5",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "published": "2026-12-27T18:18:58.000Z",
+   "description": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant groupIsrael has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israel...",
+   "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=140&quality=85&auto=format&fit=max&s=1ced50839046bbba749dfb0c6ab07c7b",
+   "tags": [
+    "Israel",
+    "Lebanon",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/27/ella-baron-donald-trump-cuba-cartoon",
+   "title": "Ella Baron on Donald Trump and Cuba – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/27/ella-baron-donald-trump-cuba-cartoon",
+   "published": "2026-12-27T18:13:06.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/966888906e41724957a930ff6c5e512033f6d89e/0_9_5996_4798/master/5996.jpg?width=140&quality=85&auto=format&fit=max&s=f9d8ae3ae3a8080df694c70e3153a559",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "US foreign policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+   "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+   "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+   "published": "2026-12-27T18:09:21.000Z",
+   "description": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess DurgaControversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere.The mak...",
+   "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=140&quality=85&auto=format&fit=max&s=bcd53e7fc2a0de93879e35a976b8090a",
+   "tags": [
+    "Bollywood",
+    "India",
+    "Hinduism"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+   "title": "Lance Henriksen obituary",
+   "link": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+   "published": "2026-12-27T17:34:10.000Z",
+   "description": "Character actor who was a familiar face and unnerving presence in dozens of films including Aliens and The TerminatorModern cinema might have looked very different had the film-maker James Cameron stuck to his guns and cast an unknown actor as the re...",
+   "image": "https://i.guim.co.uk/img/media/cc20c29f5fdda2ecee416ab09f2fd3f390fcc07a/153_0_1617_1294/master/1617.jpg?width=140&quality=85&auto=format&fit=max&s=cc4505ad8cbd23eedcda8e88c997e047",
+   "tags": [
+    "Alien",
+    "Alien vs Predator (2004)",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
+   "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
+   "published": "2026-12-27T17:30:56.000Z",
+   "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at how ageing political leaders have become the norm in much of the world in recent years – and why it mattersWhen Xi Jinping became China’s lea...",
+   "image": "https://i.guim.co.uk/img/media/ffec15ee3c5f43a3c211aba5548714a941711285/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=4f24278bcc39c3630d916b82562b3a50",
+   "tags": [
+    "World news",
+    "Older people",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+   "title": "Gunshots at one of the biggest US malls prompts large police response",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+   "published": "2026-12-27T17:14:56.000Z",
+   "description": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on SaturdayVisitors to one of the US’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sun...",
+   "image": "https://i.guim.co.uk/img/media/e3c9751f1f929e07aac7379f67bd188b273ca7c4/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ed5c297d873d42d9da64ed60047ab5e",
+   "tags": [
+    "New Jersey",
+    "US crime",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually",
+   "title": "Why we built a 40ft garden in the shape of a vulva",
+   "link": "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually",
+   "published": "2026-12-27T17:00:55.000Z",
+   "description": "We couldn’t conceive. We needed inspiration. Could shaping our garden like a reproductive organ boost our fertility chances?Back in 2020, my husband and I had just recovered from our third miscarriage. Our hearts were devoid of hope and our intimacy ...",
+   "image": "https://i.guim.co.uk/img/media/54bc024f7ed0e17d6a1d65fae0dc6cd65d962bba/0_598_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=a8bd7c75b3f33e6abf3073414d625e07",
+   "tags": [
+    "Well actually",
+    "Gardens",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "published": "2026-12-27T16:48:23.000Z",
+   "description": "Thousands tried to pass through small entrances at venue in YaoundéAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.Witnesses told R...",
+   "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
+   "tags": [
+    "Cameroon",
+    "Africa",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "title": "How snacks are attempting a healthy makeover with a protein injection",
+   "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "published": "2026-12-27T16:20:42.000Z",
+   "description": "Some experts worry consumers are paying a heavy premium to meet a need many don’t haveThere are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients yo...",
+   "image": "https://i.guim.co.uk/img/media/668443d11c34124e01e2cd968ac43df9e64e7d4d/0_0_5906_4724/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=d6791f6fea05f3cf92543ddfbf9942be",
+   "tags": [
+    "Snacks",
+    "Nutrition",
+    "Ultra-processed foods"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+   "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+   "published": "2026-12-27T16:15:20.000Z",
+   "description": "Tourists secure 20-run lead in first inningsSouth Africa reach 83-2 at close, a lead of 63That one of England’s celebrated quartet of seam bowlers was their undisputed hero on the second day of this Test may not be much of a surprise, but some teamma...",
+   "image": "https://i.guim.co.uk/img/media/0878e477cce7cbd228af1a198aa7ec8dafd4fc5d/313_0_3646_2918/master/3646.jpg?width=140&quality=85&auto=format&fit=max&s=7012ece5666d7988c119c4b956adae38",
+   "tags": [
+    "England in South Africa 2026-27",
+    "South Africa cricket team",
+    "England cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+   "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+   "link": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+   "published": "2026-12-27T16:07:39.000Z",
+   "description": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the ...",
+   "image": "https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=140&quality=85&auto=format&fit=max&s=2dfc2632bf70615c51cb03930f2e33a0",
+   "tags": [
+    "Premier League",
+    "Coventry City",
+    "Chelsea"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+   "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+   "published": "2026-12-27T16:00:55.000Z",
+   "description": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscapeA super El Niño has fuelled extreme weather across the American west: monstrous waves that pound coastal areas, and torrenti...",
+   "image": "https://i.guim.co.uk/img/media/b7377211d467fa87bfad30b787d4d15f0ac77448/712_0_7225_5781/master/7225.jpg?width=140&quality=85&auto=format&fit=max&s=f041f419c49b9e90609c4af5ae8db011",
+   "tags": [
+    "West Coast",
+    "El Niño southern oscillation",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+   "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+   "link": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+   "published": "2026-12-27T16:00:55.000Z",
+   "description": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave wayWhen Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities. At 17, ...",
+   "image": "https://i.guim.co.uk/img/media/18c0e7cfbfacea6a3605755f1c0f8799b67ea904/0_87_1307_1044/master/1307.jpg?width=140&quality=85&auto=format&fit=max&s=2bcb8f04daa99f80e2fb1264a4453d8a",
+   "tags": [
+    "Housing",
+    "UK news",
+    "London"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
+   "title": "Tom Gauld’s bookish board game – cartoon",
+   "link": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
+   "published": "2026-12-27T16:00:54.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/1dfdcc492c1144db072e73f189bd82504a1fea2f/712_739_1448_1159/master/1448.png?width=140&quality=85&auto=format&fit=max&s=f28f6032faeb80f3ffb4b55673cc7395",
+   "tags": [
+    "Culture",
+    "Illustration",
+    "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+   "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+   "published": "2026-12-27T15:25:24.000Z",
+   "description": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish t...",
+   "image": "https://i.guim.co.uk/img/media/423579ddcc293ddb07b94194c953fac7949f7732/0_1054_1022_817/master/1022.jpg?width=140&quality=85&auto=format&fit=max&s=4c427edae79b91c44542bddd778fe2dc",
+   "tags": [
+    "Northern Ireland",
+    "Simon Harris",
+    "Good Friday agreement"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
+   "title": "Sunsets, surfing and a rocket launch: photos of the weekend",
+   "link": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
+   "published": "2026-12-27T15:21:39.000Z",
+   "description": "The Guardian’s picture editors select photographs from around the world Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/3f7475d67e11e726f90121a2235fb39d5355cbee/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=ce94868ded104b9f8f9b87f2ce619e44",
+   "tags": []
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
+   "title": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
+   "published": "2026-12-27T15:00:54.000Z",
+   "description": "The outgoing California governor says he’ll announce his 2028 plans in January, when his socially liberal agenda may be hurt by his record on housingJust over a year ago, Gavin Newsom was in a celebratory mood as he arrived in Houston.“It is good to ...",
+   "image": "https://i.guim.co.uk/img/media/f42f013b0c464a280e10c64efb8942183a2750a5/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=ffe6bf47b0ed44e19509a1449edc21dd",
+   "tags": [
+    "Gavin Newsom",
+    "Democrats",
+    "California"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+   "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+   "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+   "published": "2026-12-27T14:47:35.000Z",
+   "description": "Win keeps Hearts in third as Hibs stay joint-bottomSaturday: Rangers win takes advantage of Celtic slipJordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at ho...",
+   "image": "https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=5a1e5a8ff4b4dd01f01579489a3ad2a4",
+   "tags": [
+    "Scottish Premiership",
+    "Rangers",
+    "Kilmarnock"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
+   "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
+   "link": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
+   "published": "2026-12-27T14:41:33.000Z",
+   "description": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of...",
+   "image": "https://i.guim.co.uk/img/media/7e85ca1b006b7b328d9aeb5355debdd751fa06a7/961_165_958_766/master/958.jpg?width=140&quality=85&auto=format&fit=max&s=5bf45b306a105bdbd158d71466a2088b",
+   "tags": [
+    "Indonesia",
+    "Landslides",
+    "Asia Pacific"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
    "title": "South Africa v England: second Test, day two – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
@@ -3928,19 +4339,6 @@
    "tags": [
     "Social media",
     "Media"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-   "title": "How snacks are attempting a healthy makeover with a protein injection",
-   "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-   "published": "2026-12-27T14:00:55.000Z",
-   "description": "Some experts worry consumers are paying a heavy premium to meet a need many don’t haveThere are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients yo...",
-   "image": "https://i.guim.co.uk/img/media/44382759a3aad82413b5ee17081b58cccb3da308/185_0_6765_5412/master/6765.jpg?width=140&quality=85&auto=format&fit=max&s=d2ab9c00997ccabd5c3ab4cf65172116",
-   "tags": [
-    "Snacks",
-    "Nutrition",
-    "Ultra-processed foods"
    ]
   },
   {
@@ -4189,15 +4587,6 @@
     "Relationships",
     "Life and style"
    ]
-  },
-  {
-   "id": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
-   "title": "Sunsets, surfing and a rocket launch: photos of the weekend",
-   "link": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
-   "published": "2026-12-27T10:37:04.000Z",
-   "description": "The Guardian’s picture editors select photographs from around the world Continue reading...",
-   "image": "https://i.guim.co.uk/img/media/3f7475d67e11e726f90121a2235fb39d5355cbee/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=ce94868ded104b9f8f9b87f2ce619e44",
-   "tags": []
   },
   {
    "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
