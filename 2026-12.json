@@ -3193,15 +3193,41 @@
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
    "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "published": "2026-12-26T20:26:42.000Z",
-   "description": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
+   "published": "2026-12-27T00:02:46.000Z",
+   "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
    "tags": [
     "Israel",
     "Netanyahu, Benjamin",
     "Eisenkot, Gadi"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "published": "2026-12-26T22:26:50.000Z",
+   "description": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+   "tags": [
+    "Defense and Military Forces",
+    "War and Armed Conflicts",
+    "Hezbollah"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+   "title": "New Law Makes It Easier for New Yorkers to Buy Pepper Spray",
+   "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+   "published": "2026-12-26T21:54:41.000Z",
+   "description": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Law and Legislation",
+    "Self-Defense",
+    "Assaults"
    ]
   },
   {
@@ -3215,6 +3241,19 @@
     "Actors and Actresses",
     "Television",
     "Content Type: Personal Profile"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+   "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+   "link": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+   "published": "2026-12-26T20:06:22.000Z",
+   "description": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
+   "tags": [
+    "Subpoenas",
+    "Immigration and Emigration",
+    "Refugees and Displaced Persons"
    ]
   },
   {
@@ -3597,6 +3636,97 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+   "title": "Australia v New Zealand: third men’s Test, day two – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+   "published": "2026-12-27T00:30:23.000Z",
+   "description": "Updates from the Boxing Day Test at the MCGGet our cricket newsletter The Spin | Get in touch with an emailDeja vu! All of it, every part. For one, another stunning Phillips catch, though it’s probably barely in his top 20. For two, Smith getting a p...",
+   "image": "https://i.guim.co.uk/img/media/db57a417683fdd97dc308478f60be0ebfe471b78/408_0_5498_4401/master/5498.jpg?width=140&quality=85&auto=format&fit=max&s=5d30bf6966dd0d38cdb8e65529ea4794",
+   "tags": [
+    "Australia cricket team",
+    "New Zealand cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+   "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+   "published": "2026-12-26T23:44:34.000Z",
+   "description": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holidayMillions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan...",
+   "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
+   "tags": [
+    "US news",
+    "Black US culture",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+   "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+   "published": "2026-12-26T22:47:40.000Z",
+   "description": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threatAfter Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign confli...",
+   "image": "https://i.guim.co.uk/img/media/7d4bb749a36c3eadee8981e4f3fef19c58a7968e/610_0_3052_2441/master/3052.jpg?width=140&quality=85&auto=format&fit=max&s=41f5e6e0e89552312b14468b0bdf9a51",
+   "tags": [
+    "US military",
+    "Cuba",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+   "title": "Three people die in ICE custody in December, marking grim record",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+   "published": "2026-12-26T22:44:23.000Z",
+   "description": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detentionThree people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detent...",
+   "image": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692",
+   "tags": [
+    "ICE (US Immigration and Customs Enforcement)",
+    "Louisiana",
+    "Tennessee"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+   "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+   "link": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+   "published": "2026-12-26T22:30:33.000Z",
+   "description": "Arsenal not kept clean sheet since NovemberLeague leaders visit Crystal Palace on SundayMikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performance...",
+   "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=72f1a2719bc21c376530453a4a453afc",
+   "tags": [
+    "Arsenal",
+    "Mikel Arteta",
+    "Football"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+   "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+   "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+   "published": "2026-12-26T22:11:36.000Z",
+   "description": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Ita...",
+   "image": "https://i.guim.co.uk/img/media/9d7765e784cc778b55f3463efbd040d3dccc57fb/63_0_1384_1108/master/1384.jpg?width=140&quality=85&auto=format&fit=max&s=d1fb2f72322ca15ab9ea827c2333cdd3",
+   "tags": [
+    "Premier League",
+    "Newcastle United",
+    "Manchester City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "published": "2026-12-26T21:51:28.000Z",
+   "description": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capitalThe Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturda...",
+   "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+   "tags": [
+    "Lebanon",
+    "Israel",
+    "Hezbollah"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
    "title": "Newcastle United v Manchester City: Premier League – live",
    "link": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
@@ -3624,15 +3754,28 @@
   },
   {
    "id": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-   "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+   "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
    "link": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
    "published": "2026-12-26T19:41:09.000Z",
-   "description": "Hull ain’t a bad place to be, though visitors beware – Liverpool became the latest to depart east Yorkshire without a Premier League win. They will rue chances missed, Alexis Mac Allister’s header the only conversion of a series of opportunities befo...",
-   "image": "https://i.guim.co.uk/img/media/1f860a865932f1850fb730322f9e85f69c28cdfa/309_118_1522_1218/master/1522.jpg?width=140&quality=85&auto=format&fit=max&s=2dcc7c9014e86129619ed3d0fab69622",
+   "description": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’...",
+   "image": "https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=140&quality=85&auto=format&fit=max&s=f3e572715e59449caa0054a6ab0cfcc6",
    "tags": [
     "Premier League",
     "Hull City",
     "Liverpool"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus",
+   "title": "The moment I knew: I turned him down in high school – 17 years later on New Year’s Eve, he changed my mind",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus",
+   "published": "2026-12-26T19:00:30.000Z",
+   "description": "Lizzie McRae was having a summer fling with Robbie. On the last day of the year he was her date to a party, on one condition – he had to bring his juggling ballsFind more stories from the moment I knew seriesRobbie and I met in after-school drama cla...",
+   "image": "https://i.guim.co.uk/img/media/402cfa0e7f5599cfafb272d533a0f086c9f43635/48_0_2399_1920/master/2399.jpg?width=140&quality=85&auto=format&fit=max&s=b1442a65d99cdee1e2bbb01f9f5a38b0",
+   "tags": [
+    "Dating",
+    "Relationships",
+    "Australian lifestyle"
    ]
   },
   {
