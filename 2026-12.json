@@ -1,12 +1,30 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "120bf049-ffde-40fb-bb4c-41c19b6a989d",
+   "title": "Trump says China export controls bill will become law without his signature",
+   "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+   "published": "2026-12-27T22:18:51.000Z",
+   "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d41a4b1-8022-4d8d-9a24-16c241e54679.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "8f813d2c-bb30-4ab0-8cae-f117cefe6dbb",
    "title": "US builds up military presence near Cuba as speculation of strike mounts",
    "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-   "published": "2026-12-27T18:13:58.000Z",
+   "published": "2026-12-27T20:13:52.000Z",
    "description": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F23a90dba-5878-4aef-b7ed-da316823d343.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "e161edcc-b46d-4325-9cbe-17329f9a5bc6",
+   "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+   "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+   "published": "2026-12-27T19:00:00.000Z",
+   "description": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa33ec82c-e1d6-49ed-a9d5-a793999b43f3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -3359,6 +3377,70 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+   "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+   "published": "2026-12-27T22:31:25.000Z",
+   "description": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Computer Chips",
+    "Law and Legislation"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+   "title": "Have Americans Been Thinking About Dementia Care All Wrong?",
+   "link": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+   "published": "2026-12-27T22:21:31.000Z",
+   "description": "The world’s first “dementia village” helps residents embrace the “dignity of risk.”",
+   "image": "https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg",
+   "tags": [
+    "Elder Care",
+    "Dementia",
+    "Nursing Homes"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+   "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+   "published": "2026-12-27T21:29:11.000Z",
+   "description": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+   "tags": [
+    "United States Politics and Government",
+    "United States Defense and Military Forces",
+    "War and Emergency Powers (US)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "published": "2026-12-27T20:48:54.000Z",
+   "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel",
+    "Eisenkot, Gadi",
+    "Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html",
+   "title": "When Reading the New Testament Is an Act of Rebellion",
+   "link": "https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html",
+   "published": "2026-12-27T18:15:08.000Z",
+   "description": "When reading the New Testament is an act of rebellion.",
+   "image": "https://static01.nyt.com/images/2026/12/27/opinion/27wehner/27wehner-mediumSquareAt3X.jpg",
+   "tags": [
+    "Religion and Belief",
+    "Religion-State Relations",
+    "Bible"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
    "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
    "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
@@ -3411,19 +3493,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "published": "2026-12-27T15:36:36.000Z",
-   "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-   "tags": [
-    "Israel",
-    "Eisenkot, Gadi",
-    "Politics and Government"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
    "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
@@ -3463,6 +3532,19 @@
    ]
   },
   {
+   "id": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
+   "title": "What My Anorexia Told Me",
+   "link": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
+   "published": "2026-12-27T12:00:05.000Z",
+   "description": "Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.",
+   "image": "https://static01.nyt.com/images/2026/12/27/opinion/27prasad/27prasad-mediumSquareAt3X.jpg",
+   "tags": [
+    "Eating Disorders",
+    "Anorexia Nervosa",
+    "Anxiety and Stress"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
    "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
    "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
@@ -3498,19 +3580,6 @@
     "Russian Invasion of Ukraine (2022)",
     "Ukraine",
     "Defense and Military Forces"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
-   "title": "Have We Been Thinking About Dementia Care All Wrong?",
-   "link": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
-   "published": "2026-12-27T10:00:33.000Z",
-   "description": "The world’s first “dementia village” helps residents embrace the “dignity of risk.”",
-   "image": "https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg",
-   "tags": [
-    "Elder Care",
-    "Dementia",
-    "Nursing Homes"
    ]
   },
   {
@@ -3997,6 +4066,135 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+   "title": "PDC world darts: Luke Littler in action after Beau Greaves becomes first-ever woman to reach last-16 – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+   "published": "2026-12-27T22:37:26.000Z",
+   "description": "Luke Littler v Scott Williams; Beau Greaves 4-2 Jack Drayton Schindler hits nine-darter in win over Ratajski | Email RobSchindler lands a punishing early blow, taking out a 164 finish to break the Ratajski throw. Schindler leads 2-1 and is throwing f...",
+   "image": "https://i.guim.co.uk/img/media/079aa5fe6c03a2ade8ec81c8caf5c25498c176a1/604_351_2382_1905/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=7f29c3473d52012aed2caf5c41b9dcab",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
+   "title": "Australia v New Zealand: third men’s Test, day three – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
+   "published": "2026-12-27T22:34:52.000Z",
+   "description": "Updates from the Boxing Day Test at the MCGPlay starts in Melbourne at 10am local/12pm NZDTGet our cricket newsletter The Spin | Get in touch with an emailWeatherWall: Absolutely no rain anywhere on a forecast today, which is wonderful news. Less won...",
+   "image": "https://i.guim.co.uk/img/media/55206613cfb9bb2d43d7e9655beae8b0e94ac856/343_0_3250_2600/master/3250.jpg?width=140&quality=85&auto=format&fit=max&s=3d2559605128db73cd3b7a03610be22e",
+   "tags": [
+    "Australia cricket team",
+    "New Zealand cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+   "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "published": "2026-12-27T22:33:48.000Z",
+   "description": "Preliminary results give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student...",
+   "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
+   "tags": [
+    "Serbia",
+    "Europe",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
+   "title": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
+   "published": "2026-12-27T21:59:58.000Z",
+   "description": "Cleveland’s playoff hopes take hit against BaltimoreMiami lose to Chargers in battle of NFL’s worstJets backup Klubnik steps up to thrash PatriotsPanthers spoil Howard’s debut as Steelers QBTyler Loop kicked a 44-yard field goal with six seconds left...",
+   "image": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=4c45c5b56fe406697dc235c0b182c664",
+   "tags": [
+    "NFL",
+    "Sport",
+    "US sports"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+   "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaption",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+   "published": "2026-12-27T21:55:01.000Z",
+   "description": "Cliches and awful accents abound in this dark and dingy production – which even the likes of Kit Harington as heroic Sydney Carton can’t drag out of the doldrumsParis, 1764, and the air is heavy with exposition. “Lucie? We ’ave to leave,” Frenches a ...",
+   "image": "https://i.guim.co.uk/img/media/8c9abc5e8bf038ca131320a50d76398ba5c6c6e6/158_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=dc119506dbe8d53ae34be65836a56cac",
+   "tags": [
+    "Television & radio",
+    "Culture",
+    "Period drama (TV)"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "published": "2026-12-27T21:47:29.000Z",
+   "description": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with FoxDonald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspo...",
+   "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+   "tags": [
+    "Trump administration",
+    "Cuba",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+   "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+   "link": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+   "published": "2026-12-27T21:25:36.000Z",
+   "description": "It was easy to wonder where the goal was coming from, the spark to blow open an attritional and physical contest. It was also possible to wonder how this Arsenal team were clear at the top of the Premier League. Because not for the first time in rece...",
+   "image": "https://i.guim.co.uk/img/media/343a73efd690e599404acf7656c006f03cb50599/1242_487_3192_2555/master/3192.jpg?width=140&quality=85&auto=format&fit=max&s=5fec353d156a8030e57d7e372cb4ac3c",
+   "tags": [
+    "Premier League",
+    "Crystal Palace",
+    "Arsenal"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+   "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+   "published": "2026-12-27T20:55:45.000Z",
+   "description": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the yearA ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’...",
+   "image": "https://i.guim.co.uk/img/media/6b04885fa3fa12ad7768625ee270d80d43a3429f/692_0_6892_5517/master/6892.jpg?width=140&quality=85&auto=format&fit=max&s=2bea810af9012a0fd0400068d4f891fd",
+   "tags": [
+    "US weather",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+   "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+   "published": "2026-12-27T20:34:30.000Z",
+   "description": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midtermsDonald Trump’s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting tha...",
+   "image": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=5be64bf61bba7b8da42b2296ad454400",
+   "tags": [
+    "Donald Trump Jr",
+    "Donald Trump",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+   "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+   "published": "2026-12-27T19:10:43.000Z",
+   "description": "Bat flung in frustration strikes England supporterRabada lauds Atkinson after crucial inningsCricket South Africa has apologised to a member of England’s Barmy Army supporters group who was struck accidentally by a bat after Aiden Markram’s dismissal...",
+   "image": "https://i.guim.co.uk/img/media/c01381f51e5e2641bd2dc7e8e73e5eac28284b75/0_0_1662_1329/master/1662.jpg?width=140&quality=85&auto=format&fit=max&s=d86efffeff95bcf500058601b5c75149",
+   "tags": [
+    "England in South Africa 2026-27",
+    "South Africa cricket team",
+    "England cricket team"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
    "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
@@ -4036,16 +4234,16 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-   "title": "PDC World Darts third round: Beau Greaves and Luke Littler in action – live",
-   "link": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-   "published": "2026-12-27T18:30:00.000Z",
-   "description": "Greaves up against Jack Drayton, second in session World No 1 to take on Williams in final session of the dayGood evening and welcome to a bumper night of darts at Alexandra Palace. The world championship revs up after Christmas, with crucial game af...",
-   "image": "https://i.guim.co.uk/img/media/888b49ae215a8279ffa099c251e8d5f5ce9b3ecf/284_0_2433_1947/master/2433.jpg?width=140&quality=85&auto=format&fit=max&s=1d16388c4c64581101e0307737f3fdd5",
+   "id": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+   "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+   "link": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+   "published": "2026-12-27T18:40:31.000Z",
+   "description": "Marcus Rashford’s first goal for Manchester United in more than two years arrived on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom of the Premier League.The last time the forward from Wy...",
+   "image": "https://i.guim.co.uk/img/media/ed74be8ec0f6ee3b797b76644642af93778a0dfe/568_160_2842_2274/master/2842.jpg?width=140&quality=85&auto=format&fit=max&s=46eca14437297ed59cd3bcbe6eae92a2",
    "tags": [
-    "PDC World Darts Championship",
-    "Darts",
-    "Sport"
+    "Premier League",
+    "Manchester United",
+    "Nottingham Forest"
    ]
   },
   {
@@ -4053,12 +4251,12 @@
    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
    "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
    "published": "2026-12-27T18:18:58.000Z",
-   "description": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant groupIsrael has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israel...",
+   "description": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commanderIsrael has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli...",
    "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=140&quality=85&auto=format&fit=max&s=1ced50839046bbba749dfb0c6ab07c7b",
    "tags": [
     "Israel",
     "Lebanon",
-    "World news"
+    "Hezbollah"
    ]
   },
   {
@@ -4334,7 +4532,7 @@
    "title": "I walked crotch-first into a bollard. That wasn’t the worst part",
    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/walking-crotch-first-into-a-bollard-wasnt-the-worst-part",
    "published": "2026-12-27T14:00:55.000Z",
-   "description": "Upon my return to the office, my phone started to vibrate slowly and then very quickly on my deskIt had been 100 years since the Easter Rising, the six-day rebellion which set the stage for Irish independence. People were getting ready to mark it wit...",
+   "description": "Upon my return to the office, my phone started to vibrate slowly and then very quickly on my deskIt had been 100 years since the Easter Rising, the six-day rebellion that set the stage for Irish independence. People were getting ready to mark it with...",
    "image": "https://i.guim.co.uk/img/media/edb67d2b948aa29ea5a479fe46938af7d7b9bf91/0_167_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=ea933815ce1f6089c1247393cdc06602",
    "tags": [
     "Social media",
@@ -4359,7 +4557,7 @@
    "title": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
    "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
    "published": "2026-12-27T14:00:54.000Z",
-   "description": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon. ‘Even in one day,’ he writes, ‘I know I missed so much’I started taking photographs during my freshman year at community college. My friend, a bass ...",
+   "description": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon. ‘Even in one day,’ he writes, ‘I know I missed so much’Get our weekend culture and lifestyle emailI started taking photographs during my freshman ye...",
    "image": "https://i.guim.co.uk/img/media/204db8046fc163c243a1a0f7bd1f6ca6cf49a906/72_0_2165_1732/master/2165.jpg?width=140&quality=85&auto=format&fit=max&s=ab1485e01ffe344a2c4ef6a9a1e21a13",
    "tags": [
     "Photography",
@@ -4398,7 +4596,7 @@
    "title": "How to have an existential crisis and (kind of) enjoy it | Nadine Levy",
    "link": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
    "published": "2026-12-27T14:00:53.000Z",
-   "description": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I chose to take a leaf out of the BuddhistsA friend of mine is a clown. Like, a literal clown. That’s her job. She has clowned in theatres, public squares, a...",
+   "description": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I choose to follow the example of a good BuddhistGet our weekend culture and lifestyle emailA friend of mine is a clown. Like, a literal clown. That’s her jo...",
    "image": "https://i.guim.co.uk/img/media/8337e1b96958e1202d822be2d7425ccbecd698be/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=b205e157e4397ee71c10e5dd7773b875",
    "tags": [
     "Psychology",
