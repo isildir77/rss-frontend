@@ -1,6 +1,24 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "d82db636-c3d5-4843-bea3-8707f2d64dda",
+   "title": "Serbs vote for president to succeed Vučić in new political era",
+   "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+   "published": "2026-12-27T11:44:46.000Z",
+   "description": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5fcd72fc-b2ab-4325-b88c-a7dfe0c63e23.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+   "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "published": "2026-12-27T10:27:15.000Z",
+   "description": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd04712ae-58fd-40b6-9368-9bf7bfdda781.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "688da54d-66e7-4abe-8309-915ecbc58cbc",
    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
    "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
@@ -3264,10 +3282,126 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "published": "2026-12-27T13:25:20.000Z",
+   "description": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "Research",
+    "Federal Aid (US)",
+    "Federal Budget (US)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+   "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+   "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+   "published": "2026-12-27T13:01:00.000Z",
+   "description": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Missing Persons",
+    "Kidnapping and Hostages",
+    "Grief (Emotion)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
+   "title": "News in Motion",
+   "link": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
+   "published": "2026-12-27T12:37:24.000Z",
+   "description": "We look back on the year in video reporting.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/27themorning-nl-TOP/27themorning-nl-TOP-mediumSquareAt3X.gif",
+   "tags": [
+    "internal-storyline-no",
+    "internal-open-access-from-nl",
+    "Video Recordings, Downloads and Streaming"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html",
+   "title": "An Ode to Jell-O",
+   "link": "https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html",
+   "published": "2026-12-27T12:00:14.000Z",
+   "description": "As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27cushing-bhlp/27cushing-bhlp-mediumSquareAt3X.jpg",
+   "tags": [
+    "Gelatin",
+    "Desserts",
+    "Food"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+   "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+   "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+   "published": "2026-12-27T11:28:51.000Z",
+   "description": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+   "tags": [
+    "Missing Persons",
+    "Murders, Attempted Murders and Homicides",
+    "Cheerleaders"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+   "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "published": "2026-12-27T10:01:46.000Z",
+   "description": "The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-altman-house-01-lhtf/24nat-altman-house-01-lhtf-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Building (Construction)",
+    "Doomsday"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "title": "How Ukraine Is Fighting Russia Around the World",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "published": "2026-12-27T10:01:00.000Z",
+   "description": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Russian Invasion of Ukraine (2022)",
+    "Drones (Pilotless Planes)",
+    "Budanov, Kyrylo"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+   "title": "Have We Been Thinking About Dementia Care All Wrong?",
+   "link": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+   "published": "2026-12-27T10:00:33.000Z",
+   "description": "The world’s first “dementia village” helps residents embrace the “dignity of risk.”",
+   "image": "https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg",
+   "tags": [
+    "Elder Care",
+    "Dementia",
+    "Nursing Homes"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "published": "2026-12-27T07:17:21.000Z",
+   "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel",
+    "Netanyahu, Benjamin",
+    "Eisenkot, Gadi"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
    "title": "The Year 2026, in 10 Charts",
    "link": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
-   "published": "2026-12-27T06:00:11.000Z",
+   "published": "2026-12-27T06:00:12.000Z",
    "description": "The year’s biggest political and economic trends.",
    "image": "https://static01.nyt.com/images/2026/12/27/opinion/27rattner-still/27rattner-still-mediumSquareAt3X-v4.png",
    "tags": [
@@ -3284,9 +3418,22 @@
    "description": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
    "tags": [
-    "Russian Invasion of Ukraine (2022)",
-    "European Union",
-    "GRU (Russia)"
+    "Politics and Government",
+    "Elections",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "title": "10 Ways Science Is Under Siege",
+   "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "published": "2026-12-27T03:13:57.000Z",
+   "description": "President Trump has shaken the American research engine to its core.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
+   "tags": [
+    "Science and Technology",
+    "Research",
+    "Colleges and Universities"
    ]
   },
   {
@@ -3300,19 +3447,6 @@
     "Law and Legislation",
     "Self-Defense",
     "Assaults"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "published": "2026-12-27T00:02:46.000Z",
-   "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
-   "tags": [
-    "Israel",
-    "Netanyahu, Benjamin",
-    "Eisenkot, Gadi"
    ]
   },
   {
@@ -3747,6 +3881,637 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+   "title": "South Africa v England: second Test, day two – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+   "published": "2026-12-27T14:19:59.000Z",
+   "description": "Second Test over-by-over updates from 8am GMT You can email Taha with your thoughts9th over: England 30-1 (Gay 11, Smith 9) Paterson draws Smith into a poke outside off and the batter is lucky not to nick off. Shot! Smith gets on the front foot and b...",
+   "image": "https://i.guim.co.uk/img/media/350e4e3e844b04c0a548eb409a082746f2d5c5d3/395_0_1952_1562/master/1952.jpg?width=140&quality=85&auto=format&fit=max&s=a6863f89f24fb27e922b4d690741c78e",
+   "tags": [
+    "England in South Africa 2026-27",
+    "South Africa cricket team",
+    "England cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+   "title": "Coventry City v Chelsea: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+   "published": "2026-12-27T14:19:29.000Z",
+   "description": "⚽️ Premier League updates from 2pm GMT kick-off⚽️ Premier League table | Top scorers | Email MichaelFrank Lampard, Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench:Rudoni had h...",
+   "image": "https://i.guim.co.uk/img/media/0bd62703f91fc7a4a82638fe1f6e89d1e8d5239d/419_0_4188_3351/master/4188.jpg?width=140&quality=85&auto=format&fit=max&s=662c35c0d49bf897ce8a77f6c525da09",
+   "tags": [
+    "Premier League",
+    "Coventry City",
+    "Chelsea"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/27/festive-horse-racing-kempton-leopardstown-latest-updates-news",
+   "title": "Festive action continues with big races from Kempton and Leopardstown: horse racing – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/27/festive-horse-racing-kempton-leopardstown-latest-updates-news",
+   "published": "2026-12-27T14:15:48.000Z",
+   "description": "Racing updates from Surrey, County Dublin and more Email Tony with your thoughts | Sign up for the Recap1 Broomfield Aderra 12/1    2 Star Of Honour 11/1    3 Presenting Doy 4/1HEREFORD 1.30pm, MARES’ HANDICAP CHASE      And they’re off for the telly...",
+   "image": "https://i.guim.co.uk/img/media/08e725aa088592f4b6cf6dead25ae12d5dfd4116/430_0_4035_3230/master/4035.jpg?width=140&quality=85&auto=format&fit=max&s=9fc8229e3c75d3a4165c7174092ccc64",
+   "tags": [
+    "Horse racing",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/28/walking-crotch-first-into-a-bollard-wasnt-the-worst-part",
+   "title": "I walked crotch-first into a bollard. That wasn’t the worst part",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/walking-crotch-first-into-a-bollard-wasnt-the-worst-part",
+   "published": "2026-12-27T14:00:55.000Z",
+   "description": "Upon my return to the office, my phone started to vibrate slowly and then very quickly on my deskIt had been 100 years since the Easter Rising, the six-day rebellion which set the stage for Irish independence. People were getting ready to mark it wit...",
+   "image": "https://i.guim.co.uk/img/media/edb67d2b948aa29ea5a479fe46938af7d7b9bf91/0_167_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=ea933815ce1f6089c1247393cdc06602",
+   "tags": [
+    "Social media",
+    "Media"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "title": "How snacks are attempting a healthy makeover with a protein injection",
+   "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+   "published": "2026-12-27T14:00:55.000Z",
+   "description": "Some experts worry consumers are paying a heavy premium to meet a need many don’t haveThere are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients yo...",
+   "image": "https://i.guim.co.uk/img/media/44382759a3aad82413b5ee17081b58cccb3da308/185_0_6765_5412/master/6765.jpg?width=140&quality=85&auto=format&fit=max&s=d2ab9c00997ccabd5c3ab4cf65172116",
+   "tags": [
+    "Snacks",
+    "Nutrition",
+    "Ultra-processed foods"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+   "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+   "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+   "published": "2026-12-27T14:00:54.000Z",
+   "description": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICOReform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general electi...",
+   "image": "https://i.guim.co.uk/img/media/67c8e67982d47767f0c52fdefbeab9781003d11f/789_0_5964_4771/master/5964.jpg?width=140&quality=85&auto=format&fit=max&s=7dbb2657dbbbdb8e6041d3c22db7194e",
+   "tags": [
+    "Reform UK",
+    "Nigel Farage",
+    "E-petitions"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
+   "title": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
+   "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
+   "published": "2026-12-27T14:00:54.000Z",
+   "description": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon. ‘Even in one day,’ he writes, ‘I know I missed so much’I started taking photographs during my freshman year at community college. My friend, a bass ...",
+   "image": "https://i.guim.co.uk/img/media/204db8046fc163c243a1a0f7bd1f6ca6cf49a906/72_0_2165_1732/master/2165.jpg?width=140&quality=85&auto=format&fit=max&s=ab1485e01ffe344a2c4ef6a9a1e21a13",
+   "tags": [
+    "Photography",
+    "Books",
+    "Art and design"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-kindness-of-strangers-trainee-reporter-seeking-impossible-interview",
+   "title": "The kindness of strangers: As an intimidated trainee reporter, I was granted a seemingly impossible interview",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-kindness-of-strangers-trainee-reporter-seeking-impossible-interview",
+   "published": "2026-12-27T14:00:54.000Z",
+   "description": "It was late one night in 1972 and the UK had just emerged from the first miners’ strike. I was a junior journalist at the BBC, suddenly tasked with a missionRead more in the kindness of strangers seriesI was holding a sausage roll when a news editor ...",
+   "image": "https://i.guim.co.uk/img/media/36ec20c53a077d6c3a20438d547316e8007aade3/0_0_1959_1568/master/1959.png?width=140&quality=85&auto=format&fit=max&s=39d10cc326d584bb292c38d89e2e4aa4",
+   "tags": [
+    "Life and style",
+    "BBC",
+    "Australian lifestyle"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "published": "2026-12-27T14:00:53.000Z",
+   "description": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternativeFor years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very ...",
+   "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Society",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
+   "title": "How to have an existential crisis and (kind of) enjoy it | Nadine Levy",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
+   "published": "2026-12-27T14:00:53.000Z",
+   "description": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I chose to take a leaf out of the BuddhistsA friend of mine is a clown. Like, a literal clown. That’s her job. She has clowned in theatres, public squares, a...",
+   "image": "https://i.guim.co.uk/img/media/8337e1b96958e1202d822be2d7425ccbecd698be/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=b205e157e4397ee71c10e5dd7773b875",
+   "tags": [
+    "Psychology",
+    "Health & wellbeing",
+    "Philosophy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+   "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal | Jonathan Horn",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+   "published": "2026-12-27T14:00:52.000Z",
+   "description": "Whether it was Usman Khawaja’s explosive book or a missed opportunity for gambling reform, Australian sport had nearly as many lows as highsThis story was a runaway train and very much of its era. It prompted comment from the prime minister, the gove...",
+   "image": "https://i.guim.co.uk/img/media/b8d881c14fa2ec526d07990055a939ef5d8df142/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=634a723337982c3c07ae29422cc56214",
+   "tags": [
+    "Australia sport",
+    "Sydney Swans",
+    "AFL"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/philippa-dunne-actor-writer-looks-back-anne-motherland-amandaland",
+   "title": "Philippa Dunne looks back: ‘Anne in Motherland is me at 13, trying to fit in’",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/philippa-dunne-actor-writer-looks-back-anne-motherland-amandaland",
+   "published": "2026-12-27T14:00:52.000Z",
+   "description": "The actor and writer on zoning out at school, finding her tribe on the Dublin comedy circuit, and being in awe of Joanna LumleyBorn in County Dublin in 1981 and raised in County Mayo, Philippa Dunne is an actor and writer. After years of performing o...",
+   "image": "https://i.guim.co.uk/img/media/99b916511958892e40c124c43a4b6a47ebd45204/0_1190_4454_3561/master/4454.jpg?width=140&quality=85&auto=format&fit=max&s=c3ee2d4f3f354a713eae4b4728798a42",
+   "tags": [
+    "Family",
+    "Life and style",
+    "Photography"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+   "title": "Natural return: New Yorkers can now choose to be composted after death",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+   "published": "2026-12-27T13:00:51.000Z",
+   "description": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that...",
+   "image": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=140&quality=85&auto=format&fit=max&s=6fc34cd44b7af4f209866bb1c8e2ec19",
+   "tags": [
+    "New York",
+    "Death and dying",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/27/how-to-make-the-perfect-raw-brussels-sprout-salad-recipe",
+   "title": "How to make the perfect raw brussels sprout salad – recipe | Felicity Cloake's How to make the perfect…",
+   "link": "https://www.theguardian.com/food/2026/dec/27/how-to-make-the-perfect-raw-brussels-sprout-salad-recipe",
+   "published": "2026-12-27T13:00:51.000Z",
+   "description": "The unfairly maligned seasonal vegetable has rare power when served raw. Here’s how to build a flavourful salad around your surplus sproutsWhile I acknowledge that some people appear to have a genetic excuse for hating brussels sprouts, I’m convinced...",
+   "image": "https://i.guim.co.uk/img/media/3c7c336b70886a48400581be030792b844a9e7d6/1072_1880_3673_2938/master/3673.jpg?width=140&quality=85&auto=format&fit=max&s=6fca49b31a2e27633ccc8a834fbe2bc0",
+   "tags": [
+    "Food",
+    "Salad",
+    "Fruit"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "published": "2026-12-27T12:44:01.000Z",
+   "description": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the ...",
+   "image": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=12f1c9112e99ca394706001337ae861c",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
+   "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
+   "published": "2026-12-27T12:00:52.000Z",
+   "description": "Unrealized hopes and exorbitant costs have made me a New Year’s hater. Then again, it’s a nice chance to wear a suitI hate to offer up such terrible news at a moment like this, but it’s time to start prepping for New Year’s Eve.More than 300 days hav...",
+   "image": "https://i.guim.co.uk/img/media/814d1e808bd3c582e16e334e45d545d14a194563/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=bf9ea2b3bc38f1f5ed7b5e83033edba2",
+   "tags": [
+    "New year",
+    "Life and style",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell",
+   "title": "The party that went wrong: it started at 11am – and no one wanted to be there. Welcome to hell",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell",
+   "published": "2026-12-27T12:00:52.000Z",
+   "description": "The occasion was a pro-celebrity golf gathering and, when the fog came down, the golfers couldn’t play. Instead, the ‘celebrations’ beganThe event was a pro-celebrity golf tournament in St Andrews and the year was around 2001. The question of what th...",
+   "image": "https://i.guim.co.uk/img/media/58c5cc0a6218946a174ef2b16ec3899b86c37a6a/58_0_2572_2058/master/2572.jpg?width=140&quality=85&auto=format&fit=max&s=dc4eaf6c66f8efe822e411615e7a3806",
+   "tags": [
+    "Life and style",
+    "Golf",
+    "Michael Douglas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
+   "title": "Nostalgia is in – but constantly hankering for the past has made me miserable",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
+   "published": "2026-12-27T12:00:51.000Z",
+   "description": "The 90s and 00s are undergoing a rose-tinted revival, but for me looking back has always been painful. Can I learn to break the cycle and find happiness in the here and now?On my fourth birthday, I had a meltdown. It was November 1988, Kylie was in t...",
+   "image": "https://i.guim.co.uk/img/media/f24d02aaf92a8c8b989bd378c4e81a595bc208dd/73_0_4991_3992/master/4991.jpg?width=140&quality=85&auto=format&fit=max&s=7a1a855951872383aa140d71611e8507",
+   "tags": [
+    "Life and style",
+    "Mental health",
+    "Memory"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/dining-across-the-divide-neil-kai",
+   "title": "Dining across the divide: ‘As a Green, I’d never met anyone who’d worked in the oil and gas industry before’",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/dining-across-the-divide-neil-kai",
+   "published": "2026-12-27T12:00:50.000Z",
+   "description": "A retired Shell executive and a young climate ​a​dvocate debate ​the impact o​f​ fossil fuels around the world. Can they find a middle ground?• Want to meet someone from across the divide? Click here to find out howNeil, 64, EdinburghOccupation Retir...",
+   "image": "https://i.guim.co.uk/img/media/9d485f26f25980ff49f20dd6daadf70f895d5388/1590_590_4582_3666/master/4582.jpg?width=140&quality=85&auto=format&fit=max&s=d2d72ca18843e4807eb075ead3ee8dc1",
+   "tags": [
+    "Life and style",
+    "Social trends",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/27/secret-tip-christmas-spirit-german-kosmische-music",
+   "title": "My secret tip for getting into the Christmas spirit? Listen to some German kosmische musik | John Harris",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/27/secret-tip-christmas-spirit-german-kosmische-music",
+   "published": "2026-12-27T12:00:49.000Z",
+   "description": "At this time of year, it’s important to keep the world’s sense of all-consuming dread at bay. Let these songs help you with thatDifferent people inevitably mark the first stirrings of the festive spirit in their own different ways. Reflecting the fac...",
+   "image": "https://i.guim.co.uk/img/media/1016582b87bf341eddb40a7045763e7fc0da9072/0_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=3d3699f61c9e22ba351cf3047e0822d2",
+   "tags": [
+    "Pop and rock",
+    "Christmas",
+    "Germany"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "published": "2026-12-27T11:27:19.000Z",
+   "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The poli...",
+   "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+   "tags": [
+    "Nigeria",
+    "Africa",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
+   "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
+   "published": "2026-12-27T11:00:49.000Z",
+   "description": "The outgoing Florida governor may not run for president in 2028, but experts say he views himself as a beacon to the extremities of the Republican partyOne man not even on the ballot during the Republican party’s shellacking in last month’s US midter...",
+   "image": "https://i.guim.co.uk/img/media/6f973cc5f10d2c354a3fb9a071b5bd8b55d53a6d/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=cde66d2e5ecc924d5dd52ae0084138d8",
+   "tags": [
+    "Ron DeSantis",
+    "Republicans",
+    "Florida"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/27/christmas-leftover-vegetables-tarte-tatin-recipe-georgina-hayden",
+   "title": "Georgina Hayden’s recipe for Christmas leftover veg tarte tatin",
+   "link": "https://www.theguardian.com/food/2026/dec/27/christmas-leftover-vegetables-tarte-tatin-recipe-georgina-hayden",
+   "published": "2026-12-27T11:00:49.000Z",
+   "description": "You might find yourself saving Christmas veggie leftovers on purpose just to make this fabulously moreish savoury tartWhile this recipe was developed to solve the annual “what to do with leftover Christmas veg” dilemma, it is so delicious that we now...",
+   "image": "https://i.guim.co.uk/img/media/d75a827d5072975dc49842ce4cb828ebce8ee125/1138_2193_3290_2631/master/3290.jpg?width=140&quality=85&auto=format&fit=max&s=a803b9916e064280a9de1a37a61c9611",
+   "tags": [
+    "Food",
+    "Vegetables",
+    "Christmas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/this-is-how-we-do-it-he-is-my-plaything",
+   "title": "This is how we do it: ‘He is my plaything – but I’d never spank him for forgetting a household chore’",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/this-is-how-we-do-it-he-is-my-plaything",
+   "published": "2026-12-27T11:00:48.000Z",
+   "description": "Max loves to submit to Florence in the bedroom – but when it comes to parenting and domesticity, they strive to be equals • How do you do it? Share the story of your sex life, anonymouslyHe first told me he loved me when we were having sex in the mis...",
+   "image": "https://i.guim.co.uk/img/media/f4214bcdfa7cae3f682fd52458d19f94136a9603/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=d38d7adee2f29233f477619f34f2edf0",
+   "tags": [
+    "Sex",
+    "Relationships",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
+   "title": "Sunsets, surfing and a rocket launch: photos of the weekend",
+   "link": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
+   "published": "2026-12-27T10:37:04.000Z",
+   "description": "The Guardian’s picture editors select photographs from around the world Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/3f7475d67e11e726f90121a2235fb39d5355cbee/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=ce94868ded104b9f8f9b87f2ce619e44",
+   "tags": []
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+   "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+   "published": "2026-12-27T10:34:07.000Z",
+   "description": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over...",
+   "image": "https://i.guim.co.uk/img/media/2ff090f6e128ef5c381d55b3cf82a1ecc2474bd5/1249_0_6245_4998/master/6245.jpg?width=140&quality=85&auto=format&fit=max&s=1ffef6a1db70fe9b36f127f55c671e05",
+   "tags": [
+    "Cats",
+    "Pets",
+    "Animals"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+   "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
+   "link": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+   "published": "2026-12-27T10:00:48.000Z",
+   "description": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birdsIt is a romantic symbol of true love – and a bird immortalised in Christmas song – but what the endanger...",
+   "image": "https://i.guim.co.uk/img/media/06cb55a28910b7be789d303e361437205f585b59/820_164_4092_3275/master/4092.jpg?width=140&quality=85&auto=format&fit=max&s=b6777b75c553eb009b7d4781041e9baa",
+   "tags": [
+    "Birds",
+    "Wildlife",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+   "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+   "link": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+   "published": "2026-12-27T10:00:48.000Z",
+   "description": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to dateIn some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There h...",
+   "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=0c82469b82ab30be9dbd1cf2d1905345",
+   "tags": [
+    "Film",
+    "La Bola Negra",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books",
+   "title": "The resolution I kept: I found the secret to reading more books",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books",
+   "published": "2026-12-27T10:00:48.000Z",
+   "description": "In 2025, I read 14 books. In 2026, 41. Along the way, I have learned a lot about myself and my tastes – and enjoyed the dopamine hit of exercising my brainLast year this very publication accidentally shamed me into changing my life. I’d been asked to...",
+   "image": "https://i.guim.co.uk/img/media/d853d13e225602630a00b52fcd055b815944eff4/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=f0c76a538fe3e02f932ef38ada142603",
+   "tags": [
+    "Christmas",
+    "Life and style",
+    "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+   "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+   "published": "2026-12-27T10:00:47.000Z",
+   "description": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedyWhen Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was r...",
+   "image": "https://i.guim.co.uk/img/media/94971fad146e6484320fde1ab5212d94456edaf1/260_0_4204_3363/master/4204.jpg?width=140&quality=85&auto=format&fit=max&s=0a7b621ff9edbf8892fc10ef58324d5f",
+   "tags": [
+    "Exhibitions",
+    "Charles Dickens",
+    "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+   "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+   "published": "2026-12-27T10:00:47.000Z",
+   "description": "Major was admired by John Berger and considered superior to LS Lowry – by Lowry himself. But the Wigan-born artist lived in squalor and died relatively unknown. Now though his masterpieces may finally see the lightAt the turn of the millennium in Bon...",
+   "image": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=140&quality=85&auto=format&fit=max&s=8cba4b8cef35c84cc2c1e2cd46995da6",
+   "tags": [
+    "Art and design",
+    "Art",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+   "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "published": "2026-12-27T09:45:53.000Z",
+   "description": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin NetanyahuIsrael’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new p...",
+   "image": "https://i.guim.co.uk/img/media/da6429711ead8ac290ec47746ce2c5f0665c7bb9/190_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=dc58f6deda1924d82bdb13785a4e3c96",
+   "tags": [
+    "Israel",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+   "title": "Was 2026 the beginning  of a progressive revival? – video",
+   "link": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+   "published": "2026-12-27T09:11:36.000Z",
+   "description": "In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hungary.These fr...",
+   "image": "https://i.guim.co.uk/img/media/f25a80fa42eefc92e4319dac2ff7c9d77a0b85f1/361_0_3992_3193/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=d9a20f0d3f687e31bcecfc15e03b8f18",
+   "tags": [
+    "World news",
+    "Brazil",
+    "US midterm elections 2026"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+   "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+   "link": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+   "published": "2026-12-27T09:00:46.000Z",
+   "description": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing?The first song I fell in love with    It’s Alright by East 17. When that came out, ...",
+   "image": "https://i.guim.co.uk/img/media/523f3f7baf865906a22d153005d0cddc4c2c3bf7/0_0_1428_1142/master/1428.jpg?width=140&quality=85&auto=format&fit=max&s=bf02baadc6bf239dc74332b9a5f7f750",
+   "tags": [
+    "Music",
+    "Playlists",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
+   "title": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
+   "published": "2026-12-27T08:05:37.000Z",
+   "description": "Late wickets give home side hope in compelling day two at MCGCummins scores brave half-century as Ravindra takes four with ballAustralia’s bowlers and a fighting Pat Cummins have given the home side hope in the Boxing Day Test against a stoic New Zea...",
+   "image": "https://i.guim.co.uk/img/media/00fdb99cf9a568c9833b88a0d98d95ba887f4174/531_0_3654_2925/master/3654.jpg?width=140&quality=85&auto=format&fit=max&s=dee5a27fddc125ab4c262defa7f1a12b",
+   "tags": [
+    "Cricket",
+    "Australia cricket team",
+    "New Zealand cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+   "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+   "published": "2026-12-27T08:00:47.000Z",
+   "description": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preservedHundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise t...",
+   "image": "https://i.guim.co.uk/img/media/5a16f720d821d1a4029ea54f36a374a83c1bfb89/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=682a91b244892c7b644618d12b889d45",
+   "tags": [
+    "Radio",
+    "Radio industry",
+    "Grime"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+   "title": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
+   "link": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+   "published": "2026-12-27T08:00:46.000Z",
+   "description": "Unesco added Iceland’s swimming pool culture to its list of intangible cultural heritage in December 2025. Photographer Jonathan Browning documented how this looks in reality at public pools, tourist lagoons and a natural spring in the hills At half ...",
+   "image": "https://i.guim.co.uk/img/media/cef60270c09d0e17f0519ca525543f2d63efb2f5/402_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=086d58bca10de1eaaa3aff4c6e21d4a4",
+   "tags": [
+    "Iceland",
+    "Swimming",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+   "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+   "link": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+   "published": "2026-12-27T08:00:46.000Z",
+   "description": "Cinematographers and colourists explain how changing technology, visual fashions and a desire for realism have shaped what we see on screenWhen the first trailer for HBO’s new Harry Potter series was released, viewers were quick to point out one thin...",
+   "image": "https://i.guim.co.uk/img/media/041b69c324e01a7d2b0c15d416c95057c3f54200/361_0_3593_2875/master/3593.jpg?width=140&quality=85&auto=format&fit=max&s=fafebddb8540b44021a28ef21e0e1ce0",
+   "tags": [
+    "Film",
+    "Harry Potter TV series",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+   "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+   "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+   "published": "2026-12-27T08:00:45.000Z",
+   "description": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitorsLined up in a depot in east London are members of Eurostar’s original and newer fleet; more or less the same to the untrained ...",
+   "image": "https://i.guim.co.uk/img/media/4640c160f2282b57db248c2717cbba4689da4604/1297_522_3888_3110/master/3888.jpg?width=140&quality=85&auto=format&fit=max&s=d8e06ba6972163475e79fab3be344de4",
+   "tags": [
+    "Eurostar",
+    "Virgin Trains",
+    "Rail transport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+   "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "published": "2026-12-27T07:15:17.000Z",
+   "description": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India...",
+   "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d",
+   "tags": [
+    "Sheikh Hasina",
+    "Bangladesh",
+    "India"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap",
+   "title": "Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap",
+   "link": "https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap",
+   "published": "2026-12-27T07:00:46.000Z",
+   "description": "It's that odd time between Christmas and new year: nobody knows what day it is, the whole family is on the sofa and someone has to choose what to watch. Carys and Lanre each bring a contender, and Lanre has three rules for getting it right.First up i...",
+   "image": "https://i.guim.co.uk/img/media/b1c1b6cb359faf043731dbbc54297e2ca5b07306/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=d70f2a755f11d3cf60904eb55bfaf8f6",
+   "tags": [
+    "Culture",
+    "Film",
+    "Eddie Murphy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+   "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+   "published": "2026-12-27T07:00:46.000Z",
+   "description": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediatelyDrug-driving has a high price – but rollout of roadside tests offers hopePolice chiefs are calling for extra powers to temporarily seize the licences of...",
+   "image": "https://i.guim.co.uk/img/media/2cb9c50e9113f88d80e71d2265e85336dcd459f3/0_0_2915_2332/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=5b5c8eca861f049ef30894de1306bc68",
+   "tags": [
+    "Police",
+    "Drugs policy",
+    "Road safety"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "published": "2026-12-27T07:00:46.000Z",
+   "description": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicksThe practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out ...",
+   "image": "https://i.guim.co.uk/img/media/e23cc3017669985fd6ed8947a4928dfd731e4da6/0_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=078a83551992851b57a3b4ef55d70213",
+   "tags": [
+    "Animal welfare",
+    "European Union",
+    "European Commission"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe",
+   "title": "The best year: Taskmaster, Peep Show, David Cameron piggate? It’s no contest – 2015 was the funniest year of all | Sara Pascoe",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe",
+   "published": "2026-12-27T07:00:45.000Z",
+   "description": "Granted, I couldn’t care less about comedy that happened before I was born. But you can’t beat a year that also brought Catastrophe, Chewing Gum and LadhoodHumans have existed in their modernish form for about 300,000 years. Have we always laughed fo...",
+   "image": "https://i.guim.co.uk/img/media/355af75fa2dc80ecdc83782ba0c5e2eb3a0105fa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=de8d9ee4809a6ddecec03e65f5ccc4c4",
+   "tags": [
+    "Comedy",
+    "TV comedy",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+   "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+   "link": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+   "published": "2026-12-27T07:00:45.000Z",
+   "description": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselvesIt has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre exp...",
+   "image": "https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=140&quality=85&auto=format&fit=max&s=98d6dcf26f44d0b435400fc0744458ad",
+   "tags": [
+    "Gadgets",
+    "Technology",
+    "Consumer affairs"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+   "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+   "published": "2026-12-27T07:00:44.000Z",
+   "description": "From Mike Tyson to Melania Trump, Larry David in a powdered wig and Claudia Winkleman’s ill-fated chatshow, here are the biggest TV turkeys of 2026We all know what a talented writer and performer Larry David is. That made this historical sketch show ...",
+   "image": "https://i.guim.co.uk/img/media/7fd44ca3585d37356f2bcd6f445bc7b84db6fc6b/159_0_1602_1281/master/1602.jpg?width=140&quality=85&auto=format&fit=max&s=c1050b5648e80cce06f825c598ad90c2",
+   "tags": [
+    "Television",
+    "Television & radio",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+   "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+   "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+   "published": "2026-12-27T07:00:44.000Z",
+   "description": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffendingA heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bristol, the s...",
+   "image": "https://i.guim.co.uk/img/media/d1b2d90396cd27edcb9d433ce0bb45d93a89b0f7/771_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=984e0a25f0be10f48db9aae2c822d751",
+   "tags": [
+    "UK criminal justice",
+    "Prisons and probation",
+    "Crime"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "published": "2026-12-27T07:00:44.000Z",
+   "description": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on m...",
+   "image": "https://i.guim.co.uk/img/media/aabff4f853458f35bcd456433f2861b31ec61b31/0_61_4616_3693/master/4616.jpg?width=140&quality=85&auto=format&fit=max&s=d8c56bff9a04c248d3e9c368d1bf948a",
+   "tags": [
+    "Air transport",
+    "Airline industry",
+    "Business"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+   "title": "What happened in Türkiye? Picking through the wreckage of Cop31",
+   "link": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+   "published": "2026-12-27T07:00:43.000Z",
+   "description": "The fallout from a fractious summit and the fight over climate action• Don’t get Down to Earth delivered to your inbox? Sign up hereBy the time the gavel finally came down on Cop31 at 7.33pm on Sunday in Türkiye, the blame game for its failure had al...",
+   "image": "https://i.guim.co.uk/img/media/ae9ed9a8ec666bcfb5d1242b8e3492dea325639c/909_0_5949_4760/master/5949.jpg?width=140&quality=85&auto=format&fit=max&s=fa52d566e2df8bf58cb9b71775705abd",
+   "tags": [
+    "Environment",
+    "Cop31",
+    "Climate crisis"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
    "title": "Australia v New Zealand: third men’s Test, day two – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
@@ -3765,7 +4530,7 @@
    "link": "https://www.theguardian.com/world/2026/dec/27/there-is-nothing-left-a-ukrainian-womans-escape-from-russian-occupied-oleshky",
    "published": "2026-12-27T06:00:43.000Z",
    "description": "Nadiia Nehra reveals that Russian soldiers dressed as women to evade drones and describes her dramatic evacuationDuring the early months of occupation, Nadiia Nehra remembers the Russian soldiers who arrived in her town of Oleshky as polite. They wou...",
-   "image": "https://i.guim.co.uk/img/media/bb3c86f826fe39ddeac4dbaf8ae0a9dddf2ebce6/943_0_4839_3870/master/4839.jpg?width=140&quality=85&auto=format&fit=max&s=ffab01eed1d82a4e1702a3e057ca05fe",
+   "image": "https://i.guim.co.uk/img/media/8da8625c7efd8d7dc04b774e0d1c5562710b98fd/687_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=bf59d678118752deabb600f156be5bec",
    "tags": [
     "Ukraine",
     "Europe",
@@ -3851,19 +4616,6 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-   "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-   "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-   "published": "2026-12-27T01:52:53.000Z",
-   "description": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people  arrested for threatening elected officials and ‘plotting murder’Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot g...",
-   "image": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=cf1fbc48b02e4247e92c945a438c94a4",
-   "tags": [
-    "Israel",
-    "Gadi Eisenkot",
-    "Benjamin Netanyahu"
-   ]
-  },
-  {
    "id": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
    "title": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
    "link": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
@@ -3874,6 +4626,19 @@
     "Culture",
     "Music",
     "Pop and rock"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
+   "title": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
+   "link": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
+   "published": "2026-12-27T01:17:19.000Z",
+   "description": "Denver Post image casts doubt on decisive turnoverNFL says no clear and obvious evidence to overturn callDefeat ended Denver’s hopes of AFC’s No 1 seedA photo published by the Denver Post suggests that Broncos wide receiver Pat Bryant may have been d...",
+   "image": "https://i.guim.co.uk/img/media/a204591d4dcc086a661b8dae7248754a37f9eabe/191_0_1912_1530/master/1912.jpg?width=140&quality=85&auto=format&fit=max&s=4178c9ade89df1394c645c24c09a8ed4",
+   "tags": [
+    "Denver Broncos",
+    "Buffalo Bills",
+    "NFL"
    ]
   },
   {
@@ -4353,19 +5118,6 @@
     "Counselling and therapy",
     "Rape and sexual assault",
     "Mental health"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "published": "2026-12-26T12:00:22.000Z",
-   "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administrationOn a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The poli...",
-   "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
-   "tags": [
-    "Nigeria",
-    "Africa",
-    "World news"
    ]
   },
   {
