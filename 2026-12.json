@@ -1,10 +1,19 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "4cc65452-7b63-4437-a2aa-cdaa52fc8145",
+   "title": "HSBC cracks down on property loans in Hong Kong",
+   "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+   "published": "2026-12-28T01:31:51.000Z",
+   "description": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0a263ab3-20f0-430c-ab92-cc63875036a7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "120bf049-ffde-40fb-bb4c-41c19b6a989d",
    "title": "Trump says China export controls bill will become law without his signature",
    "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-   "published": "2026-12-27T22:18:51.000Z",
+   "published": "2026-12-27T23:35:47.000Z",
    "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d41a4b1-8022-4d8d-9a24-16c241e54679.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
@@ -13,7 +22,7 @@
    "id": "8f813d2c-bb30-4ab0-8cae-f117cefe6dbb",
    "title": "US builds up military presence near Cuba as speculation of strike mounts",
    "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-   "published": "2026-12-27T20:13:52.000Z",
+   "published": "2026-12-27T22:38:57.000Z",
    "description": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F23a90dba-5878-4aef-b7ed-da316823d343.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
@@ -3377,16 +3386,79 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "published": "2026-12-28T01:58:20.000Z",
+   "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel",
+    "Eisenkot, Gadi",
+    "Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+   "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+   "published": "2026-12-28T01:13:15.000Z",
+   "description": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "United States Defense and Military Forces",
+    "War and Emergency Powers (US)"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
    "title": "Trump Says He Will Not Sign A.I. Chip Bill",
    "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-   "published": "2026-12-27T22:31:25.000Z",
+   "published": "2026-12-28T00:49:46.000Z",
    "description": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg",
    "tags": [
     "United States Politics and Government",
     "Computer Chips",
     "Law and Legislation"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+   "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+   "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+   "published": "2026-12-28T00:48:02.000Z",
+   "description": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+   "tags": [
+    "Murders, Attempted Murders and Homicides",
+    "Sex Crimes",
+    "Arapahoe County (Colo)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "published": "2026-12-28T00:38:53.000Z",
+   "description": "Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27xp-northeaster-storm-bcwp/27xp-northeaster-storm-bcwp-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "Rain",
+    "Coastal Areas",
+    "Snow and Snowstorms"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+   "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+   "published": "2026-12-28T00:26:20.000Z",
+   "description": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "United States International Relations",
+    "Peace Process"
    ]
   },
   {
@@ -3400,31 +3472,6 @@
     "Elder Care",
     "Dementia",
     "Nursing Homes"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
-   "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-   "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
-   "published": "2026-12-27T21:29:11.000Z",
-   "description": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
-   "tags": [
-    "United States Politics and Government",
-    "United States Defense and Military Forces",
-    "War and Emergency Powers (US)"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "published": "2026-12-27T20:48:54.000Z",
-   "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-   "tags": [
-    "Israel",
-    "Eisenkot, Gadi",
-    "Politics and Government"
    ]
   },
   {
@@ -3493,6 +3540,19 @@
    ]
   },
   {
+   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+   "title": "In Yemen, an Ancient Port City Girds for War",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+   "published": "2026-12-27T13:35:15.000Z",
+   "description": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg",
+   "tags": [
+    "Yemen",
+    "Houthis",
+    "Aden (Yemen)"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
    "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
@@ -3535,7 +3595,7 @@
    "id": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
    "title": "What My Anorexia Told Me",
    "link": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
-   "published": "2026-12-27T12:00:05.000Z",
+   "published": "2026-12-27T12:00:06.000Z",
    "description": "Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.",
    "image": "https://static01.nyt.com/images/2026/12/27/opinion/27prasad/27prasad-mediumSquareAt3X.jpg",
    "tags": [
@@ -3545,15 +3605,16 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-   "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-   "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-   "published": "2026-12-27T11:28:51.000Z",
-   "description": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+   "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+   "title": "Days of Rain and Snow Predicted for California",
+   "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+   "published": "2026-12-27T10:01:58.000Z",
+   "description": "The additional precipitation this week follows back-to-back storms.",
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
    "tags": [
-    "Murders, Attempted Murders and Homicides",
-    "Sex Crimes",
-    "Arapahoe County (Colo)"
+    "Rain",
+    "Floods",
+    "New Year"
    ]
   },
   {
@@ -3580,6 +3641,32 @@
     "Russian Invasion of Ukraine (2022)",
     "Ukraine",
     "Defense and Military Forces"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html",
+   "title": "The Best Styles Photos of 2026",
+   "link": "https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html",
+   "published": "2026-12-27T10:00:47.000Z",
+   "description": "A collection of unforgettable images of 2026.",
+   "image": "https://static01.nyt.com/images/2026/12/27/fashion/27STYLES-YIP-promo-horiz/27STYLES-YIP-promo-horiz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Two Thousand Twenty Six",
+    "Photography",
+    "Celebrities"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+   "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+   "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+   "published": "2026-12-27T10:00:41.000Z",
+   "description": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
+   "tags": [
+    "Writing and Writers",
+    "Advertising and Marketing",
+    "Television"
    ]
   },
   {
@@ -4066,6 +4153,162 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
+   "title": "Australia v New Zealand: third men’s Test, day three – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
+   "published": "2026-12-28T02:39:02.000Z",
+   "description": "Updates from the Boxing Day Test at the MCGGet our cricket newsletter The Spin | Get in touch with an email49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) Cummins with the Members Stand behind him. Keeper back. Mitchell defending, back of a le...",
+   "image": "https://i.guim.co.uk/img/media/26e706d58e9761091e147a23cff74e7bd79121d8/256_0_2838_2271/master/2838.jpg?width=140&quality=85&auto=format&fit=max&s=ed0154ea5e862936e071778f09228f47",
+   "tags": [
+    "Australia cricket team",
+    "New Zealand cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+   "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+   "link": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+   "published": "2026-12-28T02:12:43.000Z",
+   "description": "President says domestically built cruise and ballistic missiles used in electronics factory attack; 11 killed across Ukraine. What we know on day 1,769Ukrainian president Volodymyr Zelenskyy has hailed an “important” strike inside Russia using only d...",
+   "image": "https://i.guim.co.uk/img/media/a5bb3bfe4078d2ac26f79564dc63a3c50ddba0a9/1173_0_6528_5223/master/6528.jpg?width=140&quality=85&auto=format&fit=max&s=82d8ab8d3ea5e5b7f1af5bc3288c76e3",
+   "tags": [
+    "Russia",
+    "Ukraine",
+    "Finland"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+   "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+   "published": "2026-12-28T02:00:06.000Z",
+   "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s EveExtreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid ...",
+   "image": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=140&quality=85&auto=format&fit=max&s=16f4d76d488b60e38d41a86524c78b2f",
+   "tags": [
+    "Australia weather",
+    "Sydney",
+    "Melbourne"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+   "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+   "link": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+   "published": "2026-12-28T01:18:43.000Z",
+   "description": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approvalThe next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landi...",
+   "image": "https://i.guim.co.uk/img/media/3b0314fe789b3cd8cd0de79a629ba12e697bb1de/798_48_4961_3970/master/4961.jpg?width=140&quality=85&auto=format&fit=max&s=0e7c43e220cd708e1204c4f7d91ebac4",
+   "tags": [
+    "Airline industry",
+    "Air transport",
+    "Qantas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "published": "2026-12-28T00:39:46.000Z",
+   "description": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for USDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will ...",
+   "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=140&quality=85&auto=format&fit=max&s=f090b2fe1d0d8cd95ecd49ba1fe5ce09",
+   "tags": [
+    "Donald Trump",
+    "US news",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
+   "title": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jets thrash Patriots after Smith’s injury",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
+   "published": "2026-12-28T00:37:40.000Z",
+   "description": "San Francisco QB struggles on his 27th birthdayBackup Klubnik steps up to beat New EnglandRavens snap winless streak with OT field goalMiami lose to Chargers in battle of NFL’s worstPatrick Mahomes threw for 196 yards and two touchdowns, the Chiefs s...",
+   "image": "https://i.guim.co.uk/img/media/1cf67cfd2ea21261717759edb6a895eddfc8ee3e/653_0_6525_5220/master/6525.jpg?width=140&quality=85&auto=format&fit=max&s=8e4af7921b53a729d64d8e524d51e8b1",
+   "tags": [
+    "NFL",
+    "Sport",
+    "US sports"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/jacinda-ardern-sydney-beaches-over-melbourne-new-zealand",
+   "title": "Jacinda Ardern chose Sydney over Melbourne because it’s closer to New Zealand and has great beaches",
+   "link": "https://www.theguardian.com/world/2026/dec/28/jacinda-ardern-sydney-beaches-over-melbourne-new-zealand",
+   "published": "2026-12-28T00:25:56.000Z",
+   "description": "What job does the former PM write on her traveller declaration? ‘If I were to sum it up … I still do work on climate-related issues, violent extremism and terrorism’Get our breaking news email, free app or daily news podcastWhen the bell finally toll...",
+   "image": "https://i.guim.co.uk/img/media/3761b28883828a534e13f3910ad55248fcfe57a6/0_83_3033_2425/master/3033.jpg?width=140&quality=85&auto=format&fit=max&s=c8e53a56593835f8eb7325050c42739a",
+   "tags": [
+    "Jacinda Ardern",
+    "New Zealand",
+    "Australia news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+   "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+   "published": "2026-12-28T00:01:04.000Z",
+   "description": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raidTony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist,...",
+   "image": "https://i.guim.co.uk/img/media/80eb2d8fc6a2b82e65363e8fd8aed839b3cf03dc/42_0_1964_1571/master/1964.jpg?width=140&quality=85&auto=format&fit=max&s=716a78f5439181297e04bda62a4c276d",
+   "tags": [
+    "Northern Ireland",
+    "Sinn Féin",
+    "Tony Blair"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+   "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+   "link": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+   "published": "2026-12-28T00:01:04.000Z",
+   "description": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk foodThe food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with c...",
+   "image": "https://i.guim.co.uk/img/media/11e4c5f2c95edee073492535ad0b31ee61c6e01d/231_0_2585_2069/master/2585.jpg?width=140&quality=85&auto=format&fit=max&s=9c0f75b21aece082886a1d917d0fe9bf",
+   "tags": [
+    "Obesity",
+    "Children",
+    "Health"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+   "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+   "published": "2026-12-27T23:59:50.000Z",
+   "description": "Greaves defeats Jack Drayton 4-2 at Alexandra PalaceLuke Littler beats Scott Williams 4-2 in round threeThis grandest of darting stages has seen it all but every once in a while a player arrives who redefines the boundaries of our expectations. As Be...",
+   "image": "https://i.guim.co.uk/img/media/e52164caf59a36f7b5e001f6995c38727ff2d5de/703_340_4598_3679/master/4598.jpg?width=140&quality=85&auto=format&fit=max&s=388fa2b17c072b13f23ebd24801f0d76",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+   "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+   "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+   "published": "2026-12-27T23:24:49.000Z",
+   "description": "Coach was contracted until after now-postponed Asian CupSocceroos next play in March; World Cup qualifying starts in SeptemberSocceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling to find his r...",
+   "image": "https://i.guim.co.uk/img/media/e8f984ebf609cc28b41a29206945b43f9133a575/0_0_4064_3253/master/4064.jpg?width=140&quality=85&auto=format&fit=max&s=c3a6abf5326cb847f2cbf8951c137234",
+   "tags": [
+    "Australia",
+    "Football",
+    "Australia sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+   "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+   "link": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+   "published": "2026-12-27T22:43:46.000Z",
+   "description": "‘We didn’t defend well enough and they scored’Frank hits out over Havertz’s controversial openerMikel Arteta said that Arsenal only had themselves to blame after failing to see out victory against relegation-threatened Crystal Palace, cutting their l...",
+   "image": "https://i.guim.co.uk/img/media/ea3e1c2068156da16c8c03d683722922bfdc4fd9/325_349_5094_4078/master/5094.jpg?width=140&quality=85&auto=format&fit=max&s=f1a380af91dad66ab643164b57fdf738",
+   "tags": [
+    "Arsenal",
+    "Mikel Arteta",
+    "Crystal Palace"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
    "title": "PDC world darts: Luke Littler in action after Beau Greaves becomes first-ever woman to reach last-16 – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
@@ -4079,42 +4322,16 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
-   "title": "Australia v New Zealand: third men’s Test, day three – live",
-   "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
-   "published": "2026-12-27T22:34:52.000Z",
-   "description": "Updates from the Boxing Day Test at the MCGPlay starts in Melbourne at 10am local/12pm NZDTGet our cricket newsletter The Spin | Get in touch with an emailWeatherWall: Absolutely no rain anywhere on a forecast today, which is wonderful news. Less won...",
-   "image": "https://i.guim.co.uk/img/media/55206613cfb9bb2d43d7e9655beae8b0e94ac856/343_0_3250_2600/master/3250.jpg?width=140&quality=85&auto=format&fit=max&s=3d2559605128db73cd3b7a03610be22e",
-   "tags": [
-    "Australia cricket team",
-    "New Zealand cricket team",
-    "Cricket"
-   ]
-  },
-  {
    "id": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
    "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
    "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
    "published": "2026-12-27T22:33:48.000Z",
-   "description": "Preliminary results give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student...",
+   "description": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-...",
    "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
    "tags": [
     "Serbia",
     "Europe",
     "World news"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
-   "title": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
-   "link": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
-   "published": "2026-12-27T21:59:58.000Z",
-   "description": "Cleveland’s playoff hopes take hit against BaltimoreMiami lose to Chargers in battle of NFL’s worstJets backup Klubnik steps up to thrash PatriotsPanthers spoil Howard’s debut as Steelers QBTyler Loop kicked a 44-yard field goal with six seconds left...",
-   "image": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=4c45c5b56fe406697dc235c0b182c664",
-   "tags": [
-    "NFL",
-    "Sport",
-    "US sports"
    ]
   },
   {
@@ -4169,6 +4386,19 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+   "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+   "link": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+   "published": "2026-12-27T20:35:27.000Z",
+   "description": "‘He is a special player and I am happy to have him here’Rashford scored in United’s win over Nottingham ForestMauricio Pochettino has labelled Marcus Rashford a “special player” and expressed his hope that he will remain at Manchester United followin...",
+   "image": "https://i.guim.co.uk/img/media/1d386e8b3c7c10c31c1926e260be8d664dcf247c/505_87_4782_3824/master/4782.jpg?width=140&quality=85&auto=format&fit=max&s=5f17a6cc661357c86feed4ae0ae2eb65",
+   "tags": [
+    "Manchester United",
+    "Nottingham Forest",
+    "Football"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
    "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
    "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
@@ -4179,6 +4409,19 @@
     "Donald Trump Jr",
     "Donald Trump",
     "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+   "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+   "published": "2026-12-27T20:20:48.000Z",
+   "description": "Exeter 20-19 SaracensSlade scores 10 points on 200th Prem appearanceBeating Saracens never loses its ­novelty in Devon, particularly at this time of year. Exeter have now won nine of their past 10 home ­fixtures against the north London club and with...",
+   "image": "https://i.guim.co.uk/img/media/edfbf4b6af8e5e1832771e1e50c6c1e0b9c7dfac/435_0_4650_3721/master/4650.jpg?width=140&quality=85&auto=format&fit=max&s=d8bef84a16387533d0e2bc5293662370",
+   "tags": [
+    "Prem Rugby",
+    "Exeter",
+    "Saracens"
    ]
   },
   {
@@ -5052,7 +5295,7 @@
    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
    "published": "2026-12-27T07:00:44.000Z",
    "description": "From Mike Tyson to Melania Trump, Larry David in a powdered wig and Claudia Winkleman’s ill-fated chatshow, here are the biggest TV turkeys of 2026We all know what a talented writer and performer Larry David is. That made this historical sketch show ...",
-   "image": "https://i.guim.co.uk/img/media/7fd44ca3585d37356f2bcd6f445bc7b84db6fc6b/159_0_1602_1281/master/1602.jpg?width=140&quality=85&auto=format&fit=max&s=c1050b5648e80cce06f825c598ad90c2",
+   "image": "https://i.guim.co.uk/img/media/714d1cf28cbabe2aae5e57631acdd210c09cd78b/250_0_1601_1281/master/1601.jpg?width=140&quality=85&auto=format&fit=max&s=3d8857e567ac6bc97abcd665b03fc082",
    "tags": [
     "Television",
     "Television & radio",
@@ -7366,7 +7609,7 @@
    "link": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
    "published": "2026-12-24T07:00:56.000Z",
    "description": "The director brings us another joyously geeky novelistic interpretation of his alternative history of Hollywood’s 1970s underbellyHe’s done it again. In 2021 Quentin Tarantino published a novelisation of his 2019 film Once Upon a Time … in Hollywood....",
-   "image": "https://i.guim.co.uk/img/media/4f70b2b1955e439ef5b255471e2b4d857fe5d789/1118_14_1500_1201/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=bb1191f1bb4c62144ef058bfb3b3afdb",
+   "image": "https://i.guim.co.uk/img/media/f5794e6c8ecc6a7dd4fdd47532314148009a99bf/968_0_1567_1254/master/1567.jpg?width=140&quality=85&auto=format&fit=max&s=567ae6152cd744fdfd760ed4ce1a680d",
    "tags": [
     "Fiction",
     "Quentin Tarantino",
