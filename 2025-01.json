@@ -1,0 +1,17 @@
+{
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2024/12/22/health/frontotemporal-dementia-genetic-mutation-linde-jacobs.html",
+   "title": "A Woman With a Rare Gene Mutation Fights to Avoid Her Mother’s Fate",
+   "link": "https://www.nytimes.com/2024/12/22/health/frontotemporal-dementia-genetic-mutation-linde-jacobs.html",
+   "published": "2025-01-02T16:23:42.000Z",
+   "description": "A mutant gene is coming to steal Linde Jacobs’s mind. Can she find a way to stop it?",
+   "image": "https://static01.nyt.com/images/2024/12/22/multimedia/22linde-promo-lmkz/22linde-promo-lmkz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Frontotemporal Dementia",
+    "Genetic Engineering",
+    "Brain"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,78 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "3ad9198c-65d8-4c74-ae08-66cd4f5e2e10",
+   "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+   "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+   "published": "2026-12-28T18:48:58.000Z",
+   "description": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2b1fa4c0-52ac-4b19-9541-c795d839a67b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "bc6be68d-48d0-4ad6-973d-47a06588ab17",
+   "title": "Strikes on Cuba draw outrage from US lawmakers",
+   "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+   "published": "2026-12-28T17:49:54.000Z",
+   "description": "US president’s latest foreign military action condemned in Washington and global capitals",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0d6764d-0cbc-4dfd-beba-b565ab653eee.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed",
+   "title": "Putin admits Russian missile strayed into Finnish airspace",
+   "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+   "published": "2026-12-28T17:37:09.000Z",
+   "description": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe60d857a-c64c-4120-9410-efe4d1d43915.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "49049785-db1c-48c2-b9b2-7051bf2b2efb",
+   "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+   "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+   "published": "2026-12-28T17:30:29.000Z",
+   "description": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F263674f4-817c-49c6-b5ab-f5aad621ba86.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "5775ea9a-4ef1-463d-b6a9-e01990de0202",
+   "title": "The Cuban drones that the US claimed were a threat",
+   "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+   "published": "2026-12-28T15:46:07.000Z",
+   "description": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff8a08b06-022b-4ff5-8e1f-45980ea47dcf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "dd340af7-5b38-408c-b66c-db241ef2b1b5",
+   "title": "Democrats move to block further strikes as international condemnation grows",
+   "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+   "published": "2026-12-28T15:07:20.000Z",
+   "description": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7c30c90c-6e14-4b27-bb87-ca0d10934787.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "ab3165d5-7e14-4d62-bdc1-68784546a44f",
+   "title": "How Trump’s Cuba campaign unfolded",
+   "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+   "published": "2026-12-28T15:03:34.000Z",
+   "description": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0e97231f-386c-469f-97f7-46e5d4481f1c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "320edbf6-935d-4817-ae8b-ada666cb03d5",
+   "title": "Trump’s Cuban fireworks are a gamble",
+   "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+   "published": "2026-12-28T12:39:45.000Z",
+   "description": "Will the leadership in Havana retaliate or dig in?",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F472352c3-287b-40eb-bf31-f0292ee4057f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "ea06101e-e5c6-45a7-847b-5936f5a9525e",
    "title": "Trump says US has launched ‘precision strike’ on Cuba",
    "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
@@ -371,6 +443,66 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "4e1960e3-2fcd-41ab-9b43-ac02fc174ef0",
+   "title": "As Russia gets desperate, the grey zone gets nastier",
+   "link": "https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+   "published": "2026-12-28T19:31:03.000Z",
+   "description": "A missile in Finland and a blast in Serbia look like retaliation for Ukraine",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "082278c9-247e-4abf-81b1-30b5b315ed53",
+   "title": "AI is making recruiters return to old talent-hunting ways",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+   "published": "2026-12-28T18:44:36.000Z",
+   "description": "Bot-generated CVs are eroding the value of digital applications",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "6bfd566e-f49f-4fa0-9aa2-56b66f240ab5",
+   "title": "China scoffs at America’s new chip controls",
+   "link": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+   "published": "2026-12-28T18:20:30.000Z",
+   "description": "But its threats of retaliation betray its worries",
+   "tags": [
+    "China"
+   ]
+  },
+  {
+   "id": "46c6bb08-e18d-43d7-b8cd-58a1f3c79c9a",
+   "title": "The White House wants to overhaul America’s drugs regulator",
+   "link": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+   "published": "2026-12-28T17:30:20.000Z",
+   "description": "The agency has seen turnover, chaos and a few good ideas",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "4b7bdf21-3096-4564-883a-2aec3984d40a",
+   "title": "Donald Trump’s justification for bombing Cuba does not add up",
+   "link": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
+   "published": "2026-12-28T12:04:43.000Z",
+   "description": "His administration has made no secret of its desire for regime change",
+   "tags": [
+    "The Americas"
+   ]
+  },
+  {
+   "id": "2a379b55-368a-4000-b854-9c8132a684be",
+   "title": "Cuban ordeals: Trump launches strike",
+   "link": "https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike",
+   "published": "2026-12-28T10:30:00.000Z",
+   "description": "Also on the daily podcast: why did Agatha Christie disappear for 11 days?",
+   "tags": [
+    "Podcasts"
+   ]
+  },
   {
    "id": "c157a96e-fa35-4c25-9f53-fb51be676a2d",
    "title": "Why 2027 will test China’s economy",
@@ -3468,6 +3600,187 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+   "title": "California Faces a Week of Relentless Storms",
+   "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+   "published": "2026-12-28T21:30:17.000Z",
+   "description": "Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
+   "tags": [
+    "Rain",
+    "Floods",
+    "Snow and Snowstorms"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "published": "2026-12-28T21:29:53.000Z",
+   "description": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "United States International Relations",
+    "Trump, Donald J"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+   "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+   "published": "2026-12-28T21:23:12.000Z",
+   "description": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-cuba-rubio-gthv/28dc-cuba-rubio-gthv-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "United States International Relations",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+   "title": "Trump’s Attack on Cuba Is Illegal and Undisciplined",
+   "link": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+   "published": "2026-12-28T21:04:48.000Z",
+   "description": "The president’s chaotic foreign policy continues to undermine America’s national interest.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/28cubaeditorial1-mpqt/28cubaeditorial1-mpqt-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States International Relations",
+    "Trump, Donald J",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "published": "2026-12-28T20:54:24.000Z",
+   "description": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
+   "image": "https://static01.nyt.com/images/2026/01/27/multimedia/27xp-northeast-storm-01-lvzf/27xp-northeast-storm-01-lvzf-mediumSquareAt3X.jpg",
+   "tags": [
+    "Northeastern States (US)",
+    "Rain",
+    "Snow and Snowstorms"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "published": "2026-12-28T20:48:11.000Z",
+   "description": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-congress-reax-01-vzgj/28int-cuba-live-congress-reax-01-vzgj-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "War and Emergency Powers (US)",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+   "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+   "published": "2026-12-28T19:55:38.000Z",
+   "description": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
+   "tags": [
+    "Drones (Pilotless Planes)",
+    "United States Politics and Government",
+    "United States International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+   "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+   "published": "2026-12-28T18:52:58.000Z",
+   "description": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Suits and Litigation (Civil)",
+    "Commerce Department",
+    "Interior Department"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html",
+   "title": "The Killer in the Family Might Help Save Her Life",
+   "link": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html",
+   "published": "2026-12-28T18:28:56.000Z",
+   "description": "Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28linde-update-lzcj/28linde-update-lzcj-mediumSquareAt3X.jpg",
+   "tags": [
+    "Brain",
+    "Rare and Orphan Diseases",
+    "Frontotemporal Dementia"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+   "title": "6 People Are Injured in Shooting at Sikh Temple in California",
+   "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+   "published": "2026-12-28T18:19:42.000Z",
+   "description": "The authorities detained one person but have not established a connection to the shooting, in Northern California. The severity of the victims’ injuries was not immediately clear.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-sikh-swap/28hp-promo-swap-sikh-tlcv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Mass Shootings",
+    "Sikhs and Sikhism",
+    "Temples (Religious)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+   "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+   "published": "2026-12-28T18:18:04.000Z",
+   "description": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
+   "tags": [
+    "Fires and Firefighters",
+    "Electric Light and Power",
+    "Prices (Fares, Fees and Rates)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
+   "title": "Trump’s Strikes on Cuba Are a Cold War Trap",
+   "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
+   "published": "2026-12-28T18:10:53.000Z",
+   "description": "Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.",
+   "image": "https://static01.nyt.com/images/2026/12/28/opinion/28reid/28reid-mediumSquareAt3X.jpg",
+   "tags": [
+    "Cuba",
+    "Castro, Raul",
+    "Castro, Fidel"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+   "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+   "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+   "published": "2026-12-28T16:39:21.000Z",
+   "description": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+   "tags": [
+    "Football",
+    "Pop and Rock Music",
+    "Shopping and Retail"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "published": "2026-12-28T15:58:43.000Z",
+   "description": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "tags": [
+    "Demonstrations, Protests and Riots",
+    "Arabs",
+    "Politics and Government"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
    "title": "What to Know About the U.S. Military Strike on Cuba",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
@@ -3584,19 +3897,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-   "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
-   "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-   "published": "2026-12-28T07:23:26.000Z",
-   "description": "Mountain regions of New York, Vermont and New Hampshire could get a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.",
-   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27xp-northeaster-storm-bcwp/27xp-northeaster-storm-bcwp-mediumSquareAt3X-v2.jpg",
-   "tags": [
-    "Rain",
-    "Coastal Areas",
-    "Snow and Snowstorms"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html",
    "title": "Michelle Cottle’s Winners and Losers of 2026",
    "link": "https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html",
@@ -3607,19 +3907,6 @@
     "United States Politics and Government",
     "Midterm Elections (2026)",
     "Politics and Government"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
-   "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
-   "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
-   "published": "2026-12-28T06:02:01.000Z",
-   "description": "The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear.",
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-sikh-temple/28xp-sikh-temple-mediumSquareAt3X.jpg",
-   "tags": [
-    "Sikhs and Sikhism",
-    "Temples (Religious)",
-    "California"
    ]
   },
   {
@@ -4377,6 +4664,565 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "published": "2026-12-28T21:19:24.000Z",
+   "description": "President refuses to rule out further action, signalling possible push to topple island’s governmentUS attacks Cuba – live updatesWhy has the US attacked Cuba?Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, sign...",
+   "image": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=140&quality=85&auto=format&fit=max&s=265abe4f204e9a940791cdaf56172d43",
+   "tags": [
+    "Cuba",
+    "US news",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2026/dec/28/explosions-in-beirut-a-romanian-bear-and-snow-in-seoul-photos-of-the-day-tuesday",
+   "title": "Explosions in Beirut, a Romanian ‘bear’ and snow in Seoul: photos of the day – Monday",
+   "link": "https://www.theguardian.com/news/gallery/2026/dec/28/explosions-in-beirut-a-romanian-bear-and-snow-in-seoul-photos-of-the-day-tuesday",
+   "published": "2026-12-28T21:16:07.000Z",
+   "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/8cbb58f4c84b5d448789c40977cca2d2d9254271/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=5d073f8df754226f4e6c890122523476",
+   "tags": [
+    "World news",
+    "Photography",
+    "Art and design"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+   "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+   "link": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+   "published": "2026-12-28T21:00:29.000Z",
+   "description": "In 2013 a tiny newspaper advert set the then-unemployed coach on the path that culminated in glory at the 2026 World CupOn a cold, bright morning at the end of the best year of their lives, Luis de la Fuente strolls across the grass, past the six kil...",
+   "image": "https://i.guim.co.uk/img/media/b9fb1dccf84139523f22a983d180ac7a021176a0/647_187_3353_2683/master/3353.jpg?width=140&quality=85&auto=format&fit=max&s=b7e043af0d061b715a601a8adf5e1b70",
+   "tags": [
+    "Spain",
+    "Football",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+   "title": "From blockade to bombs: how Trump’s raid brought US-Cuban tensions to the brink of conflict",
+   "link": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+   "published": "2026-12-28T20:03:34.000Z",
+   "description": "After a year of economic strangulation, overnight strikes saw US reach for show of force, leaving world to guess at scale of intended assaultUS attacks Cuba - live updatesAfter all the threats, war games and military buildup, the first US attack on C...",
+   "image": "https://i.guim.co.uk/img/media/0109c0e8062987a7a57bd6e551a4c165cc787ac2/289_59_3151_2521/master/3151.jpg?width=140&quality=85&auto=format&fit=max&s=ca7741f50d87d25fe112899500bed21a",
+   "tags": [
+    "Cuba",
+    "US military",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "published": "2026-12-28T19:39:02.000Z",
+   "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for ...",
+   "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a",
+   "tags": [
+    "Economics",
+    "OECD",
+    "House prices"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "published": "2026-12-28T19:30:29.000Z",
+   "description": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attackUS attacks Cuba - live updatesWhy has the US attacked Cuba, and what might happen next?Donald Trump’s justification for the overnight bombing ...",
+   "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=8c7ea3dd2c0c0a8484bf6a0d594a9154",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "Americas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+   "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+   "published": "2026-12-28T19:21:55.000Z",
+   "description": "This is a war of aggression and choice for which there is no justification and for which the administration has sought no congressional approvalWho does Donald Trump think will run Cuba for him? Early Monday morning, while the country slept, his admi...",
+   "image": "https://i.guim.co.uk/img/media/d6c60d5fab4c617f7e2a13041e7663acdaf9d74d/387_0_3854_3085/master/3854.jpg?width=140&quality=85&auto=format&fit=max&s=648de08ed3f6fc3cd235cb6d58e639dc",
+   "tags": [
+    "Trump administration",
+    "US news",
+    "US politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+   "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+   "published": "2026-12-28T19:15:43.000Z",
+   "description": "Harlequins 35-40 NorthamptonFull-back stars as Saints rise to fifth in PremJames Pater was a couple of months short of his second birthday the first time this annual festive fixture was held but here was further evidence that the Northampton full-bac...",
+   "image": "https://i.guim.co.uk/img/media/d519d6f19d05e85232e8f9766c00d1d5e3445e6e/411_0_2718_2176/master/2718.jpg?width=140&quality=85&auto=format&fit=max&s=ff4e64596bd8f80f52dfe8e3e3d1e2c3",
+   "tags": [
+    "Prem Rugby",
+    "Harlequins",
+    "Northampton"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/politics/audio/2026/dec/28/us-strikes-cuba-how-far-will-trump-go-podcast",
+   "title": "US strikes Cuba: how far will Trump go? – podcast",
+   "link": "https://www.theguardian.com/politics/audio/2026/dec/28/us-strikes-cuba-how-far-will-trump-go-podcast",
+   "published": "2026-12-28T18:38:15.000Z",
+   "description": "On Monday morning, Donald Trump announced via social media that he had ordered a ‘precision strike’ on a military warehouse in Havana port.In this special episode of Politics Weekly America, Jonathan Freedland speaks to senior international correspon...",
+   "image": "https://i.guim.co.uk/img/media/2acf45f2cfbf2042b7728d1aede4f5460bfd3433/366_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=23d2e05a7ca4f0dc635507910ac55f97",
+   "tags": [
+    "US politics",
+    "Cuba",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+   "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+   "published": "2026-12-28T18:29:42.000Z",
+   "description": "The strike on Havana and threats to ‘go all the way’ are further proof of the danger posed by an administration that recklessly flouts international law“My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second...",
+   "image": "https://i.guim.co.uk/img/media/75e2f11ed035d5d76a204cb54ac291672aaa011c/685_0_4733_3786/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=d98b6933858ef92e4b41d6635623d692",
+   "tags": [
+    "Cuba",
+    "Trump administration",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
+   "title": "The Guardian view on 50 years of punk: never mind the bollocks – its influence still plays out | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
+   "published": "2026-12-28T18:28:53.000Z",
+   "description": "Half a century after the Sex Pistols hit the headlines and shocked the nation, the movement’s power endures in unexpected ways“Late in 1976 a record called Anarchy in the UK was issued in London, and this event launched a transformation of pop music ...",
+   "image": "https://i.guim.co.uk/img/media/d060b31b3fa6c4bd312b6662ae8d082e1179ce00/599_0_4150_3320/master/4150.jpg?width=140&quality=85&auto=format&fit=max&s=0d8f454ae66e10b3ef4b806e3df30e52",
+   "tags": [
+    "Punk",
+    "Music",
+    "Sex Pistols"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+   "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+   "published": "2026-12-28T18:05:30.000Z",
+   "description": "Tourists will need record run chase to claim victoryDavid Bedingham ‘emotional’ over ‘special’ inningsMarcus Trescothick insisted England believe “we can achieve something pretty special” as they prepare to set out on what would be a record‑breaking ...",
+   "image": "https://i.guim.co.uk/img/media/d78bbc184bd3e1169d9ce662fee0662b16ad6a52/153_0_4715_3772/master/4715.jpg?width=140&quality=85&auto=format&fit=max&s=0a72d4bf81156921c81a69acf30405f7",
+   "tags": [
+    "England in South Africa 2026-27",
+    "England cricket team",
+    "South Africa cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+   "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+   "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+   "published": "2026-12-28T18:00:26.000Z",
+   "description": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’US attacks Cuba – live updatesWhy has the US attacked Cuba?Leftwing governments and politicians across Latin America have condemned Donald Trump...",
+   "image": "https://i.guim.co.uk/img/media/b70ed80ff01c466724a861db1982ff5c013fd225/444_0_3709_2967/master/3709.jpg?width=140&quality=85&auto=format&fit=max&s=70430e916404339c803ec79e87c3454f",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "Caribbean"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+   "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+   "link": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+   "published": "2026-12-28T18:00:26.000Z",
+   "description": "I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yetI know, logically, that the 2026 World Cup happened. Memorie...",
+   "image": "https://i.guim.co.uk/img/media/13f345546cb61325fe0ad9f4fb905950a45540c8/1443_1361_4238_3392/master/4238.jpg?width=140&quality=85&auto=format&fit=max&s=2578edf2dea6cd5eda70563a42376b60",
+   "tags": [
+    "World Cup",
+    "World Cup 2026",
+    "USA"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+   "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+   "published": "2026-12-28T17:52:45.000Z",
+   "description": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lbA baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before Christmas, the zoo announced.Revealing the birth just a few ...",
+   "image": "https://i.guim.co.uk/img/media/d3eafcfd6b1efc7b1a6d41537f3f00ad6c01c638/212_0_1117_894/master/1117.jpg?width=140&quality=85&auto=format&fit=max&s=874659b8407334094cac1ac8eb38c5a9",
+   "tags": [
+    "Virginia",
+    "Zoos",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+   "title": "Dream run ends for debutant Self while Anderson progresses in world championship",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+   "published": "2026-12-28T17:40:01.000Z",
+   "description": "Teenager bows out in 4-2 defeat by Andrew GildingGary Anderson beats Justin Hood in third roundArchie Self’s debut world championship campaign ended as Andrew Gilding defied illness to reach the last 16 for the first time.The 17-year-old Self had cap...",
+   "image": "https://i.guim.co.uk/img/media/6f29e130234906160b5c6de794b8a06d9815b571/363_172_2703_2162/master/2703.jpg?width=140&quality=85&auto=format&fit=max&s=28f5e6ca546f65ec1f08db8950b328c5",
+   "tags": [
+    "PDC World Darts Championship",
+    "Luke Humphries",
+    "Darts"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+   "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "published": "2026-12-28T17:16:46.000Z",
+   "description": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of forceUS attacks Cuba – live updatesThe leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, ...",
+   "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=140&quality=85&auto=format&fit=max&s=8d09e4824b4baf41cbcc198f139392ae",
+   "tags": [
+    "US-Israel war on Iran",
+    "Iran",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+   "title": "Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+   "published": "2026-12-28T16:51:46.000Z",
+   "description": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, say they are considering leaving Tucson due to harassmentThe sister and brother-in-law of TV host Savannah Guthrie have spoken out about their hurt and frustration at being subject to speculation and ...",
+   "image": "https://i.guim.co.uk/img/media/c16e9311e64139fbd05ffb04eb27c7cd399c831f/1035_0_7539_6035/master/7539.jpg?width=140&quality=85&auto=format&fit=max&s=9e0ae1679c690ee4c808d5878713bc88",
+   "tags": [
+    "US crime",
+    "US news",
+    "Arizona"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "title": "Powerful storms drench US east coast as more than 600,000 without power",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "published": "2026-12-28T16:11:20.000Z",
+   "description": "Several inches of rain, strong winds and flooding forecast across wide swath from North Carolina to MaineA powerful, intensifying storm brought heavy snow, drenching rain and strong winds to the eastern seaboard on Monday, disrupting travelers return...",
+   "image": "https://i.guim.co.uk/img/media/b24ca511911fa7f39cf120008a73494e4c285d15/387_0_3735_2989/master/3735.jpg?width=140&quality=85&auto=format&fit=max&s=75e299c8baaf59398a5a7fd6fe79ef78",
+   "tags": [
+    "US weather",
+    "Virginia",
+    "California"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/pre-loved-apps-charity-shops-cost-of-living-crisis-vinted-ebay",
+   "title": "This festive season, log off the ‘pre-loved’ apps. It’ll be good for charity shops – and your sanity | Frances Ryan",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/pre-loved-apps-charity-shops-cost-of-living-crisis-vinted-ebay",
+   "published": "2026-12-28T16:00:23.000Z",
+   "description": "Amid a cost of living crisis, it’s no surprise the online resale market is booming. But before you list an unwanted pair of gifted socks, think twiceIt started with marble tiles. When I renovated my bathroom in the spring, I accidentally ordered far ...",
+   "image": "https://i.guim.co.uk/img/media/49642d6d49f08f3c9c8df411102063eef4997230/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e9c4afbc061e696ba4ce724ca8330fcb",
+   "tags": [
+    "Charities",
+    "Vinted",
+    "Overconsumption"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+   "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+   "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+   "published": "2026-12-28T15:38:45.000Z",
+   "description": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombedUS attacks Cuba – live updatesWhy has the US attacked Cuba?Evelyn was at the gate of her mother’s house in Casablanca, a worn and less th...",
+   "image": "https://i.guim.co.uk/img/media/ab281d596d74dfe12b9b9382ec8ba68a2c1bf44a/189_0_4438_3551/master/4438.jpg?width=140&quality=85&auto=format&fit=max&s=b405b3e6f4de20eee0550845a270f306",
+   "tags": [
+    "Cuba",
+    "US foreign policy",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+   "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+   "published": "2026-12-28T15:32:15.000Z",
+   "description": "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City caseSign up for our free newsletter hereFor years, the regret of nostalgists has been that the Premier League is not as balanced as ...",
+   "image": "https://i.guim.co.uk/img/media/a5bf1bbccf2651bec9339a956314d6fca31d0fdf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b0a455fa25f87512050f80646a85c8cb",
+   "tags": [
+    "Football",
+    "Premier League",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+   "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+   "link": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+   "published": "2026-12-28T15:00:22.000Z",
+   "description": "Fifa president says he will reveal expenses in MarchInfantino also plans to detail costs of related court casesGianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward Enterprise plans and the legal expense...",
+   "image": "https://i.guim.co.uk/img/media/22a93bb7b723f97fc502211356fc13f59508018c/196_0_3148_2519/master/3148.jpg?width=140&quality=85&auto=format&fit=max&s=e8b2d312b6d50a21d4402c2d9d8104b0",
+   "tags": [
+    "Gianni Infantino",
+    "Fifa",
+    "Football politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "published": "2026-12-28T14:35:19.000Z",
+   "description": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI ch...",
+   "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
+   "tags": [
+    "Nvidia",
+    "Singapore",
+    "China"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+   "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+   "published": "2026-12-28T14:15:21.000Z",
+   "description": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar termsFinancial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this u...",
+   "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0",
+   "tags": [
+    "Bitcoin",
+    "Cryptocurrencies",
+    "Business"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/29/tiny-joys-working-parent-afternoon-nap-sleep-self-care",
+   "title": "Tiny joys: As a working parent, an afternoon nap is not simply catching up on sleep – it’s an act of self-care",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/tiny-joys-working-parent-afternoon-nap-sleep-self-care",
+   "published": "2026-12-28T14:00:24.000Z",
+   "description": "In my tired and wakeful state, there are too many competing priorities. After rest I find myself unburdenedRead more from our Tiny joys seriesIn my teens and 20s, I had an “I’ll sleep when I’m dead” mentality – less Keith Richards, more Harriet the S...",
+   "image": "https://i.guim.co.uk/img/media/21c491dd6ccb7c3ef71374a374b98d6150c16d72/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=04de9b088d5ae7f2bbf6250b4292bd45",
+   "tags": [
+    "Australian lifestyle",
+    "Sleep",
+    "Parents and parenting"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/sticky-toffee-pudding-california",
+   "title": "Gooey, sweet and ready for its closeup: sticky toffee pudding gets a Hollywood makeover",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/sticky-toffee-pudding-california",
+   "published": "2026-12-28T14:00:23.000Z",
+   "description": "Chefs in Los Angeles are putting their own twist on this British classic, giving it a global flairPerhaps you could blame it on the weather.This year, as southern California has dealt with extreme storms and torrential rain, Los Angeles restaurants h...",
+   "image": "https://i.guim.co.uk/img/media/ccf793ad30a76207c7aecaba814ec038657f490e/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=320e9fa95ee61fe92d58bd809602f099",
+   "tags": [
+    "Los Angeles",
+    "Dessert",
+    "Food"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+   "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+   "published": "2026-12-28T14:00:23.000Z",
+   "description": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scamIt’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have...",
+   "image": "https://i.guim.co.uk/img/media/5bc27b9db6d35b0ad58694d15fe59f46106c50f9/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=e487f548edc8f13166f060bdc9a31249",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Hacking",
+    "Scams"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+   "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+   "link": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+   "published": "2026-12-28T14:00:23.000Z",
+   "description": "Twisted Teens release not one but three great albums, Chloe Qisha explores destabilising horniness and Mackeeper perfect ingenious indie-pop pastiche• More on the best music of 2026• More on the best culture of 2026Among umpteen bands plying a contem...",
+   "image": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=2b44908ddc1beb63d244c564f9815e9d",
+   "tags": [
+    "Culture",
+    "Music",
+    "Dexys"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+   "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+   "link": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+   "published": "2026-12-28T13:14:58.000Z",
+   "description": "(Self-released)Released on Instagram, this untitled lo-fi number is every bit the match of the run of classics he ended in 2020For some people, Christmas genuinely is the most wonderful time of the year: noses are unironically lifted up to the smell ...",
+   "image": "https://i.guim.co.uk/img/media/eadeab25c530fa17d804d154d91c98aacc6d56ba/0_501_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=d7a03c5f48203cebfd1d762b63ded4f6",
+   "tags": [
+    "Frank Ocean",
+    "Music",
+    "Pop and rock"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+   "published": "2026-12-28T13:06:30.000Z",
+   "description": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in BangladeshBangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt ...",
+   "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e",
+   "tags": [
+    "Bangladesh",
+    "Sheikh Hasina",
+    "India"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+   "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+   "published": "2026-12-28T13:05:23.000Z",
+   "description": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened positionIn The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empir...",
+   "image": "https://i.guim.co.uk/img/media/6dd3058d69058098b7b2b4432b3e7e2aa0bde357/548_0_4708_3769/master/4708.jpg?width=140&quality=85&auto=format&fit=max&s=92df107830a797f9dc1c5ba404afada9",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+   "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+   "published": "2026-12-28T13:02:52.000Z",
+   "description": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditionsA judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Ma...",
+   "image": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5529f3baff7226a81a82a9593949536a",
+   "tags": [
+    "Israel",
+    "Palestine",
+    "Middle East and north Africa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+   "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+   "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+   "published": "2026-12-28T13:00:22.000Z",
+   "description": "Researchers and activists have secured important victories despite a president set on removing protectionsDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.While the Trum...",
+   "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=140&quality=85&auto=format&fit=max&s=e7a6eb9a49a7517b91db5f64db21943a",
+   "tags": [
+    "Environment",
+    "Climate crisis",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/media/2026/dec/28/2026-celebrity-critic-clashes",
+   "title": "‘Right now, you suck’: celebrities hit back harder against critics in 2026 - but did anyone win?",
+   "link": "https://www.theguardian.com/media/2026/dec/28/2026-celebrity-critic-clashes",
+   "published": "2026-12-28T13:00:21.000Z",
+   "description": "Artists held the upper hand against critics, and the online discourse was as spicy as ever. How long until they’re fighting bot reviews?For centuries, the artist and critic have been bound in a perpetual dance, with each flattering the other when the...",
+   "image": "https://i.guim.co.uk/img/media/ee7c59c7f04f867868040f78a52d5162bdf0485d/0_388_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=f97d5e828fef00e68416dc3b102df8cf",
+   "tags": [
+    "Media",
+    "Music",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/trumps-historic-2026-anti-immigration-drive-by-the-numbers",
+   "title": "Trump’s historic 2026 anti-immigration drive – by the numbers",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/trumps-historic-2026-anti-immigration-drive-by-the-numbers",
+   "published": "2026-12-28T13:00:21.000Z",
+   "description": "Policies that had already been criticized for their violence stepped up a gear, even as oversight got more difficultThe Trump administration has broken records on anti-immigration measures. It has detained more people than at any point in the past, i...",
+   "image": "https://i.guim.co.uk/img/media/9c3a715e900c75bd800acfce8b95277303df48e8/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82331c8fb267b2e3795b8cbcbd45acd2",
+   "tags": [
+    "US immigration",
+    "Trump administration",
+    "ICE (US Immigration and Customs Enforcement)"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+   "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+   "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+   "published": "2026-12-28T13:00:21.000Z",
+   "description": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeedAt Swayambhunath, an ancient Buddhist complex perched on a hill west of K...",
+   "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=0e33f65574e3c1f13cd498475eaa6f5b",
+   "tags": [
+    "Urban wildlife",
+    "Wildlife",
+    "Primatology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+   "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+   "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+   "published": "2026-12-28T13:00:20.000Z",
+   "description": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to...",
+   "image": "https://i.guim.co.uk/img/media/628c47c1c0280a3de58271c7dae75c4fe91eb581/259_0_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=656dc0402516e960d07e9387c1f60898",
+   "tags": [
+    "Colonialism",
+    "British empire",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+   "title": "Rashford raising United from the depths would be a fine redemption arc",
+   "link": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+   "published": "2026-12-28T12:00:20.000Z",
+   "description": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battleThe run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before beating Everton’s Jordan Pickford. ...",
+   "image": "https://i.guim.co.uk/img/media/767b35d756021dfaa7b8cd9b4799e6a23d3e393e/306_0_3055_2445/master/3055.jpg?width=140&quality=85&auto=format&fit=max&s=696c08ebf24aa581bc6536f92f3c6acb",
+   "tags": [
+    "Marcus Rashford",
+    "Manchester United",
+    "Mauricio Pochettino"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+   "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+   "link": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+   "published": "2026-12-28T11:15:24.000Z",
+   "description": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the topBing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Ch...",
+   "image": "https://i.guim.co.uk/img/media/e74dbecbaf97806625037578a566aeca30d69984/0_309_2782_2226/master/2782.jpg?width=140&quality=85&auto=format&fit=max&s=96d62b8143c6dd49ac5c42de39928c67",
+   "tags": [
+    "Music",
+    "Pop and rock",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/28/michelle-obama-history-genealogy",
+   "title": "‘Bondage, war, migration and resilience’: two centuries of Michelle Obama’s family history explored",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/michelle-obama-history-genealogy",
+   "published": "2026-12-28T11:00:18.000Z",
+   "description": "A new exhibition tracing the former first lady’s genealogy reveals lesser-known facets of the Black experienceIt began, recalls Dawn Chitty, more than a dozen years ago when a Black family approached her seeking information about their relative, name...",
+   "image": "https://i.guim.co.uk/img/media/69a7303bc94d1f870e246b345e895374f02c8d44/0_0_4338_3470/master/4338.jpg?width=140&quality=85&auto=format&fit=max&s=583aec40723f3f38c5353739862999ec",
+   "tags": [
+    "Michelle Obama",
+    "Genealogy",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+   "title": "Weight-loss drugs could slow ageing process, say scientists",
+   "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+   "published": "2026-12-28T11:00:18.000Z",
+   "description": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body massWeight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influe...",
+   "image": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=140&quality=85&auto=format&fit=max&s=23923d5422864cd887b112479a67af7b",
+   "tags": [
+    "Weight-loss drugs",
+    "Science",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+   "title": "The best films of 2026 … you might not have seen",
+   "link": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+   "published": "2026-12-28T11:00:17.000Z",
+   "description": "From a British romantic comedy to an existential road trip thriller, Guardian writers pick their favourite lesser-known films of the past 12 monthsThe best songs of 2026 … you might not have heardErupcja, Peter Ohs’s swoon-worthy French New Wave thro...",
+   "image": "https://i.guim.co.uk/img/media/8cf5bec39f66f66a74e8ec8d7af27ceaa1d802a7/554_0_2008_1608/master/2008.jpg?width=140&quality=85&auto=format&fit=max&s=4cf969eb6945c88442cdaab84ba99f68",
+   "tags": [
+    "Film",
+    "Culture",
+    "Sam Riley"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
    "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates",
    "link": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
@@ -4485,7 +5331,7 @@
    "title": "Extreme snowfall kills at least nine in Kashmir region",
    "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
    "published": "2026-12-28T09:36:50.000Z",
-   "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruptionPeople in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in ...",
+   "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruptionPeople in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the l...",
    "image": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=140&quality=85&auto=format&fit=max&s=faee702b32f437ca311de86d63738d52",
    "tags": [
     "Kashmir",
@@ -4512,7 +5358,7 @@
    "link": "https://www.theguardian.com/society/2026/dec/28/rome-council-squats-affordable-social-housing-porto-fluviale",
    "published": "2026-12-28T09:00:15.000Z",
    "description": "As rents rise across Europe, Porto Fluviale, a former barracks, bucks the trend by  providing secure homes to those who had nowhere to liveThere was a time when the roof terrace of Porto Fluviale, a building in Rome’s Ostiense district, was used as a...",
-   "image": "https://i.guim.co.uk/img/media/d48a7d49a5fbd39b3703288bf3a8e07a4d601b93/528_0_5014_4011/master/5014.jpg?width=140&quality=85&auto=format&fit=max&s=53f5d9ffc05de32683bdb993cea2e8df",
+   "image": "https://i.guim.co.uk/img/media/cded612b0c7a76f1cb811ad6390dd4c78c33c242/396_0_4160_3328/master/4160.jpg?width=140&quality=85&auto=format&fit=max&s=1e0d45124d590df3c4b835607a9d6bb4",
    "tags": [
     "Social housing",
     "Italy",
@@ -4543,19 +5389,6 @@
     "US crime",
     "California",
     "Gun crime"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-   "published": "2026-12-28T08:24:07.000Z",
-   "description": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in BangladeshBangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile ...",
-   "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e",
-   "tags": [
-    "Bangladesh",
-    "South and central Asia",
-    "Sheikh Hasina"
    ]
   },
   {
@@ -4677,25 +5510,12 @@
    "title": "In bed with Michelle de Swarte and Jordan Stephens: best podcasts of the week",
    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/28/in-bed-with-michelle-de-swarte-and-jordan-stephens-best-podcasts-of-the-week",
    "published": "2026-12-28T07:00:12.000Z",
-   "description": "The comedian and Rizzle Kicks star kickstart their new chatshow – from under their covers! Plus, a superfun youthful Loose Women As Lily Allen’s stand-in, Jordan Stephens has spent the past six months chatting to Miquita Oliver on the Miss Me? podcas...",
+   "description": "The comedian and Rizzle Kicks star launch their new chatshow – from under their covers! Plus, a super fun youthful Loose WomenAs Lily Allen’s stand-in, Jordan Stephens has spent the past six months chatting to Miquita Oliver on the Miss Me? podcast. ...",
    "image": "https://i.guim.co.uk/img/media/240ffbc5b6ccbb18a56f72c4261357ff8133d5ad/535_97_2970_2376/master/2970.jpg?width=140&quality=85&auto=format&fit=max&s=8dbd9eb67b88b32712c96bd3250ee972",
    "tags": [
     "Television & radio",
     "Culture",
     "Podcasts"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "published": "2026-12-28T06:00:34.000Z",
-   "description": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice HuangSingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nv...",
-   "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
-   "tags": [
-    "Nvidia",
-    "Singapore",
-    "China"
    ]
   },
   {
