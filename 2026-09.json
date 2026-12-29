@@ -1,0 +1,17 @@
+{
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html",
+   "title": "The 92-Year-Old Mathematician and the Teenage Apprentice",
+   "link": "https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html",
+   "published": "2026-09-06T10:36:31.000Z",
+   "description": "Joan Birman thought her major discoveries were behind her. Then came an email from a young neighbor — a girl who knew little but wanted to learn.",
+   "image": "https://static01.nyt.com/images/2026/09/06/multimedia/06SCI-MATH-APPRENTICE-stillpromo-hcbg/06SCI-MATH-APPRENTICE-stillpromo-hcbg-mediumSquareAt3X.jpg",
+   "tags": [
+    "Birman, Joan (1927- )",
+    "Bharathram, Vasudha",
+    "Mathematics"
+   ]
+  }
+ ]
+}

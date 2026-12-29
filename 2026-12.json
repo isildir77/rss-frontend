@@ -1,12 +1,93 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "eac99125-9dc8-45e6-86ef-34589685a4b7",
+   "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+   "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+   "published": "2026-12-29T19:28:17.000Z",
+   "description": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feaf5516f-c6a6-4727-b7e1-b9ec1e4b1b49.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "85a8f4da-e83f-4b60-8903-e438df930d54",
+   "title": "FBI investigates theft of Google’s state of the art AI model",
+   "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+   "published": "2026-12-29T19:11:29.000Z",
+   "description": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bca6b22-6b55-49b8-845f-84caece9698e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "29bbd3e7-ae1a-48aa-b99d-6c1759280246",
+   "title": "US attack prompts Cuban clampdown on dissidents",
+   "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:23:10.000Z",
+   "description": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbbac80dd-01af-4e99-be36-2781f65f3ac6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd",
-   "title": "World leaders intensify condemnation of US strikes on Cuba",
+   "title": "Russia and China condemn US strikes on Cuba",
    "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-   "published": "2026-12-29T12:07:02.000Z",
-   "description": "UK foreign secretary Ed Miliband says Britain has not seen evidence to ‘justify this military action in international law’",
+   "published": "2026-12-29T18:18:13.000Z",
+   "description": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe67b9e77-ddd0-438c-9ef5-ab13d9ed0d4a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c",
+   "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+   "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:15:47.000Z",
+   "description": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffb677232-6182-4f57-b370-7b16ee1de04b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "1ad4101b-8270-4b7b-b359-288cb481b2c1",
+   "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+   "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:00:09.000Z",
+   "description": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f10ebe9-db47-4237-abee-00395c9d3353.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+   "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+   "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:50:04.000Z",
+   "description": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa42f40d2-8069-4a45-b13c-c8a8e459c363.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "9888b46f-2f49-4f82-b2ef-042278aa6edc",
+   "title": "Trump’s reckless trifecta of wars of choice",
+   "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:40:36.000Z",
+   "description": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd79f9456-6c92-4069-ad14-35d0754cefd0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08",
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+   "published": "2026-12-29T14:00:02.000Z",
+   "description": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1180a9d9-4d8f-4238-8a6c-b9a9901205aa.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "42597b8f-3f5a-413d-ab12-3b95c2cda3ad",
+   "title": "AI-driven megadeals push global M&A above $5tn",
+   "link": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+   "published": "2026-12-29T14:00:02.000Z",
+   "description": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe12571f5-1a33-4242-a196-511f5a80d970.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -15,7 +96,7 @@
    "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
    "published": "2026-12-29T11:41:24.000Z",
    "description": "The world should be on notice about the US president’s escalating bias for chaos",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F870ca331-e79a-42eb-9060-ffc4948b7302.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcec95db9-faa7-4fa0-84d1-33a97e63cda9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -52,6 +133,15 @@
    "published": "2026-12-29T05:00:12.000Z",
    "description": "The Rock’s British status is a visceral issue for many on the Spanish right",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4ac3dd0d-a982-4f91-b76e-f55f86d4bc65.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "2ec0916f-3e6b-42b9-9f41-86987fb46fc2",
+   "title": "10 ‘grey swans’ for markets in 2027",
+   "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:12.000Z",
+   "description": "Some scenarios that might be underpriced by investors in the year ahead",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faac4ec2c-5695-46b7-b531-27779d0b5d58.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -515,6 +605,56 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "2018b8e1-63d7-4660-a1f0-13bca71d5806",
+   "title": "The thorny politics of America’s strike on Cuba",
+   "link": "https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
+   "published": "2026-12-29T19:34:42.000Z",
+   "description": "Donald Trump’s military power and political strength are diverging",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "5c495a06-2c82-4424-b682-a65b69869cb5",
+   "title": "The chip war has entered a dangerous new phase",
+   "link": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+   "published": "2026-12-29T18:33:47.000Z",
+   "description": "America’s latest round of export controls is the toughest yet",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "78e2e377-e592-4343-933f-b8e424c1c2c5",
+   "title": "China’s regional cuisines are having a moment",
+   "link": "https://www.economist.com/podcasts/2026/12/29/chinas-regional-cuisines-are-having-a-moment",
+   "published": "2026-12-29T18:00:00.000Z",
+   "description": "Our weekly podcast on China. This week, we travel to Fujian province to explore the global rise of local fare",
+   "tags": [
+    "Podcasts"
+   ]
+  },
+  {
+   "id": "4e02b06c-1b13-4699-bef1-1604e7ad4669",
+   "title": "Will the stock market crash at last in 2027?",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+   "published": "2026-12-29T17:53:05.000Z",
+   "description": "Not necessarily. But growth in profits looks unsustainably hot",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "5deccce6-5f49-4816-a7cd-e99f00933b74",
+   "title": "South Sudan’s leaders have run the country into the ground",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
+   "published": "2026-12-29T14:43:49.000Z",
+   "description": "Outsiders who helped forge the state have let them do it",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
   {
    "id": "4e25f87e-20a2-4113-b804-fb5532cc3931",
    "title": "Ironing man: rise of the home robots",
@@ -3692,6 +3832,212 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
+   "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
+   "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
+   "published": "2026-12-29T20:35:30.000Z",
+   "description": "Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00met-minimum-wage-01-hqtw/00met-minimum-wage-01-hqtw-mediumSquareAt3X.jpg",
+   "tags": [
+    "Minimum Wage",
+    "Wages and Salaries",
+    "Cost of Living and Affordability"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+   "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+   "published": "2026-12-29T20:28:26.000Z",
+   "description": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or thei...",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-corey-lbjw/24dc-corey-lbjw-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Homeland Security Department",
+    "Lewandowski, Corey (1975- )"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+   "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+   "published": "2026-12-29T20:23:57.000Z",
+   "description": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
+   "tags": [
+    "Poverty",
+    "Recycling of Waste Materials",
+    "United States Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+   "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+   "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+   "published": "2026-12-29T20:01:57.000Z",
+   "description": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States International Relations",
+    "Drones (Pilotless Planes)",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "published": "2026-12-29T19:39:46.000Z",
+   "description": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
+   "tags": [
+    "Missiles and Missile Defense Systems",
+    "International Relations",
+    "Defense and Military Forces"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "published": "2026-12-29T19:12:34.000Z",
+   "description": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+   "tags": [
+    "Artificial Intelligence",
+    "Regulation and Deregulation of Industry",
+    "Law and Legislation"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
+   "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
+   "published": "2026-12-29T18:44:40.000Z",
+   "description": "Sisterhood is powerful.",
+   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel-Gaza War (2023- )",
+    "Defense and Military Forces",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+   "title": "Mark Kelly: Time to Stop This Reckless President",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+   "published": "2026-12-29T18:17:09.000Z",
+   "description": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29kelly-qhgl/29kelly-qhgl-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Cuba",
+    "United States Defense and Military Forces"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+   "title": "Why Trump Ordered Strikes on Cuba",
+   "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+   "published": "2026-12-29T17:26:38.000Z",
+   "description": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national se...",
+   "tags": [
+    "Drones (Pilotless Planes)",
+    "United States Politics and Government",
+    "Trump, Donald J"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
+   "title": "A Brutal Killing, a Vitriolic Response and a Fractured City",
+   "link": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
+   "published": "2026-12-29T17:00:19.000Z",
+   "description": "The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-mediumSquareAt3X.jpg",
+   "tags": [
+    "Asian-Americans",
+    "Chinese-Americans",
+    "Black People"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "published": "2026-12-29T16:48:41.000Z",
+   "description": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+   "tags": [
+    "Nvidia Security Controversy",
+    "Huang, Alice (Technology Executive)",
+    "Huang, Jen-Hsun"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+   "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+   "published": "2026-12-29T16:47:55.000Z",
+   "description": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
+   "tags": [
+    "China",
+    "Taiwan",
+    "Territorial Disputes"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "published": "2026-12-29T16:11:41.000Z",
+   "description": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "United States International Relations",
+    "US-Venezuela Conflict (2025- )"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
+   "title": "Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?",
+   "link": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
+   "published": "2026-12-29T15:00:07.000Z",
+   "description": "Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.",
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/Birman-Folo-01-stillpromo/Birman-Folo-01-stillpromo-mediumSquareAt3X.jpg",
+   "tags": [
+    "Birman, Joan (1927- )",
+    "Bharathram, Vasudha",
+    "Mathematics"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
+   "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
+   "link": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
+   "published": "2026-12-29T13:58:49.000Z",
+   "description": "New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.",
+   "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-new-laws-zbml/00met-new-laws-zbml-mediumSquareAt3X.jpg",
+   "tags": [
+    "State Legislatures",
+    "Artificial Intelligence",
+    "Regulation and Deregulation of Industry"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+   "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "published": "2026-12-29T13:35:23.000Z",
+   "description": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
+   "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
+   "tags": [
+    "Global Warming",
+    "Electric and Hybrid Vehicles",
+    "Endangered and Extinct Species"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
    "title": "Most Cubans Worry More About Daily Survival Than Further Attacks",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
@@ -3718,19 +4064,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
-   "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
-   "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
-   "published": "2026-12-29T10:40:32.000Z",
-   "description": "Sisterhood is powerful.",
-   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
-   "tags": [
-    "Israel-Gaza War (2023- )",
-    "Defense and Military Forces",
-    "International Relations"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
    "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
@@ -3741,19 +4074,6 @@
     "Hezbollah",
     "Syria",
     "Assad, Bashar al-"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "published": "2026-12-29T10:01:52.000Z",
-   "description": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
-   "tags": [
-    "United States International Relations",
-    "US-Venezuela Conflict (2025- )",
-    "Power Failures and Blackouts"
    ]
   },
   {
@@ -3775,24 +4095,11 @@
    "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
    "published": "2026-12-29T10:01:46.000Z",
    "description": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X.jpg",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X-v2.jpg",
    "tags": [
     "Ukraine",
     "Sevastopol (Ukraine)",
     "Russia"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "published": "2026-12-29T10:01:05.000Z",
-   "description": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-   "tags": [
-    "Nvidia Security Controversy",
-    "Huang, Alice (Technology Executive)",
-    "Huang, Jen-Hsun"
    ]
   },
   {
@@ -3809,6 +4116,19 @@
    ]
   },
   {
+   "id": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
+   "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
+   "link": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
+   "published": "2026-12-29T10:00:28.000Z",
+   "description": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/00nat-newsom-legacy-zqlw/00nat-newsom-legacy-zqlw-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Governors (US)",
+    "Presidential Election of 2028"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
    "title": "The Best Longevity Advice of 2026",
    "link": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
@@ -3819,32 +4139,6 @@
     "Longevity",
     "Diet and Nutrition",
     "Research"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
-   "title": "A Brutal Killing, a Vitriolic Response and a Fractured City",
-   "link": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
-   "published": "2026-12-29T08:00:08.000Z",
-   "description": "The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.",
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-mediumSquareAt3X.jpg",
-   "tags": [
-    "Asian-Americans",
-    "Chinese-Americans",
-    "Black People"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
-   "title": "Mark Kelly: Time to Stop This Reckless President",
-   "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
-   "published": "2026-12-29T06:00:05.000Z",
-   "description": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29kelly-qhgl/29kelly-qhgl-mediumSquareAt3X.jpg",
-   "tags": [
-    "Cuba",
-    "United States Defense and Military Forces",
-    "Trump, Donald J"
    ]
   },
   {
@@ -5042,16 +5336,570 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+   "title": "Everton v Manchester City: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+   "published": "2026-12-29T20:28:34.000Z",
+   "description": "⚽️ Premier League updates from 8.15pm GMT kick-off⚽️ Goals of the year | Table | Top scorers | Email ScottThere are two other games already being played in the Premier League tonight. Leeds are winning 3-0 at Hull, which means they’ve made it into the ...",
+   "image": "https://i.guim.co.uk/img/media/713423c2d4ccebc1e2d097901457c48635a17d2a/584_115_3051_2440/master/3051.jpg?width=140&quality=85&auto=format&fit=max&s=65107d8bde71d1111f66444686f39df3",
+   "tags": [
+    "Premier League",
+    "Everton",
+    "Manchester City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+   "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+   "published": "2026-12-29T20:27:27.000Z",
+   "description": "Updates on the round of 16 action from Alexandra Palace Michael van Gerwen also in action v Ryan Joyce | Email RobVan Gerwen 0-1 Joyce (1-3) Ryan Joyce has won the first set on the Van Gerwen throw! He started with a 180 and was able to cruise throug...",
+   "image": "https://i.guim.co.uk/img/media/72a9f2890ead8c93a7c818623a824e9a5517279b/675_0_4850_3882/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=61d0a53ee71f15aef375ef44489cfcde",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+   "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+   "link": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+   "published": "2026-12-29T20:27:04.000Z",
+   "description": "⚽️ Updates on Tuesday’s Premier League and EFL games⚽️ Everton v Man City | Table | Top scorers | Email NiallThere’s one early Championship kick-off, with Wrexham hosting Blackburn in what Robbie Savage would describe as a derby, if nobody else. It’s g...",
+   "image": "https://i.guim.co.uk/img/media/4dd024c89d6ef6bdb3950a6447cf2b8a9b232e4d/140_0_3372_2697/master/3372.jpg?width=140&quality=85&auto=format&fit=max&s=a5c221246490c9a3cb5ed27ce8d12e43",
+   "tags": [
+    "Premier League",
+    "Championship",
+    "Football"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
    "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "published": "2026-12-29T12:46:33.000Z",
-   "description": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’Explainer: what next for Cuba’s government?Podcast: how far will Trump go?Are you Cuban? Tell us about the impact of the attacksWith...",
-   "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&quality=85&auto=format&fit=max&s=0386e7d70daf8bbf151c0676c6e6abf5",
+   "published": "2026-12-29T20:20:29.000Z",
+   "description": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international lawFull report: US isolated as UN security council members condemn attack on CubaAre you Cuban? Tell us about the impac...",
+   "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f",
    "tags": [
     "Cuba",
     "World news",
     "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+   "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+   "published": "2026-12-29T20:20:07.000Z",
+   "description": "Holmes serving 10-year sentence in Texas prison as lawyers allege prosecutors withheld ‘critical data’ from defenseLawyers for Elizabeth Holmes asked a court to throw out her 10-year sentence for fraud, months after the jailed Theranos founder return...",
+   "image": "https://i.guim.co.uk/img/media/4a96eef1538052388a84a916094a923a164b5563/294_0_2924_2340/master/2924.jpg?width=140&quality=85&auto=format&fit=max&s=efef838c9011d7f44b131827a02853c1",
+   "tags": [
+    "Elizabeth Holmes",
+    "US news",
+    "Theranos"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+   "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+   "published": "2026-12-29T20:07:37.000Z",
+   "description": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by ThursdayHeavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return ...",
+   "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=140&quality=85&auto=format&fit=max&s=50299cd5e6cd358157c1a9cb00ee9a28",
+   "tags": [
+    "UK weather",
+    "Scotland",
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+   "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+   "link": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+   "published": "2026-12-29T19:25:33.000Z",
+   "description": "Australia’s museums hold some extraordinary curiosities, from a human skin-bound book to two flamingos that became unlikely LGBTQ+ iconsGet our breaking news email, free app or daily news podcastThe world’s first museum was in ancient Mesopotamia (mo...",
+   "image": "https://i.guim.co.uk/img/media/416f035417e886e0f5380ee879f7d2dac5407c7f/174_0_3765_3013/master/3765.jpg?width=140&quality=85&auto=format&fit=max&s=8bab269205b94492c5557a6b3dcd25b7",
+   "tags": [
+    "Museums",
+    "Australia news",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+   "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+   "link": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+   "published": "2026-12-29T19:20:34.000Z",
+   "description": "Rudimentary drones would struggle to even reach ‘outermost part’ of a country defended by world’s most powerful militaryUS attack on Cuba – latest updatesThere is a long history of US administrations presenting satellite and photographic evidence to ...",
+   "image": "https://i.guim.co.uk/img/media/9b7d911ea53ba425c02b5c0f6674e6b1b90b9f29/353_0_3543_2834/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=6258858be433f1da6bd7a66244afcacb",
+   "tags": [
+    "Cuba",
+    "Drones (military)",
+    "US foreign policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
+   "title": "‘Attacking doesn’t mean help’: Cubans fear bombs will make their lives even harder",
+   "link": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
+   "published": "2026-12-29T19:04:20.000Z",
+   "description": "On the streets of Havana some small entrepreneurs have benefited as state enterprises buckle under US sanctions, but even they are wary of Trump’s intentions• US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemn...",
+   "image": "https://i.guim.co.uk/img/media/b3dcc4ae21ab650cadd9d4fa8a556c79a9a3bdf4/50_0_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=b187a38e6ca71b3d6e968dc06ed686ba",
+   "tags": [
+    "Cuba",
+    "US news",
+    "US foreign policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/29/love-refashioned-parents-divorce-taught-about-marriage",
+   "title": "Love can be refashioned: what my parents’ divorce taught me about marriage",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/love-refashioned-parents-divorce-taught-about-marriage",
+   "published": "2026-12-29T19:00:01.000Z",
+   "description": "Their divorce called the pride I’d felt in them as a couple into question – that was, until I saw them unpicking the life they’d created togetherJust over 10 years ago, Mum and Dad randomly asked to Skype. They had some news to deliver: they were get...",
+   "image": "https://i.guim.co.uk/img/media/0f04344a20581a03f1fa4c904a980404685370af/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ae0d1ba5dc96e0852ddafe5cce60c078",
+   "tags": [
+    "Divorce",
+    "Family",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+   "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+   "link": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+   "published": "2026-12-29T18:32:37.000Z",
+   "description": "Alleged incidents occurred in May 2025 at pub in LondonPolice have submitted evidence file to CPSPolice investigating a former England cricketer over allegations of sexual assault and spiking two women’s drinks have submitted a file of evidence to th...",
+   "image": "https://i.guim.co.uk/img/media/734506c8262f2c0603765a9b4a28b057fd27b852/908_488_3454_2763/master/3454.jpg?width=140&quality=85&auto=format&fit=max&s=f7581a42f13aa1b8fe2149ad67dfb786",
+   "tags": [
+    "Cricket",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/29/ella-baron-donald-trump-un-security-council-cuba-cartoon",
+   "title": "Ella Baron on Trump and the rules-based global order – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/29/ella-baron-donald-trump-un-security-council-cuba-cartoon",
+   "published": "2026-12-29T18:03:06.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/9575e3f4f0054076ad38963bb3d3854fa22d2a13/0_13_8566_6851/master/8566.jpg?width=140&quality=85&auto=format&fit=max&s=3140199a2c615c809087af39c6ed294b",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "US military"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "published": "2026-12-29T17:50:11.000Z",
+   "description": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company saysGoogle has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.The tech company said on Tuesday ...",
+   "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+   "tags": [
+    "Google",
+    "AI (artificial intelligence)",
+    "Hacking"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary",
+   "title": "Micha Bar-Am obituary",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary",
+   "published": "2026-12-29T17:46:45.000Z",
+   "description": "Foremost photographic chronicler of Israel’s history during its formative decades from the 1950s to the 90sThe photographer Micha Bar-Am had been wandering alone in Jerusalem for 24 hours when, on 7 June 1967, he hitched a ride on a truck carrying Is...",
+   "image": "https://i.guim.co.uk/img/media/6f3b4d80012386aac05c655ca0aa20e78dde2238/735_0_4265_3413/master/4265.jpg?width=140&quality=85&auto=format&fit=max&s=bdd9420efa50e89960b7af439ab212f8",
+   "tags": [
+    "Photography",
+    "Art and design",
+    "Israel"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+   "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
+   "published": "2026-12-29T17:30:03.000Z",
+   "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at Russia’s slide into a more brutal totalitarian rule and what it reveals about a president who is running out of optionsOne accomplishment tha...",
+   "image": "https://i.guim.co.uk/img/media/495632c3da8e889282affcfc35180d9b447e3c98/488_0_5283_4226/master/5283.jpg?width=140&quality=85&auto=format&fit=max&s=a12c9d9e5f72ca9d02b16e5a6536cc81",
+   "tags": [
+    "Russia",
+    "Vladimir Putin",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+   "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+   "link": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+   "published": "2026-12-29T17:06:36.000Z",
+   "description": "Coach: batters ‘lacked application’ against South AfricaCaptain Joe Root defends ‘genius’ Harry BrookStephen Fleming criticised England’s batters for “lacking application” after his team crumbled to an emphatic defeat by South Africa in the second Te...",
+   "image": "https://i.guim.co.uk/img/media/9e6df43f41954f2b3f451dab41c49f02fde37080/333_0_3333_2666/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=125820dc9d695c48b61c5236606c0bad",
+   "tags": [
+    "England in South Africa 2026-27",
+    "Cricket",
+    "England cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+   "title": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
+   "link": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+   "published": "2026-12-29T17:00:03.000Z",
+   "description": "A leaked cache of 11m death certificates required close collaboration between a foreign correspondent and a team of data journalistsSee below for a video that goes behind the story  There is an alchemy that happens at the Guardian when journalists wi...",
+   "image": "https://i.guim.co.uk/img/media/481f67ab8a5b3beb89dfafe3fdaac3ca8933c01c/286_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=98bef5bb8141f454c5c230f4644b0451",
+   "tags": [
+    "Russia",
+    "Ukraine",
+    "Media"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "published": "2026-12-29T17:00:03.000Z",
+   "description": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a he...",
+   "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
+   "tags": [
+    "Heart attack",
+    "AI (artificial intelligence)",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "published": "2026-12-29T16:58:14.000Z",
+   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 DecemberMore than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and sh...",
+   "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce",
+   "tags": [
+    "Gaza",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+   "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "published": "2026-12-29T16:00:04.000Z",
+   "description": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weatherCalifornia’s most scenic highway was built on borrowed time.The section of Highway 1 carve...",
+   "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+   "tags": [
+    "California",
+    "West Coast",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+   "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+   "published": "2026-12-29T16:00:04.000Z",
+   "description": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic. But it’s the loneliness and monotony we really need to prepare forWe found the letters buried at the back of a cupboard, behind my mother’s stash of Christmas w...",
+   "image": "https://i.guim.co.uk/img/media/dd0fc4bd6a20da4dc7aaef661b52a0fab10c6639/16_0_2289_1831/master/2289.jpg?width=140&quality=85&auto=format&fit=max&s=9d93c2d572a83bf0f2177c68db9cf4b2",
+   "tags": [
+    "Second world war",
+    "Society",
+    "Mental health"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/community/gallery/2026/dec/29/a-solo-swan-and-a-curious-caterpillar-readers-best-photographs",
+   "title": "A solo swan and a curious caterpillar – readers’ best photographs",
+   "link": "https://www.theguardian.com/community/gallery/2026/dec/29/a-solo-swan-and-a-curious-caterpillar-readers-best-photographs",
+   "published": "2026-12-29T16:00:03.000Z",
+   "description": "Click here to submit a picture for publication in these online galleries and/or on the Guardian letters page Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/9f2ecabb774c78fbd5b4dd11a8274842c3e7cd60/509_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=298cdd8dd6fab1ff98933bfa3c79eee2",
+   "tags": [
+    "Photography"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
+   "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
+   "link": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
+   "published": "2026-12-29T16:00:01.000Z",
+   "description": "Exclusive: Expert says sense of entitlement among young people is adding to surge in violent incidentsPolice recorded more than 18,000 incidents of children violently attacking their parents last year, it can be revealed, as an expert claimed a sense...",
+   "image": "https://i.guim.co.uk/img/media/9d05b9985e3530001e7ff7c67c8d2302aaa60497/0_0_4176_3341/master/4176.jpg?width=140&quality=85&auto=format&fit=max&s=8f0173e46204233349015c8a3baa1be3",
+   "tags": [
+    "Domestic violence",
+    "Police",
+    "Young people"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+   "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+   "published": "2026-12-29T15:40:13.000Z",
+   "description": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residencesAn out-of-control brush fire that grew to more than 400 acres (162 hectares) overnight on Hawaii’s Big Island threatened dozens of homes on Tuesday, leadi...",
+   "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=9edeb6c035db1695d029d411ebdfbc9b",
+   "tags": [
+    "Hawaii",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+   "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+   "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+   "published": "2026-12-29T15:00:02.000Z",
+   "description": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communitiesThe consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and con...",
+   "image": "https://i.guim.co.uk/img/media/22c9b757be6daaf421065ddfd239aaeb7c859372/1023_0_6204_4963/master/6204.jpg?width=140&quality=85&auto=format&fit=max&s=1b7761a4bdc538af22d259b778f2aa5b",
+   "tags": [
+    "Chinese economy",
+    "Asia Pacific",
+    "International trade"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
+   "title": "‘It teaches you patience’: the identical twins taking over the US Senate in 2027",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
+   "published": "2026-12-29T15:00:02.000Z",
+   "description": "Four legislators who are identical twins will be in the Senate next year. Did their twin status give them an electoral advantage?In the US Senate next year, there will be four Democratic senators who are identical twins –4% of the 100-person body and...",
+   "image": "https://i.guim.co.uk/img/media/8c304ecccb0933d7d7ce4cd434d2736fb76d4b54/0_432_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=bf4bdde8976268078740d4285fefdfcb",
+   "tags": [
+    "US Senate",
+    "Family",
+    "US politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+   "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+   "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+   "published": "2026-12-29T14:57:05.000Z",
+   "description": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyerDo you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain futurePoundstretcher says it intends to appoi...",
+   "image": "https://i.guim.co.uk/img/media/79a5b436a11dd9349f79121c1edb154a53f7779d/57_321_3868_3094/master/3868.jpg?width=140&quality=85&auto=format&fit=max&s=49de215ef2dae1a54ab054cfa5a354c3",
+   "tags": [
+    "Retail industry",
+    "Business",
+    "Private equity"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+   "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+   "published": "2026-12-29T14:37:50.000Z",
+   "description": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis findsJust three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by...",
+   "image": "https://i.guim.co.uk/img/media/b00e38d61342b1f47982296acded404db8047043/1005_0_6630_5303/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=eddbdafab9c3c13e9eaf01d7f1b16891",
+   "tags": [
+    "Pollution",
+    "Chemical industry",
+    "Plastics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+   "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+   "published": "2026-12-29T14:29:51.000Z",
+   "description": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in improving air qualityIt is a form of death that exacts a far greater toll in reality than those we fear in our imaginations. E...",
+   "image": "https://i.guim.co.uk/img/media/c27eae68e10fa4c89f72c516132e5b074ebc04c6/0_0_4776_3823/master/4776.jpg?width=140&quality=85&auto=format&fit=max&s=304315b6184dd60ab0e53a95221f6325",
+   "tags": [
+    "Air pollution",
+    "Denmark",
+    "Sweden"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+   "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+   "published": "2026-12-29T14:19:13.000Z",
+   "description": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officerA woman who was shot and killed by a police officer outside a rural Oregon grocery store earlier this month was unarmed, lending furthe...",
+   "image": "https://i.guim.co.uk/img/media/36465f632ba721332e1836113a4e2d0f70e94a8c/532_0_5293_4237/master/5293.jpg?width=140&quality=85&auto=format&fit=max&s=649da75e28ec351c795d34f0de7f7945",
+   "tags": [
+    "Oregon",
+    "US news",
+    "US policing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/30/amanda-seyfried-jesse-eisenberg-match-celebrity-quotes-2026",
+   "title": "From Amanda Seyfried to Jesse Eisenberg: match the celebrity to the quote they gave in 2026",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/30/amanda-seyfried-jesse-eisenberg-match-celebrity-quotes-2026",
+   "published": "2026-12-29T14:00:56.000Z",
+   "description": "Stars – they’re just like us! In that sometimes they say weird things. See if you can work out who said what … Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/b7e55f79c7c34a1089fca7ddb59246edeeff1baf/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=511ee50795aa04ff726ab1c10e4c24fc",
+   "tags": [
+    "Celebrity",
+    "Culture",
+    "Film"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
+   "title": "My dad wasn’t the father I’d have picked. Then dementia made him lovely – just before he died | Anonymous",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/dementia-changed-my-dad-for-the-better",
+   "published": "2026-12-29T14:00:56.000Z",
+   "description": "When he was dying and I felt nothing, a friend said to me I might not grieve for my father as a person – but the father I didn’t have“My dad died.” Whenever I say this to people, their faces and tone of voice soften instantly. And it seems the closer...",
+   "image": "https://i.guim.co.uk/img/media/adaffe11119963f6e7046e3fe1d3de1a251fc943/437_0_4323_3459/master/4323.jpg?width=140&quality=85&auto=format&fit=max&s=98cc708bbdc369b0f0ce8c27477500ac",
+   "tags": [
+    "Dementia",
+    "Family",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+   "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+   "link": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+   "published": "2026-12-29T14:00:56.000Z",
+   "description": "Running for three seasons, the HBO series starred Jeff Daniels as a staunchly centrist news anchor in a divided worldGet our weekend culture and lifestyle emailHow did Aaron Sorkin choose to follow his staggeringly successful drama The West Wing? In ...",
+   "image": "https://i.guim.co.uk/img/media/7897e50230298158086ba46e86f7f6aec1816bb8/142_0_3900_3120/master/3900.jpg?width=140&quality=85&auto=format&fit=max&s=f2f0c948a7413be3c796ebb0358d7a0e",
+   "tags": [
+    "The Newsroom",
+    "HBO",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+   "title": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
+   "link": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+   "published": "2026-12-29T14:00:55.000Z",
+   "description": "From teaching English in prison to tiling floors, I’ve worked so many jobs to be an artist on the side. Did I really have to?I left my home town on the Florida Panhandle on the eve of a hurricane when I was 18, certain that the only way to a career i...",
+   "image": "https://i.guim.co.uk/img/media/dcf5b5d84ce79acdb03c631c9d404f7b92b5f9c0/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=2e7d4878fcf798bba6bcd7b4798c2e92",
+   "tags": [
+    "Well actually",
+    "Life and style",
+    "US work & careers"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+   "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "published": "2026-12-29T14:00:55.000Z",
+   "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/a680c900e1a77450deed6ba3a05b167b4dde5764/235_121_1435_1147/master/1435.jpg?width=140&quality=85&auto=format&fit=max&s=f827aa6dc9129b695be5dac5585ef01d",
+   "tags": [
+    "Premier League",
+    "Manchester United",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+   "title": "The best money I ever spent was on a mulberry sapling. Homegrown fruit tastes like gaming the system",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+   "published": "2026-12-29T14:00:55.000Z",
+   "description": "Planting the tree gave me a sense of agency against forces beyond my control. And you don’t have to be a gardener to grow oneGet our weekend culture and lifestyle emailMy mulberry plant probably cost about $20 and I could only guess where I bought it...",
+   "image": "https://i.guim.co.uk/img/media/7b9b21d69852e59b34a9f17b1793f1c330aa5e19/1198_170_6667_5334/master/6667.jpg?width=140&quality=85&auto=format&fit=max&s=9ac17e26849de21712dbbc38c1e9e9ca",
+   "tags": [
+    "Life and style",
+    "Australian lifestyle"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+   "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+   "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+   "published": "2026-12-29T14:00:53.000Z",
+   "description": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed their lives forever. It was from Google, inviting him t...",
+   "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Computing",
+    "Chatbots"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+   "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+   "link": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+   "published": "2026-12-29T13:59:07.000Z",
+   "description": "American extends record with 74th slalom victoryPaula Moltzan finishes 0.66sec behind compatriotAustria’s Raphael Haaser wins Bormio men’s super-GMikaela Shiffrin clinched a record-extending 111th World Cup victory by winning the women’s slalom ahead...",
+   "image": "https://i.guim.co.uk/img/media/1a1f714155ccfbdafe31e6821d85d7a65b63dede/619_84_4587_3671/master/4587.jpg?width=140&quality=85&auto=format&fit=max&s=2588da91988df5d7501bba1e170811b2",
+   "tags": [
+    "Mikaela Shiffrin",
+    "Skiing",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
+   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "published": "2026-12-29T13:01:56.000Z",
+   "description": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensionersBritain could have more pensioners than children next year, with people aged 65 and over set to outnumber the unde...",
+   "image": "https://i.guim.co.uk/img/media/30ff7e27214885ae2a703eef7d6b4ac7e5f6a5b0/497_216_2668_2134/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=1eb208b5fb2a678121f8646764b18342",
+   "tags": [
+    "Business",
+    "Older people",
+    "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+   "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+   "link": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+   "published": "2026-12-29T13:00:54.000Z",
+   "description": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile upThe first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a champagne rec...",
+   "image": "https://i.guim.co.uk/img/media/b8adb6c17f1c5b1839776022ab87ad4590ee22bb/0_1982_3840_3072/master/3840.jpg?width=140&quality=85&auto=format&fit=max&s=fca682dff8790d9f008f4e84dc8fc8e3",
+   "tags": [
+    "Steel industry",
+    "Sanjeev Gupta",
+    "Arcelor Mittal"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+   "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+   "published": "2026-12-29T13:00:54.000Z",
+   "description": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 DecemberThe father of a girl who died after crossing the Channel in a small boat said she would be alive today if refugee family reunion had not been suspended...",
+   "image": "https://i.guim.co.uk/img/media/9cf518498e1a83e5afde1061d1c7b809542a1ced/0_256_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=6137af0c31eb0b9bbc7d1ffb61264d16",
+   "tags": [
+    "Immigration and asylum",
+    "UK news",
+    "Shabana Mahmood"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+   "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+   "link": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+   "published": "2026-12-29T13:00:53.000Z",
+   "description": "From a Minehead dance duo to a Korean mega boyband, music fans share their favourite LPs of 2026As well as compiling a list of the year’s top 50 albums, the Guardian asked readers to name their favourite LP of 2026.Of the more than 350 people’s respo...",
+   "image": "https://i.guim.co.uk/img/media/6f5f6ce321f4f594c71042074e268f2dcbb2cbfe/589_0_4988_3991/master/4988.jpg?width=140&quality=85&auto=format&fit=max&s=4e7fc7c98a31d7c545721f40a7a8dc63",
+   "tags": [
+    "Music",
+    "Pop and rock",
+    "Dance music"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+   "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+   "link": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+   "published": "2026-12-29T13:00:52.000Z",
+   "description": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignoredIt was a simple “thank you” sign held up by a group of child...",
+   "image": "https://i.guim.co.uk/img/media/80e90ad693cb80b0fb2356052effceebcf449fdb/1459_514_6238_4990/master/6238.jpg?width=140&quality=85&auto=format&fit=max&s=06b6e0aff98d56beb8861173e4849b71",
+   "tags": [
+    "Global development",
+    "International law",
+    "Environmental activism"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+   "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+   "link": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+   "published": "2026-12-29T13:00:52.000Z",
+   "description": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife insteadAt any point in the last 13 years, if you had asked me what I thought I would be doing...",
+   "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06",
+   "tags": [
+    "Grand Theft Auto",
+    "Grand Theft Auto VI",
+    "Games"
    ]
   },
   {
@@ -5104,6 +5952,19 @@
     "Russia",
     "Vladimir Putin",
     "Finland"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+   "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+   "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+   "published": "2026-12-29T12:04:52.000Z",
+   "description": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexitiesDo people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some ...",
+   "image": "https://i.guim.co.uk/img/media/dcbc4152da36eb018e1915654985e18aeba63814/107_0_2951_2362/master/2951.jpg?width=140&quality=85&auto=format&fit=max&s=033b93aaeb263d9475e7c45e719947e4",
+   "tags": [
+    "Crime fiction",
+    "Reading",
+    "Fiction"
    ]
   },
   {
@@ -5322,6 +6183,19 @@
     "Houseplants",
     "Gardening advice",
     "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+   "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+   "link": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+   "published": "2026-12-29T10:00:46.000Z",
+   "description": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and SwedenThe World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who l...",
+   "image": "https://i.guim.co.uk/img/media/efba34a5a2399d069aff8af01389801727640144/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2f006282cd324af5654d02d472a6fcb",
+   "tags": [
+    "Women's World Cup 2027",
+    "Sport",
+    "Women's World Cup"
    ]
   },
   {
@@ -10558,6 +11432,19 @@
     "Australian lifestyle",
     "Family",
     "Parents and parenting"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+   "title": "The 50 best TV shows of 2026",
+   "link": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+   "published": "2026-12-21T10:00:31.000Z",
+   "description": "From horny hockey antics to heartstopping crime drama, it’s been a brilliant year for television – but only one show could be the best. Here’s our full countdown of the finest shows of 2026• Tell us your favourite TV shows of 2026• More on the best c...",
+   "image": "https://i.guim.co.uk/img/media/fafbc26456ea87eb05e934a52f7be38c53753355/0_0_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=0b96a5a7dc2f61b9897b5ec7b06b1510",
+   "tags": [
+    "Television",
+    "Culture",
+    "Television & radio"
    ]
   },
   {
