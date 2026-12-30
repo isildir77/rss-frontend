@@ -1,6 +1,78 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "7b119ea3-322b-4245-82ff-5978c5077f46",
+   "title": "What drives Cuba’s economy?",
+   "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:24.000Z",
+   "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd62cd92e-674a-4744-a211-28d9d62ec689.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "6bab2bed-ee8f-43be-a235-b0e08339aef5",
+   "title": "Rubio and the political perils of Trump’s Cuba offensive",
+   "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:23.000Z",
+   "description": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fea1d89bb-fc8a-420f-81c8-be16a970f4f1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "78924e1b-5bf2-4922-8d6f-031efb6d3e99",
+   "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+   "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0530532f-a976-473d-9ad7-47d914699667.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+   "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F833a9e78-0959-44a8-bd31-17226c7cfc92.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+   "title": "Data centres are the Mundaneums of the modern age",
+   "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+   "published": "2026-12-30T05:00:04.000Z",
+   "description": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb96c326e-a845-43c0-9413-3888f52c7c04.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "d119bced-b325-4cf8-be99-5f53151d0abd",
+   "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+   "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:04.000Z",
+   "description": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e5bdb6e-887d-425d-b95f-2b5470ee7e4b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "70e3d1df-0d74-40a1-848f-1680c4747a46",
+   "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+   "link": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:04.000Z",
+   "description": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc618a39e-fee0-4137-8da5-d2949c768ec6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "028b0142-28f4-4926-862e-090b3958622e",
+   "title": "Trump says US in ‘extremely good talks’ with Cuba",
+   "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+   "published": "2026-12-30T02:07:42.000Z",
+   "description": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35ff1c98-a389-4e50-925c-81aefd36467b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "6b075cd8-0712-4931-a827-9a994b77deb9",
    "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
    "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
@@ -3860,6 +3932,32 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
+   "title": "How Can Congress Help Peace in the Middle East? Acknowledge Reality.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
+   "published": "2026-12-30T08:28:24.000Z",
+   "description": "Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30ross-zvht/30ross-zvht-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel",
+    "Gaza Strip",
+    "Hamas"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "published": "2026-12-30T05:01:06.000Z",
+   "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Cuba",
+    "Defense and Military Forces"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
    "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
    "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
@@ -3987,6 +4085,19 @@
    ]
   },
   {
+   "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "published": "2026-12-29T21:30:47.000Z",
+   "description": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+   "tags": [
+    "Nvidia Security Controversy",
+    "Huang, Alice (Technology Executive)",
+    "Huang, Jen-Hsun"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
    "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
    "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
@@ -4103,19 +4214,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "published": "2026-12-29T16:48:41.000Z",
-   "description": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-   "tags": [
-    "Nvidia Security Controversy",
-    "Huang, Alice (Technology Executive)",
-    "Huang, Jen-Hsun"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
    "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
    "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
@@ -4176,8 +4274,8 @@
    "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
    "tags": [
     "Global Warming",
-    "Electric and Hybrid Vehicles",
-    "Endangered and Extinct Species"
+    "Environment",
+    "Two Thousand Twenty Six"
    ]
   },
   {
@@ -5479,6 +5577,382 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "published": "2026-12-30T09:04:35.000Z",
+   "description": "Nikkei and Kospi indices both post double-digit gains, after their final trading day of 2026In London, the stock market is ending the year on the front foot.The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morni...",
+   "image": "https://i.guim.co.uk/img/media/4cf253d535975639f7600f86948699d93b532733/0_0_3220_2576/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=846e0ae4c3d4b926944da87f90210cf7",
+   "tags": [
+    "Business",
+    "Economics",
+    "Stock markets"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+   "title": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
+   "link": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+   "published": "2026-12-30T09:00:17.000Z",
+   "description": "A teenager must date Death’s son to save her sister in this fantasy/romance mashup marketed as Faust for gen ZA Faustian bargain is a fine literary device, whether you are Christopher Marlowe or the makers of Bedazzled. So, too, is a personified Deat...",
+   "image": "https://i.guim.co.uk/img/media/008915b2f3e47deea12dae0e9485c5ba84bbc57f/8_1474_3526_2821/master/3526.jpg?width=140&quality=85&auto=format&fit=max&s=e61ba2065ac2be8ddf2ecc141c383474",
+   "tags": [
+    "Fiction",
+    "Young adult",
+    "Fantasy books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
+   "title": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
+   "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
+   "published": "2026-12-30T09:00:16.000Z",
+   "description": "Guardian photographers document life across the world this year in a selection of some our favourite commissioned workProtests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026 Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/cb707e98ffa13c02a662db779313f7a09acc635c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=57a661b0eb56010c1df6f7e1498f062e",
+   "tags": [
+    "Photography",
+    "World news",
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+   "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
+   "link": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+   "published": "2026-12-30T09:00:16.000Z",
+   "description": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continuesLondon councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away from the ca...",
+   "image": "https://i.guim.co.uk/img/media/cc0d9d2950b9ec0e034b12720597a3e5e2416d07/375_0_3126_2501/master/3126.jpg?width=140&quality=85&auto=format&fit=max&s=e7a05c5925cfb94fdef2a2b13c26237e",
+   "tags": [
+    "Local government",
+    "Housing",
+    "Homelessness"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+   "title": "Emma Raducanu confident in body before latest comeback at United Cup",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+   "published": "2026-12-30T08:45:05.000Z",
+   "description": "Briton scheduled to play at the United Cup in Sydney World No 107 returning after more than six months outEmma Raducanu insists she feels confident in her body as she prepares to make her latest injury comeback. The former US Open champion has been s...",
+   "image": "https://i.guim.co.uk/img/media/1f5239baba71d8105342ce8292d4633fd05c8230/696_204_4689_3751/master/4689.jpg?width=140&quality=85&auto=format&fit=max&s=30cd215bbe4b9ac78bc518ad9d1622b4",
+   "tags": [
+    "Emma Raducanu",
+    "Tennis",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "title": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
+   "link": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "published": "2026-12-30T08:32:24.000Z",
+   "description": "Three confirmed dead after speedboats incidents Diógenes’s teammate Neymar posts emotional pleaThe Santos goalkeeper Diógenes is missing after a boat accident in ⁠the resort town of Búzios in Rio de Janeiro state, with Neymar making an emotional plea...",
+   "image": "https://i.guim.co.uk/img/media/dcd04c7b6dacdcf50982200f387ffc7745829b43/867_98_690_552/master/690.jpg?width=140&quality=85&auto=format&fit=max&s=e10664bcb0dbd2b5161729c27fd4a125",
+   "tags": [
+    "Santos",
+    "Brazil",
+    "Football"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+   "title": "AI agents could be tasked with running disinformation drives, experts warn",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+   "published": "2026-12-30T08:00:16.000Z",
+   "description": "Bots already used in influence operations and researcher says automated disinformation is becoming feasibleHow ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theoriesNetworks of bots could be tasked with ...",
+   "image": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=140&quality=85&auto=format&fit=max&s=502a87b75450786ceb3184dc37364edc",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Chatbots",
+    "Data and computer security"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+   "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+   "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+   "published": "2026-12-30T08:00:16.000Z",
+   "description": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nationAI agents could be tasked with running disinformation drives, experts warnAt first glance, Yesterday UK looks lik...",
+   "image": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=ced4719ec99144b3b435dd42c406c61f",
+   "tags": [
+    "Social media",
+    "Cyberwar",
+    "Internet"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-ultimate-tv-quiz-of-the-year",
+   "title": "Arise, queen Nigella! It’s the ultimate TV quiz of the year",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-ultimate-tv-quiz-of-the-year",
+   "published": "2026-12-30T08:00:15.000Z",
+   "description": "From Bake Off to The Traitors and The Pitt, test your knowledge of 2026’s biggest shows in our bumper TV quiz. Were you paying attention? Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/3f6d4900d97ecc45fe125500a33a7de72f3dd96e/0_442_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=45c40bd5ac162438230cf8572f394c47",
+   "tags": [
+    "Television",
+    "Culture",
+    "Television & radio"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+   "title": "The best sports photos of 2026 and the stories behind them",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+   "published": "2026-12-30T08:00:15.000Z",
+   "description": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographersOver the past 12 months we’ve received approximately 6 million sports photographs from...",
+   "image": "https://i.guim.co.uk/img/media/168a4896c16bd1e57bbd93b9e9676d6ea4e76985/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8aebd0db2475c37b1d82f952e0fc34b9",
+   "tags": [
+    "Sport",
+    "Football",
+    "MotoGP"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "published": "2026-12-30T08:00:15.000Z",
+   "description": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too realRecession alarm bells started to clang when the US and Israel attacked Iran at the end of Februar...",
+   "image": "https://i.guim.co.uk/img/media/fb21addab73f0e4c6bd1708eee233f59537b2d8a/393_0_3589_2871/master/3589.jpg?width=140&quality=85&auto=format&fit=max&s=d0b43180bfea5402954197587ed87e12",
+   "tags": [
+    "Economics",
+    "AI (artificial intelligence)",
+    "Business"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+   "published": "2026-12-30T08:00:13.000Z",
+   "description": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikelyDonald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former La...",
+   "image": "https://i.guim.co.uk/img/media/91bd0334fe780f46d8e4dcfbf9db5a2fae04b42e/399_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=23475913cbb546082e667768ded0ca65",
+   "tags": [
+    "Cuba",
+    "US news",
+    "Caribbean"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+   "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+   "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+   "published": "2026-12-30T07:00:15.000Z",
+   "description": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world culture...",
+   "image": "https://i.guim.co.uk/img/media/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9c57f5a73e5a56920439f8928538f9d6",
+   "tags": [
+    "University of Oxford",
+    "Museums",
+    "Indigenous peoples"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/travel/2026/dec/30/anglesey-coastal-walk-holy-island-wales-hiking",
+   "title": "Anglesey in miniature: a two-day winter walk around Holy Island",
+   "link": "https://www.theguardian.com/travel/2026/dec/30/anglesey-coastal-walk-holy-island-wales-hiking",
+   "published": "2026-12-30T07:00:15.000Z",
+   "description": "With views of north Wales’s mountains, the roaring surf and a cosy cottage to stay in, this coastal walk is a bracing joyThe bus wasn’t coming, was it? I checked my watch, again. Glanced down the empty lane, hard-stared across the fallow fields. Minu...",
+   "image": "https://i.guim.co.uk/img/media/83bffe077f659ee0afbe81592ffea101294d4313/237_0_4479_3584/master/4479.jpg?width=140&quality=85&auto=format&fit=max&s=71943a137564b2dc49b7e1d305ea81f4",
+   "tags": [
+    "Wales holidays",
+    "United Kingdom holidays",
+    "Walking holidays"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+   "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+   "link": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+   "published": "2026-12-30T07:00:14.000Z",
+   "description": "A stylish and thoughtful account of the most widely used information source in history, flaws and allYou don’t know what you’ve got until everything around it has gone to hell. When Wikipedia was growing exponentially in the 2000s, it was damned as t...",
+   "image": "https://i.guim.co.uk/img/media/97865ef2e693bf5055eeff3a33e6be14d7cd4ed4/1392_78_4538_3634/master/4538.jpg?width=140&quality=85&auto=format&fit=max&s=6a8eb62637f6f6d512282eef68dcccc6",
+   "tags": [
+    "Technology books",
+    "Wikipedia",
+    "Internet"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-relationship-that-made-me-kayleigh-my-best-friend-who-taught-me-what-closeness-really-means",
+   "title": "The relationship that made me: Kayleigh, my best friend, who taught me what closeness really means",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-relationship-that-made-me-kayleigh-my-best-friend-who-taught-me-what-closeness-really-means",
+   "published": "2026-12-30T07:00:14.000Z",
+   "description": "I met her on on my first day of university and we had an instant rapport. While our lives have moved in different directions, the quiet strength of our bond enduresIt was only the other day that I was told a story about my best friend, Kayleigh, whic...",
+   "image": "https://i.guim.co.uk/img/media/e0ab082e2ee9842076bf7429e120dd3c3d658534/0_0_2500_2000/master/2500.png?width=140&quality=85&auto=format&fit=max&s=2a8f79aa5c6c7eae91596034c4b3415f",
+   "tags": [
+    "Friendship",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
+   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+   "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
+   "published": "2026-12-30T07:00:13.000Z",
+   "description": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in JanuaryIn a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail.It coul...",
+   "image": "https://i.guim.co.uk/img/media/8f1114898fa1983a8480ec186c2105887ea9dbd3/0_697_3510_2809/master/3510.jpg?width=140&quality=85&auto=format&fit=max&s=4aeeb9a51ff1611a1f3d92a970bf46ae",
+   "tags": [
+    "UK criminal justice",
+    "Criminal Cases Review Commission",
+    "MI6"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-third-test-boxing-day-five-report",
+   "title": "Rain ruins grandstand finish to third Test as MCG draw sets up decider in Sydney",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-third-test-boxing-day-five-report",
+   "published": "2026-12-30T06:12:51.000Z",
+   "description": "The Trans-Tasman Trophy will be decided in Sydney after rain ruined a potentially thrilling end to the third Test between Australia and New Zealand at the MCG. Just two balls were bowled after tea on day five, leaving the Black Caps stranded on 1-27 ...",
+   "image": "https://i.guim.co.uk/img/media/b52f3193b911fccecd7d3280f1d8c55c8b464250/250_0_2488_1991/master/2488.jpg?width=140&quality=85&auto=format&fit=max&s=10c13b87c6f16a7ef1651aa101ed831f",
+   "tags": [
+    "Cricket",
+    "Australia cricket team",
+    "New Zealand cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "published": "2026-12-30T06:05:02.000Z",
+   "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of in...",
+   "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+   "tags": [
+    "Cuba",
+    "International law",
+    "United Nations"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+   "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+   "published": "2026-12-30T06:00:14.000Z",
+   "description": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president“Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll b...",
+   "image": "https://i.guim.co.uk/img/media/3c56f73f262d599678e97f272981964af23e066a/0_0_15000_12000/master/15000.jpg?width=140&quality=85&auto=format&fit=max&s=33d19db5a4248a6a5d67f3fec9e6c60b",
+   "tags": [
+    "Sport",
+    "Football",
+    "Fifa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
+   "title": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
+   "published": "2026-12-30T06:00:14.000Z",
+   "description": "It spelled disaster for the rich and powerful – but for peasant farmers, traders and artisans, the bronze age collapse offered a new beginningIn the eighth year of his reign, dated by the best scholarly guess to 1177BCE, the Egyptian pharaoh Ramesses...",
+   "image": "https://i.guim.co.uk/img/media/2340899c3126d1bffd20ba5ca96e51c9c4a5a161/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=95fd96b0bb739aaa94835ae7c07681b6",
+   "tags": [
+    "Anthropology",
+    "Archaeology",
+    "Greece"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+   "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+   "published": "2026-12-30T06:00:13.000Z",
+   "description": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slowBritain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.Despite the US-Israeli war on Iran tr...",
+   "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=bf8038a45a3f3fd3341488dbf4a26cd0",
+   "tags": [
+    "Economics",
+    "Technology sector",
+    "Interest rates"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
+   "title": "How an AI ‘nowcast’ could make our flights less turbulent",
+   "link": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
+   "published": "2026-12-30T06:00:13.000Z",
+   "description": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflowComplete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools t...",
+   "image": "https://i.guim.co.uk/img/media/46fd9b007e809f78055571d11282977eadc0c109/1578_0_4133_3307/master/4133.jpg?width=140&quality=85&auto=format&fit=max&s=e250e4e696523fa1687111f9b5ebeb07",
+   "tags": [
+    "Air transport",
+    "Mathematics",
+    "Science"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+   "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+   "published": "2026-12-30T06:00:12.000Z",
+   "description": "Unmissable events this coming year include prints from the Dutch master, a renovated archive of the German art and design movement and an exhibition at the Tate that goes far beyond water lilies …• More from the 2027 culture preview Continue reading....",
+   "image": "https://i.guim.co.uk/img/media/06a3c4f5aae27d9ff3dfcb1008cad0f8bd77f559/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=9bb60d50f57906c656f2ab4712a893f9",
+   "tags": [
+    "Art and design",
+    "Culture",
+    "Art"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+   "title": "Country diary: Our midwinter trees are inching into the light once more | Paul Evans",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+   "published": "2026-12-30T05:30:11.000Z",
+   "description": "The Marches, Shropshire: Some groups of trees are not as accidental as they look, planted by those who knew they would not live to see them matureMidwinter trees have withdrawn into the unknowable. They reveal their darker side behind the pastoral gr...",
+   "image": "https://i.guim.co.uk/img/media/1c8de74d73d8b949f73b95ca53954ff0351c92e1/543_0_3023_2419/master/3023.jpg?width=140&quality=85&auto=format&fit=max&s=2fa1ee0b6c9dfcc794204fd6bff5ecd5",
+   "tags": [
+    "Trees and forests",
+    "Environment",
+    "Rural affairs"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+   "title": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+   "link": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+   "published": "2026-12-30T05:00:12.000Z",
+   "description": "With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing upAs Russia’s war against Ukraine nears the end of its fifth year, an increasing numb...",
+   "image": "https://i.guim.co.uk/img/media/e8200f02cf13960dba54147dfe79b6716de834bd/0_0_4682_3746/master/4682.jpg?width=140&quality=85&auto=format&fit=max&s=706644c69ce53519d2a524c063622e22",
+   "tags": [
+    "Human trafficking",
+    "Migration and development",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+   "title": "Lebanon’s video game developers on a quest to remake their country",
+   "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+   "published": "2026-12-30T05:00:11.000Z",
+   "description": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nationA fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flic...",
+   "image": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=140&quality=85&auto=format&fit=max&s=342417aa46f1d329e59f03092eea7c02",
+   "tags": [
+    "Lebanon",
+    "Games",
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-party-that-went-wrong-i-spoke-to-no-one-and-ate-16-crabsticks",
+   "title": "The party that went wrong: I spoke to no one – and ate 16 crabsticks",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-party-that-went-wrong-i-spoke-to-no-one-and-ate-16-crabsticks",
+   "published": "2026-12-30T05:00:11.000Z",
+   "description": "I arrived alone and failed to find anyone to chat to. When I finally left, my bus flew past and my phone ran out of batteryThe worst party I ever went to was inside my own head. This is my philosophy with parties: broadly, if they are bad, it’s becau...",
+   "image": "https://i.guim.co.uk/img/media/f14d58d9bb9ee86aa85e36f058fb1e761e6fa12b/67_0_1099_879/master/1099.jpg?width=140&quality=85&auto=format&fit=max&s=e037965402f20ab2cf7125053325a89d",
+   "tags": [
+    "Life and style",
+    "Young people",
+    "Friendship"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "title": "China nearing completion of new military runway in disputed South China Sea",
+   "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "published": "2026-12-30T04:00:10.000Z",
+   "description": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts sayChina is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing c...",
+   "image": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=140&quality=85&auto=format&fit=max&s=ed81b774b19c654b8892c9e1b05c4445",
+   "tags": [
+    "China",
+    "South China Sea",
+    "Vietnam"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
    "title": "Australia v New Zealand: third men’s Test, day five – live",
    "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
@@ -5505,6 +5979,19 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "published": "2026-12-30T00:05:50.000Z",
+   "description": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s LawPhilomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said.Lee was forced to give up her ...",
+   "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=be9e6b34dd5db0c4af90e9610404423a",
+   "tags": [
+    "Forced adoption",
+    "Philomena",
+    "Adoption"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
    "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
    "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
@@ -5519,7 +6006,7 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
-   "title": "Beau Greaves fails to conjure another world darts miracle in defeat by Rob Cross",
+   "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross",
    "link": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
    "published": "2026-12-29T22:36:20.000Z",
    "description": "Former world champion Cross beats Greaves 4-2Luke Littler defeats Cor Dekker 4-1 to reach last eightRob Cross put an end to Beau Greaves’s record-breaking run at the PDC World Darts Championship, denying the 22-year-old the chance of a dream quarter-...",
@@ -5578,19 +6065,6 @@
     "Donald Trump",
     "Business",
     "US news"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "published": "2026-12-29T21:44:29.000Z",
-   "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawUS attack on Cuba – latest updatesThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning it...",
-   "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
-   "tags": [
-    "Cuba",
-    "International law",
-    "United Nations"
    ]
   },
   {
@@ -5942,6 +6416,19 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+   "title": "Vatican publishes photos of new papal puppy Max",
+   "link": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+   "published": "2026-12-29T15:24:59.000Z",
+   "description": "Pope Leo accepted white chow chow into household to foster a sense of family, Vatican media outlet saysThe Vatican has unveiled photographic evidence of its newest resident, a six-month-old white chow chow named Max after the pope’s Latin title ponti...",
+   "image": "https://i.guim.co.uk/img/media/55fa78862e52cd77059d5c8fbcf43e8db48dbb7a/320_194_1006_805/master/1006.jpg?width=140&quality=85&auto=format&fit=max&s=865eea83d7a396c9390b8bfd4d611e81",
+   "tags": [
+    "Pope Leo XIV",
+    "The papacy",
+    "Vatican"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
    "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
@@ -6097,6 +6584,17 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+   "title": "Making powerful people angry | Moira Donegan",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+   "published": "2026-12-29T14:00:54.000Z",
+   "description": "It is with no small degree of pride that I can say that the reporters at the Guardian regularly make powerful people angryReading the news can be such a calm, solitary activity – something I do between meetings or in waiting rooms, thumbing the scree...",
+   "image": "https://i.guim.co.uk/img/media/c944c4c05e9561261ffb01469616bbb25be8b190/85_0_6371_5098/master/6371.jpg?width=140&quality=85&auto=format&fit=max&s=3ef416772995d7d682e0a4fe5a3edc05",
+   "tags": [
+    "The Guardian"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
    "title": "Black Box: The Chatbots | 14 Days | Episode 2",
    "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
@@ -6224,19 +6722,6 @@
     "Birds",
     "Wildlife",
     "Animals"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
-   "title": "Vatican publishes photos of new papal puppy Max",
-   "link": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
-   "published": "2026-12-29T12:30:31.000Z",
-   "description": "Pope Leo accepted white chow chow into household to foster a sense of family, Vatican media outlet saysThe Vatican has published images of a puppy given as a gift to Pope Leo roaming the city state’s picturesque gardens.Vatican News, the Holy See’s o...",
-   "image": "https://i.guim.co.uk/img/media/55fa78862e52cd77059d5c8fbcf43e8db48dbb7a/320_194_1006_805/master/1006.jpg?width=140&quality=85&auto=format&fit=max&s=865eea83d7a396c9390b8bfd4d611e81",
-   "tags": [
-    "Pope Leo XIV",
-    "The papacy",
-    "Vatican"
    ]
   },
   {
@@ -6444,6 +6929,19 @@
    "tags": [
     "New year",
     "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+   "title": "Why 2026 was the best year for gamer cinema yet",
+   "link": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+   "published": "2026-12-29T10:00:47.000Z",
+   "description": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptationsFor decades, movies and video games were anything but easy bedfellows. Hollywood’s pre-Covid swings at bringing small pixels to the big scre...",
+   "image": "https://i.guim.co.uk/img/media/092ee6463c71fa2874f8a4e4247487b30c0cdace/271_0_1283_1027/master/1283.jpg?width=140&quality=85&auto=format&fit=max&s=23b42b951e50b33de9fc30ad16710655",
+   "tags": [
+    "Film",
+    "Culture",
+    "Games"
    ]
   },
   {
