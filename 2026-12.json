@@ -1,6 +1,33 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "6310144b-27b6-4157-816e-99761d277ee7",
+   "title": "US urges companies to accelerate efforts to upgrade encryption",
+   "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+   "published": "2026-12-30T22:27:46.000Z",
+   "description": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F59374d9e-21c5-456c-b115-4080667420be.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "f68a9c97-3391-4b6b-9108-01383187b6bf",
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "published": "2026-12-30T21:14:13.000Z",
+   "description": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffec26b34-f95e-43b0-bc31-8a7da6f9cf36.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "aa5e67e8-2f99-41c6-a0a2-dbecb10d1413",
+   "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+   "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+   "published": "2026-12-30T17:46:45.000Z",
+   "description": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f86460f-959f-4bcf-a6d5-1066c07c5e9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "8110d108-6e20-4e38-9283-b09c7b2e0463",
    "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
    "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
@@ -52,15 +79,6 @@
    "published": "2026-12-30T14:00:03.000Z",
    "description": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e731f3c-359e-4768-8382-c22913b67be9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-   "tags": []
-  },
-  {
-   "id": "aa5e67e8-2f99-41c6-a0a2-dbecb10d1413",
-   "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-   "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
-   "published": "2026-12-30T12:31:11.000Z",
-   "description": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f86460f-959f-4bcf-a6d5-1066c07c5e9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -786,6 +804,32 @@
  ],
  "https://www.economist.com/latest/rss.xml": [
   {
+   "id": "574836cf-14f0-4061-8038-8a487feeb48a",
+   "title": "What was the biggest news of 2026?",
+   "link": "https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
+   "published": "2026-12-30T18:37:19.000Z",
+   "description": "See who and what dominated the year",
+   "tags": []
+  },
+  {
+   "id": "d2fb16cb-390c-4689-80b1-995e2452f6bf",
+   "title": "2026 in covers",
+   "link": "https://www.economist.com/interactive/christmas-specials/2026/12/30/the-year-in-covers",
+   "published": "2026-12-30T17:42:10.000Z",
+   "description": "A look back at the breaking news and big ideas that made our front page",
+   "tags": []
+  },
+  {
+   "id": "308fc2a6-f450-4ed0-bdb1-3faff15b3b39",
+   "title": "The real Stephen Hawking",
+   "link": "https://www.economist.com/podcasts/2026/12/30/the-real-stephen-hawking",
+   "published": "2026-12-30T16:30:00.000Z",
+   "description": "Our podcast on science and technology. This week, biographer Graham Farmelo pulls back the curtain on the legendary physicist",
+   "tags": [
+    "Podcasts"
+   ]
+  },
+  {
    "id": "241c3e35-6532-4880-a4a4-6af909c44510",
    "title": "The UN’s inability to pick a leader shows a deeper malaise",
    "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
@@ -1230,7 +1274,7 @@
    "title": "AI doesn’t seem to have lifted productivity",
    "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
    "published": "2026-12-30T11:08:31.000Z",
-   "description": "We search high and low. But even in the most promising places, the technology’s impact appears limited",
+   "description": "We searched high and low. But even in the most promising places, the technology’s impact appears limited",
    "tags": [
     "Finance and Economics"
    ]
@@ -4512,16 +4556,158 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "title": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "published": "2026-12-30T22:45:46.000Z",
+   "description": "The unusual announcement added detail and urgency to a series of recent warnings. The standards at risk include some used by messaging apps, web browsing, online banking and cryptocurrency.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "United States Politics and Government",
+    "Espionage and Intelligence Services"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+   "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+   "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+   "published": "2026-12-30T21:49:06.000Z",
+   "description": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+   "image": "https://static01.nyt.com/images/2026/12/31/pageoneplus/30nat-burns-shooting-timmerman/28nat-police-shooting-mediumSquareAt3X.jpg",
+   "tags": [
+    "Police",
+    "Threats and Threatening Messages",
+    "Police Brutality, Misconduct and Shootings"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "published": "2026-12-30T21:11:36.000Z",
+   "description": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
+   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Cuba",
+    "United States International Relations"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
    "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-   "published": "2026-12-30T17:05:55.000Z",
+   "published": "2026-12-30T20:58:41.000Z",
    "description": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
    "tags": [
-    "International Relations",
+    "China",
     "Espionage and Intelligence Services",
-    "Legal Profession"
+    "Diplomatic Service, Embassies and Consulates"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "published": "2026-12-30T20:55:04.000Z",
+   "description": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
+   "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Regulation and Deregulation of Industry",
+    "Federal-State Relations (US)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "title": "12 Trend Predictions for Life in 2027",
+   "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "published": "2026-12-30T20:54:21.000Z",
+   "description": "What we’ll eat, wear and worry about next year.",
+   "tags": [
+    "Two Thousand Twenty Seven",
+    "United States Politics and Government",
+    "Diet and Nutrition"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "published": "2026-12-30T20:10:28.000Z",
+   "description": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+   "tags": [
+    "National Weather Service",
+    "Rain",
+    "Floods"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "published": "2026-12-30T20:05:08.000Z",
+   "description": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
+   "tags": [
+    "Airlines and Airplanes",
+    "Hijacking",
+    "Aviation Accidents, Safety and Disasters"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+   "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+   "published": "2026-12-30T19:59:42.000Z",
+   "description": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Turkey",
+    "F-35 Airplane",
+    "Russia"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "published": "2026-12-30T18:29:29.000Z",
+   "description": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Drugs (Pharmaceuticals)",
+    "United States Politics and Government",
+    "Factories and Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+   "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+   "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+   "published": "2026-12-30T18:18:42.000Z",
+   "description": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-avalanche/30wea-avalanche-mediumSquareAt3X.jpg",
+   "tags": [
+    "Snow and Snowstorms",
+    "Avalanches",
+    "Skiing"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "published": "2026-12-30T17:27:28.000Z",
+   "description": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
+   "tags": [
+    "Courts and the Judiciary",
+    "Law Schools",
+    "Elections, Courts and the Judiciary"
    ]
   },
   {
@@ -4535,18 +4721,6 @@
     "Snap Inc",
     "Social Media",
     "Suits and Litigation (Civil)"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
-   "title": "12 Trend Predictions for Life in 2027",
-   "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
-   "published": "2026-12-30T16:46:07.000Z",
-   "description": "What we’ll eat, wear and worry about next year.",
-   "tags": [
-    "Two Thousand Twenty Seven",
-    "United States Politics and Government",
-    "Diet and Nutrition"
    ]
   },
   {
@@ -4576,68 +4750,29 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-   "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
-   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-   "published": "2026-12-30T15:31:37.000Z",
-   "description": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
-   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-   "tags": [
-    "National Weather Service",
-    "Rain",
-    "Floods"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
    "title": "Searching for Meaning in a ‘Biological Age Test’",
    "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
-   "published": "2026-12-30T15:00:05.000Z",
+   "published": "2026-12-30T15:00:06.000Z",
    "description": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
    "image": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
    "tags": [
     "Tests (Medical)",
     "Longevity",
-    "Age, Chronological"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-   "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-   "published": "2026-12-30T14:46:48.000Z",
-   "description": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
-   "tags": [
-    "Courts and the Judiciary",
-    "Law Schools",
-    "Elections, Courts and the Judiciary"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-   "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
-   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-   "published": "2026-12-30T14:22:20.000Z",
-   "description": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
-   "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
-   "tags": [
-    "Artificial Intelligence",
-    "Regulation and Deregulation of Industry",
-    "Federal-State Relations (US)"
+    "Autoimmune Diseases"
    ]
   },
   {
    "id": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
    "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
    "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-   "published": "2026-12-30T13:54:41.000Z",
+   "published": "2026-12-30T13:54:42.000Z",
    "description": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
    "tags": [
     "US-Cuba Conflict (2026- )",
     "Communism (Theory and Philosophy)",
-    "Midterm Elections (2026)"
+    "Democratic Socialists of America"
    ]
   },
   {
@@ -4667,19 +4802,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
-   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-   "published": "2026-12-30T11:00:23.000Z",
-   "description": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
-   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
-   "tags": [
-    "United States Politics and Government",
-    "United States International Relations",
-    "US and Israeli Attack on Iran (2026)"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
    "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
    "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
@@ -4690,19 +4812,6 @@
     "Nvidia Security Controversy",
     "United States Politics and Government",
     "Industrial Espionage"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "title": "America Is Making Drugs Again. Thank GLP-1s.",
-   "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "published": "2026-12-30T10:01:33.000Z",
-   "description": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
-   "tags": [
-    "Drugs (Pharmaceuticals)",
-    "United States Politics and Government",
-    "Factories and Manufacturing"
    ]
   },
   {
@@ -6364,8 +6473,252 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "title": "Yemen’s Houthis attack Saudi ports, airport and power station",
+   "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "published": "2026-12-30T22:30:00.000Z",
+   "description": "Strikes come after British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coastYemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a Bri...",
+   "image": "https://i.guim.co.uk/img/media/fc651794d22a77d318812b55d072b7c01df91493/381_0_4321_3456/master/4321.jpg?width=140&quality=85&auto=format&fit=max&s=3bf3fd13006a40760574327da353ea0b",
+   "tags": [
+    "Saudi Arabia",
+    "Middle East and north Africa",
+    "Houthis"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+   "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+   "link": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+   "published": "2026-12-30T22:25:11.000Z",
+   "description": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the other end of that seesawi...",
+   "image": "https://i.guim.co.uk/img/media/d18ddb0005619dc726ab450d4e28d41354933347/477_0_2965_2372/master/2965.jpg?width=140&quality=85&auto=format&fit=max&s=824f932934ba0758ae59c319fc5f3b73",
+   "tags": [
+    "Premier League",
+    "Aston Villa",
+    "Liverpool"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+   "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+   "link": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+   "published": "2026-12-30T22:23:23.000Z",
+   "description": "Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they end 2026 bottom of the Premier League.Ten...",
+   "image": "https://i.guim.co.uk/img/media/9b1a5cb14febb7c40ebdd16eaac858c7f2225591/684_42_3081_2466/master/3081.jpg?width=140&quality=85&auto=format&fit=max&s=255605b43c0b3fa98d090df12ae2a355",
+   "tags": [
+    "Premier League",
+    "Ipswich Town",
+    "Chelsea"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+   "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+   "link": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+   "published": "2026-12-30T22:03:33.000Z",
+   "description": "Manchester United are up to 15th after registering a second ­consecutive league win for the first time this term, their hero again Marcus ­Rashford who, after scoring in Sunday’s 2-0 ­victory over Nottingham ­Forest, scored Wednesday’s opener and ass...",
+   "image": "https://i.guim.co.uk/img/media/a9d1725106107563e6f0f908ecacd1f182a47a7f/150_0_2775_2220/master/2775.jpg?width=140&quality=85&auto=format&fit=max&s=7f11769c02bfe28e0d1fee4bb8cfe1bb",
+   "tags": [
+    "Premier League",
+    "Manchester United",
+    "Sunderland"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+   "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+   "published": "2026-12-30T21:58:12.000Z",
+   "description": "Green Bay linebacker plans to appeal $17,911 penaltyFranklin had denied twisting Chicago running back’s legGreen Bay Packers linebacker Zaire Franklin has been fined $17,911 after he pulled up on Chicago Bears running back Kyle Monangai’s leg during ...",
+   "image": "https://i.guim.co.uk/img/media/7e888e87c83b4e7bdf9c548905b4152a1bd2acb4/456_0_3193_2554/master/3193.jpg?width=140&quality=85&auto=format&fit=max&s=75d7da22b3f817c0b4ad3430e8d83621",
+   "tags": [
+    "NFL",
+    "Sport",
+    "US sports"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+   "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+   "link": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+   "published": "2026-12-30T21:47:14.000Z",
+   "description": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season.In...",
+   "image": "https://i.guim.co.uk/img/media/58ff27203223c3fba2b70a90fa82e14a208baa13/824_0_6234_4986/master/6234.jpg?width=140&quality=85&auto=format&fit=max&s=35375465fda2da1d21a18fa7883b75d4",
+   "tags": [
+    "Premier League",
+    "Fulham",
+    "Arsenal"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "published": "2026-12-30T21:20:02.000Z",
+   "description": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inf...",
+   "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
+   "tags": [
+    "Federal Reserve",
+    "Business",
+    "US economy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
+   "title": "Strength, grace and rage: the best photos from the Guardian US in 2026",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
+   "published": "2026-12-30T20:58:34.000Z",
+   "description": "From ICE raids and the World Cup to eviction courts and the midterm elections, these images captured the past yearA dramatic escalation in immigration enforcement, the environmental crisis and a shifting political landscape characterize the historic ...",
+   "image": "https://i.guim.co.uk/img/media/efb1c53bb93a61c4824a0718fd4d97491ae039bd/0_389_2001_1601/master/2001.jpg?width=140&quality=85&auto=format&fit=max&s=d37f425b74205b02e01eb46cfed92f9e",
+   "tags": [
+    "Photography",
+    "Art and design",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "published": "2026-12-30T19:53:28.000Z",
+   "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and d...",
+   "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Meta",
+    "Mark Zuckerberg"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "published": "2026-12-30T19:50:05.000Z",
+   "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.Worst hit is the ...",
+   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+   "tags": [
+    "El Niño southern oscillation",
+    "Pacific islands",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+   "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "published": "2026-12-30T19:22:49.000Z",
+   "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the USThe Castros who could be key to how Cuba crisis plays outCuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump ...",
+   "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
+   "tags": [
+    "Cuba",
+    "Donald Trump",
+    "US foreign policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+   "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+   "published": "2026-12-30T18:51:58.000Z",
+   "description": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park forecastA huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year...",
+   "image": "https://i.guim.co.uk/img/media/c7c8901f82cce8fc861192c27f2f725b34bd5f07/650_0_6504_5206/master/6504.jpg?width=140&quality=85&auto=format&fit=max&s=27dc5532c4525f2eb84969bda718e19f",
+   "tags": [
+    "California",
+    "Flooding",
+    "Extreme weather"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+   "title": "Trump designates site of Tulsa race massacre as a national monument",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+   "published": "2026-12-30T18:24:29.000Z",
+   "description": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in USDonald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one...",
+   "image": "https://i.guim.co.uk/img/media/bcd4192d86becc655312f6b2729574f1ae0591fe/0_0_4360_3489/master/4360.jpg?width=140&quality=85&auto=format&fit=max&s=304159bd0a689d5233c424d350c0936b",
+   "tags": [
+    "Donald Trump",
+    "Tulsa race massacre",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+   "title": "Son charged with murder of mother after body found in south London home",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+   "published": "2026-12-30T18:01:00.000Z",
+   "description": "Joseph Carew is accused of killing retired legal professional Melanie Carew at her home in Dulwich VillageA man has appeared in court charged with the murder of his mother after she was found dead in south London.Joseph Carew, 43, is accused of killi...",
+   "image": "https://i.guim.co.uk/img/media/1514c56ca8f4851525f6f18e73228fd0250a9162/0_288_952_762/master/952.jpg?width=140&quality=85&auto=format&fit=max&s=e4fad327102bf30647584b0347b54bf3",
+   "tags": [
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "published": "2026-12-30T17:59:14.000Z",
+   "description": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummetA cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife a...",
+   "image": "https://i.guim.co.uk/img/media/c9d12c4c52e6535104fd84a2aa1e0cb877605512/309_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=ba098d2936d51c8ee9a9da129b39a4d9",
+   "tags": [
+    "Florida",
+    "US news",
+    "Wildlife"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "published": "2026-12-30T17:57:32.000Z",
+   "description": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fas...",
+   "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
+   "tags": [
+    "Luxury goods sector",
+    "Gucci",
+    "Fashion industry"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+   "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+   "published": "2026-12-30T17:57:24.000Z",
+   "description": "Schoolgirl reaches the world blitz final in IstanbulZhu Giner prevails; Magnus Carlsen wins men’s goldEngland’s 11-year-old chess prodigy Bodhana Sivanandan has broken yet more new ground with an extraordinary silver medal in the women’s World Blitz ...",
+   "image": "https://i.guim.co.uk/img/media/8578f90adb7b24d5c847d361c120b36acf87c3d6/344_0_1704_1363/master/1704.jpg?width=140&quality=85&auto=format&fit=max&s=dfafaae5da6e849c51d628bb03a9f3fa",
+   "tags": [
+    "Chess",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+   "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+   "published": "2026-12-30T17:30:26.000Z",
+   "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friendsWhen Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in th...",
+   "image": "https://i.guim.co.uk/img/media/e1b5b738bd051ca8e4fbf5cb092f9127fa4dda1b/370_0_3696_2957/master/3696.jpg?width=140&quality=85&auto=format&fit=max&s=6338ac217486e0288c2512a89d30b748",
+   "tags": [
+    "Young people",
+    "Loneliness",
+    "Friendship"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+   "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+   "published": "2026-12-30T17:15:06.000Z",
+   "description": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this yearA judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mo...",
+   "image": "https://i.guim.co.uk/img/media/9c5da6a800f911ba1211d54f7b544ad7cc23653a/204_0_2659_2128/master/2659.jpg?width=140&quality=85&auto=format&fit=max&s=fcd9ac4c3cd3676d0107225eb6dd4ec1",
+   "tags": [
+    "Massachusetts",
+    "US crime",
+    "US justice system"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
-   "title": "‘Who is living there?’: Argentine film-maker’s passion project reveals Falkland islanders as they are",
+   "title": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
    "link": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
    "published": "2026-12-30T17:00:27.000Z",
    "description": "Pablo Aparo spent eight years making The Victors about the inhabitants of the south Atlantic archipelago long claimed by Buenos AiresIt was not the review that Pablo Aparo had been hoping for. “They told me I was a British spy,” the Argentinian docum...",
@@ -6382,7 +6735,7 @@
    "link": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
    "published": "2026-12-30T17:00:26.000Z",
    "description": "This year, AI helped churn out the same old health myths even faster and with an awful flair. Experts tell us what AI wellness slop looks like and who’s behind itThe online wellness community has long been a house of horrors where influencers run amo...",
-   "image": "https://i.guim.co.uk/img/media/29312a81adf35fa42a441841d9783be9e65df5a2/571_0_2698_2160/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=3505c2e87a3be0bbd992e21156cdd510",
+   "image": "https://i.guim.co.uk/img/media/a621e214278816e19334e0b89fa0bd61a45884e7/548_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=52ef88a17f147bddee62285c73bc7a9a",
    "tags": [
     "Well actually",
     "Health & wellbeing",
@@ -6420,7 +6773,7 @@
    "title": "Kyiv starlings and a Nepalese new year dance: photos of the day – Wednesday",
    "link": "https://www.theguardian.com/news/gallery/2026/dec/30/kyiv-starlings-and-a-nepalese-new-year-dance-photos-of-the-day-wednesday",
    "published": "2026-12-30T16:38:15.000Z",
-   "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
+   "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world  Continue reading...",
    "image": "https://i.guim.co.uk/img/media/326d9be438be96a4d4e9bbb7ebe86b6a6ef9a956/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=2039757c96b90a29ac1694f51abcdef1",
    "tags": [
     "World news",
@@ -6442,54 +6795,28 @@
   },
   {
    "id": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-   "title": "Snapchat owner settles child privacy lawsuit for $500m and agrees to add safety features",
+   "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
    "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
    "published": "2026-12-30T16:26:17.000Z",
-   "description": "The funds may be used for crisis and suicide lifelines, youth mental health programs and youth-focused initiativesSnap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violat...",
+   "description": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiativesSnap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company viola...",
    "image": "https://i.guim.co.uk/img/media/e8a578d89c3d333db6d84fe7baf65980ebc54b3a/921_488_4491_3593/master/4491.jpg?width=140&quality=85&auto=format&fit=max&s=2c12398dbca1d540f277c42cf0a01b81",
    "tags": [
     "Snapchat",
-    "US news",
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-   "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "published": "2026-12-30T16:21:40.000Z",
-   "description": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fas...",
-   "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
-   "tags": [
-    "Luxury goods sector",
-    "Gucci",
-    "Fashion industry"
+    "Mental health",
+    "Social media"
    ]
   },
   {
    "id": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
    "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
    "published": "2026-12-30T16:02:46.000Z",
-   "description": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefire...",
+   "description": "Attacks came as Trump said fresh call with Putin had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas...",
    "image": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=55a3d371194d409075489c8d9c407260",
    "tags": [
     "Ukraine",
     "Russia",
     "World news"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "published": "2026-12-30T16:02:15.000Z",
-   "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.Worst hit is the ...",
-   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
-   "tags": [
-    "El Niño southern oscillation",
-    "Pacific islands",
-    "Environment"
    ]
   },
   {
@@ -6516,6 +6843,19 @@
     "Politics",
     "UK news",
     "Elon Musk"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/30/foods-lucky-new-year",
+   "title": "Eat this for luck: readers tell us the best foods to start the new year with a bang",
+   "link": "https://www.theguardian.com/food/2026/dec/30/foods-lucky-new-year",
+   "published": "2026-12-30T16:00:25.000Z",
+   "description": "Readers from all over answered our call about foods that bring prosperity, many being nods to cultural traditionsDownload Feast, with more than 8,000 global recipes from Guardian chefs including Yotam Ottolenghi and Meera SodhaFor New Year’s Eve, Meh...",
+   "image": "https://i.guim.co.uk/img/media/52fa76074e921f0ae60f7d28163c4236c367cbd3/420_0_4200_3360/master/4200.jpg?width=140&quality=85&auto=format&fit=max&s=be6f45a93df3f7603b0d2943a56b4704",
+   "tags": [
+    "Food",
+    "New year",
+    "US news"
    ]
   },
   {
@@ -6596,6 +6936,19 @@
    ]
   },
   {
+   "id": "https://www.theguardian.com/world/video/2026/dec/30/italian-police-detonate-several-tonnes-of-fireworks-video",
+   "title": "Italian police detonate several tonnes of illegal fireworks – video",
+   "link": "https://www.theguardian.com/world/video/2026/dec/30/italian-police-detonate-several-tonnes-of-fireworks-video",
+   "published": "2026-12-30T14:40:22.000Z",
+   "description": "Italian border police seized several tonnes of illegal fireworks and detonated them on a pier at the southern port of Gioia Tauro in Calabria. Finance police, customs agents and an army bomb squad took part in the operation, transporting the seized f...",
+   "image": "https://i.guim.co.uk/img/media/4e02728b81fb8eed39d050c0f824660a0896f1c6/315_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=bc6fd528cb5889fbf0fe5bee161eb000",
+   "tags": [
+    "Italy",
+    "Europe",
+    "World news"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
    "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
    "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
@@ -6626,7 +6979,7 @@
    "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
    "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
    "published": "2026-12-30T14:00:26.000Z",
-   "description": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter?Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinite...",
+   "description": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter?Sign up for a weekly email featuring our best readsTime, it is theorised, began with the big bang, 13.8bn years a...",
    "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
    "tags": [
     "Science",
@@ -6678,7 +7031,7 @@
    "title": "Buy the cheapest mustard – except Dijon: my lessons from eating 237 supermarket products in 2026",
    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/31/buy-the-cheapest-mustard-except-dijon-my-lessons-from-eating-237-supermarket-products-in-2026",
    "published": "2026-12-30T14:00:25.000Z",
-   "description": "To maximise deliciousness on a budget go for the cheapest options for some products and spend big on othersIf you value our independent journalism, we hope you’ll consider supporting us todayRecently I was asked what my expert topic on a quizshow wou...",
+   "description": "To maximise deliciousness on a budget, go for the cheapest options for some products and spend big on othersIf you value our independent journalism, we hope you’ll consider supporting us todayRecently I was asked what my expert topic on a quizshow wo...",
    "image": "https://i.guim.co.uk/img/media/87c9ef0910c0670a5a0ddacd25087d29f7dfabc7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=010aa6bca29e09c706f4925751a0a4e8",
    "tags": [
     "Australian food and drink",
@@ -6891,6 +7244,19 @@
     "US immigration",
     "US news",
     "US politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+   "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "published": "2026-12-30T11:00:18.000Z",
+   "description": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career pathWhen Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her unive...",
+   "image": "https://i.guim.co.uk/img/media/aa2ba0c411ad8d6d118e029e037c74981b4ca8f1/724_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=222ef7ee413b042266b07ead1e285b52",
+   "tags": [
+    "Social media",
+    "Entrepreneurs",
+    "US economy"
    ]
   },
   {
@@ -7132,7 +7498,7 @@
    "title": "The best sports photos of 2026 and the stories behind them",
    "link": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
    "published": "2026-12-30T08:00:15.000Z",
-   "description": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographersOver the past 12 months we’ve received approximately 6 million sports photographs from...",
+   "description": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographersTom Jenkins’s best sport photographs of 2026Over the past 12 months we’ve received app...",
    "image": "https://i.guim.co.uk/img/media/168a4896c16bd1e57bbd93b9e9676d6ea4e76985/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8aebd0db2475c37b1d82f952e0fc34b9",
    "tags": [
     "Sport",
@@ -7159,7 +7525,7 @@
    "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
    "published": "2026-12-30T08:00:13.000Z",
    "description": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikelyDonald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former La...",
-   "image": "https://i.guim.co.uk/img/media/91bd0334fe780f46d8e4dcfbf9db5a2fae04b42e/399_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=23475913cbb546082e667768ded0ca65",
+   "image": "https://i.guim.co.uk/img/media/d3125d0b75d6583c8f537e500612ea069004b2fe/11_250_4688_3750/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=88486b456a133821e72b71edab145a6a",
    "tags": [
     "Cuba",
     "US news",
