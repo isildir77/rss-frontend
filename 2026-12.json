@@ -1,6 +1,24 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "6b075cd8-0712-4931-a827-9a994b77deb9",
+   "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+   "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+   "published": "2026-12-29T23:02:55.000Z",
+   "description": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F83c1827d-442f-4833-a4b4-75c34c843ca0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "c4c3cae5-9b4b-4a4f-88e0-4d55421353e8",
+   "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+   "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+   "published": "2026-12-29T22:53:18.000Z",
+   "description": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F85ae0b7b-b833-4dd5-9e67-ec3eac3edc6a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "eac99125-9dc8-45e6-86ef-34589685a4b7",
    "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
    "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
@@ -605,6 +623,16 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "812b8154-d222-4904-beea-63d0e61aad26",
+   "title": "Surging electricity investment is transforming life in the global south",
+   "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+   "published": "2026-12-29T20:14:35.000Z",
+   "description": "Its power systems are developing very differently to those of the rich world",
+   "tags": [
+    "Business"
+   ]
+  },
   {
    "id": "2018b8e1-63d7-4660-a1f0-13bca71d5806",
    "title": "The thorny politics of America’s strike on Cuba",
@@ -3832,6 +3860,133 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+   "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+   "published": "2026-12-30T01:13:03.000Z",
+   "description": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Russian Invasion of Ukraine (2022)",
+    "International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+   "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+   "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+   "published": "2026-12-30T00:21:26.000Z",
+   "description": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+   "tags": [
+    "Harry Potter and the Philosopher&#39;s Stone (TV Program)",
+    "Harry Potter (Fictional Character)",
+    "HBO Max"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+   "title": "A Houseboat Floated into Logan Airport in Boston",
+   "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+   "published": "2026-12-30T00:14:57.000Z",
+   "description": "A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg",
+   "tags": [
+    "Airports",
+    "Houseboats",
+    "Boats and Boating"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+   "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+   "published": "2026-12-30T00:09:55.000Z",
+   "description": "The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-blm-jwkl/29dc-cuba-blm-jwkl-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "US-Cuba Conflict (2026- )",
+    "United States International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
+   "title": "Xi Jinping Is Creating a Succession Crisis for China",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
+   "published": "2026-12-30T00:00:05.000Z",
+   "description": "The Chinese leader’s relentless purges might make China ungovernable.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg",
+   "tags": [
+    "China",
+    "Xi Jinping",
+    "Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
+   "title": "Attacking Cuba Was a Serious Mistake",
+   "link": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
+   "published": "2026-12-29T22:58:32.000Z",
+   "description": "”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.",
+   "tags": [
+    "Cuba",
+    "Trump, Donald J",
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+   "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+   "published": "2026-12-29T22:49:36.000Z",
+   "description": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "US-Cuba Conflict (2026- )",
+    "United States Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "title": "The Pope Got a Surprise Present: A Puppy",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "published": "2026-12-29T22:46:05.000Z",
+   "description": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Leo XIV",
+    "Dogs",
+    "Popes"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+   "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "published": "2026-12-29T22:24:29.000Z",
+   "description": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+   "tags": [
+    "Wang, Alexandr (Technology Executive)",
+    "Meta Platforms Inc",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "published": "2026-12-29T21:31:26.000Z",
+   "description": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+   "tags": [
+    "Artificial Intelligence",
+    "Regulation and Deregulation of Industry",
+    "Law and Legislation"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
    "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
    "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
@@ -3861,7 +4016,7 @@
    "id": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
    "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
    "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-   "published": "2026-12-29T20:23:57.000Z",
+   "published": "2026-12-29T20:23:58.000Z",
    "description": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
    "tags": [
@@ -3894,18 +4049,6 @@
     "Missiles and Missile Defense Systems",
     "International Relations",
     "Defense and Military Forces"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-   "published": "2026-12-29T19:12:34.000Z",
-   "description": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-   "tags": [
-    "Artificial Intelligence",
-    "Regulation and Deregulation of Industry",
-    "Law and Legislation"
    ]
   },
   {
@@ -4137,8 +4280,8 @@
    "image": "https://static01.nyt.com/images/2026/12/29/well/29WELL-LONGEVITY-ROUNDUP-image/29WELL-LONGEVITY-ROUNDUP-image-mediumSquareAt3X.jpg",
    "tags": [
     "Longevity",
-    "Diet and Nutrition",
-    "Research"
+    "Two Thousand Twenty Six",
+    "Diet and Nutrition"
    ]
   },
   {
@@ -5336,6 +5479,173 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+   "title": "Australia v New Zealand: third men’s Test, day five – live",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+   "published": "2026-12-30T01:35:29.000Z",
+   "description": "Updates from the Boxing Day Test at the MCGGet our cricket newsletter The Spin | Get in touch with an email82nd over: Australia 242-5 (Smith 69, Carey 1) Kyle Jamieson from the southern end, and he hits Smith! Such nasty bounce he can get with his he...",
+   "image": "https://i.guim.co.uk/img/media/7a1ba64269676846c5119bd109645424c6ecb153/404_0_4029_3224/master/4029.jpg?width=140&quality=85&auto=format&fit=max&s=24d36d3a5b3fb59cfefc696d7ece2be3",
+   "tags": [
+    "Australia cricket team",
+    "New Zealand cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+   "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+   "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+   "published": "2026-12-30T01:13:22.000Z",
+   "description": "Fresh attack on ​Ukrainian capital comes before a planned holiday truce and prisoner swap. What we know on day 1,771Russian forces launched a ⁠fresh air attack on the Ukrainian capital ⁠Kyiv early on ⁠Wednesday, ​mayor Vitali Klitschko said, less tha...",
+   "image": "https://i.guim.co.uk/img/media/39c0f3a83566738d2105148f0a143d1882626a8e/568_0_5658_4529/master/5658.jpg?width=140&quality=85&auto=format&fit=max&s=90eed5c7c66a925a98f8c4873bf1bf96",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "published": "2026-12-30T00:00:10.000Z",
+   "description": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensionersBritain could have more pensioners than children next year, with people aged 65 and over set to outnumber the unde...",
+   "image": "https://i.guim.co.uk/img/media/30ff7e27214885ae2a703eef7d6b4ac7e5f6a5b0/497_216_2668_2134/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=1eb208b5fb2a678121f8646764b18342",
+   "tags": [
+    "Business",
+    "Older people",
+    "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
+   "title": "Beau Greaves fails to conjure another world darts miracle in defeat by Rob Cross",
+   "link": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
+   "published": "2026-12-29T22:36:20.000Z",
+   "description": "Former world champion Cross beats Greaves 4-2Luke Littler defeats Cor Dekker 4-1 to reach last eightRob Cross put an end to Beau Greaves’s record-breaking run at the PDC World Darts Championship, denying the 22-year-old the chance of a dream quarter-...",
+   "image": "https://i.guim.co.uk/img/media/8de15e53f3971dc278045b3b541e3c6c2203afb5/369_0_3612_2890/master/3612.jpg?width=140&quality=85&auto=format&fit=max&s=c4b92290c6b82e19964810ddb3b3e514",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Luke Littler"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+   "title": "Manchester City drop Donnarumma then two points at improved Everton",
+   "link": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+   "published": "2026-12-29T22:22:14.000Z",
+   "description": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Do...",
+   "image": "https://i.guim.co.uk/img/media/a1ebea8a10aa9c901e2bbb5a50eabff9882db199/432_117_3739_2991/master/3739.jpg?width=140&quality=85&auto=format&fit=max&s=28d40337cabbf53a2779ae7ab99d2980",
+   "tags": [
+    "Premier League",
+    "Everton",
+    "Manchester City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2026/dec/29/cuba-old-year-effigies-photos-of-the-day-tuesday",
+   "title": "Cuba solidarity and old year effigies: photos of the day – Tuesday",
+   "link": "https://www.theguardian.com/news/gallery/2026/dec/29/cuba-old-year-effigies-photos-of-the-day-tuesday",
+   "published": "2026-12-29T22:19:38.000Z",
+   "description": "The Guardian’s picture editors select photographs, updated throughout the day from around the world  Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/200fa152d5f63bc76bbfb218adf41427ce4c63fe/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=bb41351b59f3b722d18fb779ee8ddfb5",
+   "tags": [
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "published": "2026-12-29T22:09:49.000Z",
+   "description": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concernsAn Australian writer has been accused of winning a swathe of local and international literary prizes ...",
+   "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Culture",
+    "Books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "published": "2026-12-29T21:59:52.000Z",
+   "description": "President rebuked over service giving firms access to market-moving information sooner than general publicDonald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth ...",
+   "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
+   "tags": [
+    "Donald Trump",
+    "Business",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "published": "2026-12-29T21:44:29.000Z",
+   "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international lawUS attack on Cuba – latest updatesThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning it...",
+   "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+   "tags": [
+    "Cuba",
+    "International law",
+    "United Nations"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+   "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+   "link": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+   "published": "2026-12-29T21:42:01.000Z",
+   "description": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking di...",
+   "image": "https://i.guim.co.uk/img/media/48dcb460303b436dd56b50ef88104d75ab0a02af/1150_205_1874_1499/master/1874.jpg?width=140&quality=85&auto=format&fit=max&s=277d037be446dd381458977154b46aeb",
+   "tags": [
+    "Premier League",
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+   "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+   "link": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+   "published": "2026-12-29T21:37:02.000Z",
+   "description": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their un...",
+   "image": "https://i.guim.co.uk/img/media/ff969e12cefbce51a451d87b35b184392890a800/862_198_3368_2694/master/3368.jpg?width=140&quality=85&auto=format&fit=max&s=37364257c7c7021266769ff41834ce96",
+   "tags": [
+    "Premier League",
+    "Hull City",
+    "Leeds United"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "published": "2026-12-29T21:16:47.000Z",
+   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 DecemberMore than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and sh...",
+   "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&quality=85&auto=format&fit=max&s=9de1ee59769fb26328c27770f9526193",
+   "tags": [
+    "Gaza",
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "published": "2026-12-29T21:03:34.000Z",
+   "description": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore coolingNasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work ...",
+   "image": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&quality=85&auto=format&fit=max&s=28518a5e1146f37a2c5cb96c8ac1d8f5",
+   "tags": [
+    "International Space Station",
+    "Space",
+    "Nasa"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
    "title": "Everton v Manchester City: Premier League – live",
    "link": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
@@ -5569,19 +5879,6 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "published": "2026-12-29T16:58:14.000Z",
-   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 DecemberMore than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and sh...",
-   "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce",
-   "tags": [
-    "Gaza",
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
    "id": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
    "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
    "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
@@ -5636,11 +5933,12 @@
    "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
    "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
    "published": "2026-12-29T15:40:13.000Z",
-   "description": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residencesAn out-of-control brush fire that grew to more than 400 acres (162 hectares) overnight on Hawaii’s Big Island threatened dozens of homes on Tuesday, leadi...",
+   "description": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to man...",
    "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=9edeb6c035db1695d029d411ebdfbc9b",
    "tags": [
     "Hawaii",
-    "US news"
+    "US news",
+    "Environment"
    ]
   },
   {
@@ -5825,16 +6123,16 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
-   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-   "published": "2026-12-29T13:01:56.000Z",
-   "description": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensionersBritain could have more pensioners than children next year, with people aged 65 and over set to outnumber the unde...",
-   "image": "https://i.guim.co.uk/img/media/30ff7e27214885ae2a703eef7d6b4ac7e5f6a5b0/497_216_2668_2134/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=1eb208b5fb2a678121f8646764b18342",
+   "id": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+   "published": "2026-12-29T13:28:39.000Z",
+   "description": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegalUS attack on Cuba – latest updatesFaced with what has been widely described by international lawyers as a self-evident act of unlawful ...",
+   "image": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=48586c130dbda3fe1ede2f83e5c30328",
    "tags": [
-    "Business",
-    "Older people",
-    "Children"
+    "Cuba",
+    "International law",
+    "Americas"
    ]
   },
   {
@@ -6021,7 +6319,7 @@
   },
   {
    "id": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
-   "title": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
+   "title": "‘Ozempic cigarettes’: women are picking up skinny cigs – for the look",
    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
    "published": "2026-12-29T12:00:50.000Z",
    "description": "In a thin-worshipping era, women are romanticizing smoking as a symbol of girly transgressivenessThis summer, Madi Marotta went to Greece and fell in love with a less healthful aspect of the Mediterranean diet: cigarettes for breakfast. Lunch and din...",
@@ -6030,17 +6328,6 @@
     "Life and style",
     "Society",
     "Weight-loss drugs"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/news/gallery/2026/dec/29/cuba-old-year-effigies-photos-of-the-day-tuesday",
-   "title": "Cuba solidarity and old year effigies: photos of the day – Tuesday",
-   "link": "https://www.theguardian.com/news/gallery/2026/dec/29/cuba-old-year-effigies-photos-of-the-day-tuesday",
-   "published": "2026-12-29T11:49:29.000Z",
-   "description": "The Guardian’s picture editors select photographs, updated throughout the day from around the world  Continue reading...",
-   "image": "https://i.guim.co.uk/img/media/200fa152d5f63bc76bbfb218adf41427ce4c63fe/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=bb41351b59f3b722d18fb779ee8ddfb5",
-   "tags": [
-    "World news"
    ]
   },
   {
