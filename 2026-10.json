@@ -1,0 +1,16 @@
+{
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
+   "title": "What Can a Biological Age Test Actually Tell You?",
+   "link": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
+   "published": "2026-10-15T09:00:26.000Z",
+   "description": "Experts weigh in on the tests’ current accuracy and usefulness.",
+   "tags": [
+    "Tests (Medical)",
+    "Blood",
+    "Longevity"
+   ]
+  }
+ ]
+}

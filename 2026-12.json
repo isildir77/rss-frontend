@@ -1,8 +1,89 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "8110d108-6e20-4e38-9283-b09c7b2e0463",
+   "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+   "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+   "published": "2026-12-30T15:36:20.000Z",
+   "description": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8d679ed1-41b2-4491-9347-600ed5a41b7c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+   "title": "US strikes won’t deliver a brighter future for Cuba",
+   "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+   "published": "2026-12-30T15:28:52.000Z",
+   "description": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff8ffea0e-a008-4701-832a-77e03359d0f7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "55277b24-a341-446d-aaf7-90c57b4c020e",
+   "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+   "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+   "published": "2026-12-30T15:27:47.000Z",
+   "description": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc244a239-23ef-4842-9f85-a949c2819450.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "cb8ee4e3-2adb-4422-a483-51e46065acb3",
+   "title": "Documentaries in 2026: you can see everything and still learn nothing",
+   "link": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
+   "published": "2026-12-30T14:00:03.000Z",
+   "description": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1d96b2dc-c2af-4cf1-87a1-c2581f260b48.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "bd04fe55-0173-41f9-b2aa-ca587ab2e596",
+   "title": "Wall Street’s elite investment banks leave rivals in the dust",
+   "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+   "published": "2026-12-30T14:00:03.000Z",
+   "description": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00a94cb2-0d4f-4c0a-b50d-34ed6b660182.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "d48689bc-896b-49d0-af7d-1a6423838a2e",
+   "title": "George Soros gives Open Society Foundations control of family office",
+   "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+   "published": "2026-12-30T14:00:03.000Z",
+   "description": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e731f3c-359e-4768-8382-c22913b67be9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "aa5e67e8-2f99-41c6-a0a2-dbecb10d1413",
+   "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+   "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+   "published": "2026-12-30T12:31:11.000Z",
+   "description": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f86460f-959f-4bcf-a6d5-1066c07c5e9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "85182ddc-ec1a-43df-a5f3-0d7d9291bbe5",
+   "title": "US debt crisis may be only way to force fiscal reform, warns senator",
+   "link": "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1",
+   "published": "2026-12-30T11:00:03.000Z",
+   "description": "Outgoing Republican Ron Johnson says Congress must act as deficit balloons",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe7688575-1d77-4f1c-b006-54f53f5142dd.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "236a090e-fb4d-497c-8bac-1222342a4b0e",
+   "title": "Tech investors power record year for sports team takeovers",
+   "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+   "published": "2026-12-30T11:00:03.000Z",
+   "description": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F25db35f9-6bfc-42fb-b49d-68b2ba67fa4e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "7b119ea3-322b-4245-82ff-5978c5077f46",
-   "title": "What drives Cuba’s economy?",
+   "title": "How Trump is ravaging the Cuban economy",
    "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
    "published": "2026-12-30T05:00:24.000Z",
    "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
@@ -34,6 +115,15 @@
    "published": "2026-12-30T05:00:13.000Z",
    "description": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F833a9e78-0959-44a8-bd31-17226c7cfc92.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "9501090c-d801-4741-a4af-e69341dad080",
+   "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+   "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+   "published": "2026-12-30T05:00:13.000Z",
+   "description": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8309022d-c04a-4092-82d3-4c8787aba72c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -696,11 +786,501 @@
  ],
  "https://www.economist.com/latest/rss.xml": [
   {
+   "id": "241c3e35-6532-4880-a4a4-6af909c44510",
+   "title": "The UN’s inability to pick a leader shows a deeper malaise",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+   "published": "2026-12-30T15:57:04.000Z",
+   "description": "Division among its members is accelerating its descent into irrelevance",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
+  {
+   "id": "a9741037-cc17-408f-b5ca-f2cafcb25031",
+   "title": "What to watch this week",
+   "link": "https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
+   "published": "2026-12-30T14:30:28.000Z",
+   "description": "Three retellings that work—and one that doesn’t",
+   "tags": [
+    "Culture"
+   ]
+  },
+  {
+   "id": "139ed87b-18a2-4785-977f-688efc3e313d",
+   "title": "Economic data, commodities and markets",
+   "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/30/economic-data-commodities-and-markets",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "",
+   "tags": [
+    "Economic and Financial Indicators"
+   ]
+  },
+  {
+   "id": "6ae8b22a-176f-47b2-9d12-a846f46530c9",
+   "title": "“Artificial” and the trouble with big tech on screen",
+   "link": "https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "What makes AI important in real life also makes it hard to dramatise",
+   "tags": [
+    "Culture"
+   ]
+  },
+  {
+   "id": "45f9351c-320c-48a7-b4a7-af1d1af4c3fb",
+   "title": "Raoni was the voice of all indigenous Amazonians",
+   "link": "https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The tireless campaigner for conservation died on December 14th, aged around 94",
+   "tags": [
+    "Obituary"
+   ]
+  },
+  {
+   "id": "b7652dd0-fa74-40e0-86c0-020ed21a0e0d",
+   "title": "Think the Supreme Court is too political? It used to be more so",
+   "link": "https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "A justice and a historian grapple with the role of America’s highest court",
+   "tags": [
+    "Culture"
+   ]
+  },
+  {
+   "id": "a589508f-5749-4d0d-b046-e48ba601fd09",
+   "title": "Battle of the theatrelands: Broadway v the West End",
+   "link": "https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Both can be dazzling. But one is in better shape than the other",
+   "tags": [
+    "Culture"
+   ]
+  },
+  {
+   "id": "dd0f4c24-bc79-4fae-aeeb-722be1eaf895",
+   "title": "A New Year message from the CEO",
+   "link": "https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Stew Pidd reflects on the future of AI",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "50732469-d499-451c-861d-48470d880413",
+   "title": "More companies are inventing characters to boost their brand",
+   "link": "https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Some can even boost sales too",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "69370f0b-11c2-4137-ab8c-1696ac702824",
+   "title": "Big tobacco’s last big deal",
+   "link": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Japan Tobacco and Altria bid for Imperial Brands",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "c4e59960-165e-493a-8075-48ab0f305a57",
+   "title": "China has a snitch problem",
+   "link": "https://www.economist.com/china/2026/12/30/china-has-a-snitch-problem",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The government wants informers, but worries that some overdo it",
+   "tags": [
+    "China"
+   ]
+  },
+  {
+   "id": "67529321-0a6d-4a47-ab06-9e884f3d33c3",
+   "title": "Unregulated mining in Myanmar threatens millions",
+   "link": "https://www.economist.com/asia/2026/12/30/unregulated-mining-in-myanmar-threatens-millions",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Nets are catching tumour-ridden fish",
+   "tags": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "f4667ff3-6717-4f35-b5a2-6e8c4dbbfd2b",
+   "title": "Europe’s new deforestation rules will test Asia",
+   "link": "https://www.economist.com/asia/2026/12/30/europes-new-deforestation-rules-will-test-asia",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Malaysia’s palm-oil sustainability standard offers an answer",
+   "tags": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "a15e221d-2acf-4a8e-87a6-00148e94d76c",
+   "title": "Takaichi Sanae dials back on defence",
+   "link": "https://www.economist.com/asia/2026/12/30/takaichi-sanae-dials-back-on-defence",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Japan’s prime minister misses a chance to boost its security",
+   "tags": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "9afa18e4-9680-4cf7-a870-5756327968d0",
+   "title": "Riots by Hizbullah expose the weakness of Lebanon’s state",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/riots-by-hizbullah-expose-the-weakness-of-lebanons-state",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The militia is resisting attempts to disarm it",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
+  {
+   "id": "6a581fd6-abde-4e55-859c-3c25bc92f191",
+   "title": "Uganda’s army chief is acting like a mobster",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/ugandas-army-chief-is-acting-like-a-mobster",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "General Muhoozi Kainerugaba, the president’s son, seems determined to take power",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
+  {
+   "id": "2cc31b0e-a9fe-45e7-ac6f-a6b5abde5aca",
+   "title": "The Houthis are developing ambitions beyond Yemen",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-houthis-are-developing-ambitions-beyond-yemen",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Recent successes have emboldened the Shia militia to challenge Saudi dominance",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
+  {
+   "id": "491c9987-04b9-4a23-ac0a-c7630308b0ca",
+   "title": "The inside economics of MIT’s Banana Lounge",
+   "link": "https://www.economist.com/united-states/2026/12/30/the-inside-economics-of-mits-banana-lounge",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "American innovation, by the bunch",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "f1b6c5d7-4f6a-420a-a5e9-6878a40c7ed9",
+   "title": "Washington, DC is becoming a monument to Donald Trump’s phoney populism",
+   "link": "https://www.economist.com/united-states/2026/12/30/washington-dc-is-becoming-a-monument-to-donald-trumps-phoney-populism",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Which is to say, to his elitism",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "36b49de4-579e-4f4c-8cc8-2ea7e87db189",
+   "title": "The fight over MAGA staffers",
+   "link": "https://www.economist.com/united-states/2026/12/30/the-fight-over-maga-staffers",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The Republican Party’s identity crisis reaches its lowest rungs",
+   "tags": [
+    "United States"
+   ]
+  },
+  {
+   "id": "75ecd773-9735-430f-8f5a-e0f44023f178",
+   "title": "To be taken seriously, Europe needs a spirit animal",
+   "link": "https://www.economist.com/europe/2026/12/30/to-be-taken-seriously-europe-needs-a-spirit-animal",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "What rough beast can match America’s eagle or Russia’s bear?",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "133b2a0c-b1d1-43e8-ba7a-d0d879ebced2",
+   "title": "The EU is taking aim at outside car manufacturers",
+   "link": "https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "But protectionism will probably backfire",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "c9a48aaf-7596-4ea1-afbf-0ac6bf6cc51d",
+   "title": "Israel’s new government will struggle to win back Europe",
+   "link": "https://www.economist.com/europe/2026/12/30/israels-new-government-will-struggle-to-win-back-europe",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Anger over Gaza has permanently damaged views of the Jewish state",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "2a1419aa-2133-4c21-a840-f4bf2068e354",
+   "title": "Kaliningrad is peaceful, but the Kremlin wants it to be afraid",
+   "link": "https://www.economist.com/europe/2026/12/30/kaliningrad-is-peaceful-but-the-kremlin-wants-it-to-be-afraid",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Vladimir Putin is rattling his nuclear sabre over a Russian exclave surrounded by NATO",
+   "tags": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "1f10d445-bb4e-4e40-9829-8d1a43aabef1",
+   "title": "Britain’s smoking age is going up and up",
+   "link": "https://www.economist.com/britain/2026/12/30/britains-smoking-age-is-going-up-and-up",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Those who turn 18 in 2027 can never buy tobacco legally",
+   "tags": [
+    "Britain"
+   ]
+  },
+  {
+   "id": "d0ea6416-78e9-4657-b6a1-8f55fb16df4a",
+   "title": "The British Army has more horses than tanks",
+   "link": "https://www.economist.com/britain/2026/12/30/the-british-army-has-more-horses-than-tanks",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Neighsayers bridle, but the animals have their uses",
+   "tags": [
+    "Britain"
+   ]
+  },
+  {
+   "id": "10bbc734-4d24-4ed7-ac00-c4c8f178fff5",
+   "title": "Meet Britain’s Mug Taxes",
+   "link": "https://www.economist.com/britain/2026/12/30/meet-britains-mug-taxes",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Levies, fees and bills that were once compulsory have become voluntary",
+   "tags": [
+    "Britain"
+   ]
+  },
+  {
+   "id": "aeadb88a-d65b-4e86-ba95-13d27254963a",
+   "title": "What is Burnhamism?",
+   "link": "https://www.economist.com/britain/2026/12/30/what-is-burnhamism",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Britain’s prime minister needs a programme to match his rhetoric",
+   "tags": [
+    "Britain"
+   ]
+  },
+  {
+   "id": "2a9041f0-dd6e-429a-a865-6052661e88ba",
+   "title": "Middle powers must stop acting as mere spectators of the AI race",
+   "link": "https://www.economist.com/by-invitation/2026/12/30/middle-powers-must-stop-acting-as-mere-spectators-of-the-ai-race",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The G20 is where they can make their leverage count, writes Verity Harding",
+   "tags": [
+    "By Invitation"
+   ]
+  },
+  {
+   "id": "f1e2177b-d66d-4d71-8f1d-8baf2e0063bf",
+   "title": "Should Britain change its voting system?",
+   "link": "https://www.economist.com/letters/2026/12/30/should-britain-change-its-voting-system",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Also this week, strengthening research in cryptography, East Asia trade, Parliament, Letterboxd, college sports, pirates",
+   "tags": [
+    "Letters"
+   ]
+  },
+  {
+   "id": "1853f49a-f22f-4ae9-b718-a87d6b2f2f13",
+   "title": "Poor countries are no longer starved of energy",
+   "link": "https://www.economist.com/leaders/2026/12/30/poor-countries-are-no-longer-starved-of-energy",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "Thank cheap renewables and free enterprise",
+   "tags": [
+    "Leaders"
+   ]
+  },
+  {
+   "id": "0bbc0452-7401-4d22-b7ba-8e060da07dca",
+   "title": "Why France’s choice matters for all of Europe",
+   "link": "https://www.economist.com/leaders/2026/12/30/why-frances-choice-matters-for-all-of-europe",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "The crowded political middle needs to pick a single candidate, or all will fail",
+   "tags": [
+    "Leaders"
+   ]
+  },
+  {
+   "id": "a640bef9-222a-4e9c-8778-ed543ab5161e",
+   "title": "Cartoon: A looming threat for 2027",
+   "link": "https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "A lighter take on the news",
+   "tags": [
+    "The World This Week"
+   ]
+  },
+  {
+   "id": "74cdb228-0204-42a8-a9bf-abb15f7cfcaf",
+   "title": "The world this week",
+   "link": "https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week",
+   "published": "2026-12-30T13:58:07.000Z",
+   "description": "",
+   "tags": [
+    "The World This Week"
+   ]
+  },
+  {
+   "id": "d346458e-ce50-45d1-aac9-5dbbd8ca9f27",
+   "title": "How bad a disaster will it take to slow down AI development?",
+   "link": "https://www.economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+   "published": "2026-12-30T12:51:44.000Z",
+   "description": "Three alarming scenarios are now within the realm of the possible",
+   "tags": [
+    "Briefing"
+   ]
+  },
+  {
+   "id": "7a250a01-1d53-4baa-b229-5734717fb3e8",
+   "title": "The appendix is a surprisingly useful organ",
+   "link": "https://www.economist.com/science-and-technology/2026/12/30/the-appendix-is-a-surprisingly-useful-organ",
+   "published": "2026-12-30T12:23:10.000Z",
+   "description": "Data suggest it should be removed less often",
+   "tags": [
+    "Science and Technology"
+   ]
+  },
+  {
+   "id": "8dd923ee-cbe4-4654-adcd-1e14f89a1eac",
+   "title": "Testing the next generation of space tech while plummeting towards Earth",
+   "link": "https://www.economist.com/science-and-technology/2026/12/30/testing-the-next-generation-of-space-tech-while-plummeting-towards-earth",
+   "published": "2026-12-30T12:22:42.000Z",
+   "description": "Science aboard the vomit comet",
+   "tags": [
+    "Science and Technology"
+   ]
+  },
+  {
+   "id": "dbf33ed9-e41f-476f-aa2a-a66ea34e372e",
+   "title": "Taxing is hard. Even in China",
+   "link": "https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china",
+   "published": "2026-12-30T11:56:46.000Z",
+   "description": "The government fears autonomy and accountability",
+   "tags": [
+    "Leaders"
+   ]
+  },
+  {
+   "id": "614a19ac-df92-4ec4-8316-8ae68f1b5ba0",
+   "title": "Island’s in the scheme: what next in Cuba?",
+   "link": "https://www.economist.com/podcasts/2026/12/30/islands-in-the-scheme-what-next-in-cuba",
+   "published": "2026-12-30T11:24:59.000Z",
+   "description": "Also on the daily podcast: porn and the economics of shame, and our night-sky-wonderment series continues",
+   "tags": [
+    "Podcasts"
+   ]
+  },
+  {
+   "id": "27e7b24b-50f4-465d-a39a-81e967421c61",
+   "title": "In praise of pessimistic newspapers",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+   "published": "2026-12-30T11:23:28.000Z",
+   "description": "Why do the media report more bad news than good?",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "72d38163-55b7-4b5b-873c-b81562757dba",
+   "title": "Which stock markets did best in 2026?",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+   "published": "2026-12-30T11:20:53.000Z",
+   "description": "Eastern European bourses were at the head of the field",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "b644fcf0-b3fe-4f4e-833f-125d7d8c37a9",
+   "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+   "published": "2026-12-30T11:17:39.000Z",
+   "description": "Local governments need a new source of revenue",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "11661592-95b0-49f1-87ba-d7ddb7e9b267",
+   "title": "An “AI Chernobyl” looks horrifyingly plausible",
+   "link": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
+   "published": "2026-12-30T11:09:36.000Z",
+   "description": "Governments are dangerously unprepared",
+   "tags": [
+    "Leaders"
+   ]
+  },
+  {
+   "id": "1d2c05dd-2de7-46f6-bb2c-f2d826dfcb2d",
+   "title": "Cover Story newsletter: Reflecting on a year of covers",
+   "link": "https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers",
+   "published": "2026-12-30T11:09:23.000Z",
+   "description": "Ben Shmulevitch, our cover art director, looks back on the most memorable cover designs of 2026",
+   "tags": [
+    "The World This Week"
+   ]
+  },
+  {
+   "id": "1bff7d1d-b773-4d6c-a9ba-3f78923955b6",
+   "title": "AI doesn’t seem to have lifted productivity",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "published": "2026-12-30T11:08:31.000Z",
+   "description": "We search high and low. But even in the most promising places, the technology’s impact appears limited",
+   "tags": [
+    "Finance and Economics"
+   ]
+  },
+  {
+   "id": "0b046455-5861-423e-a0c6-1ecec7b05d66",
+   "title": "Will Donald Trump launch more strikes on Cuba?",
+   "link": "https://www.economist.com/the-americas/2026/12/30/will-donald-trump-launch-more-strikes-on-cuba",
+   "published": "2026-12-30T09:55:09.000Z",
+   "description": "A deal with the regime does not look likely soon",
+   "tags": [
+    "The Americas"
+   ]
+  },
+  {
+   "id": "c7633f90-ea88-41b2-882e-44db0e5d9065",
+   "title": "Why world leaders need word limits",
+   "link": "https://www.economist.com/podcasts/2026/12/30/why-world-leaders-need-word-limits",
+   "published": "2026-12-30T09:30:00.000Z",
+   "description": "A handpicked article read aloud from the latest issue of The Economist",
+   "tags": [
+    "Podcasts"
+   ]
+  },
+  {
+   "id": "728197be-1db1-4eaa-99cb-7882d1714470",
+   "title": "Modi’s party may struggle to hold India’s most populous state",
+   "link": "https://www.economist.com/asia/2026/12/30/modis-party-may-struggle-to-hold-indias-most-populous-state",
+   "published": "2026-12-30T09:15:10.000Z",
+   "description": "Uttar Pradesh will hold the world’s biggest election next year",
+   "tags": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "703a969f-6d33-4f2f-8361-a258bb4cd57c",
+   "title": "Change in Cuba requires patience. Donald Trump has none",
+   "link": "https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none",
+   "published": "2026-12-30T09:06:20.000Z",
+   "description": "His bombing raid sends a worrying signal about the next two years",
+   "tags": [
+    "Leaders"
+   ]
+  },
+  {
    "id": "812b8154-d222-4904-beea-63d0e61aad26",
    "title": "Surging electricity investment is transforming life in the global south",
    "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
    "published": "2026-12-29T20:14:35.000Z",
-   "description": "Its power systems are developing very differently to those of the rich world",
+   "description": "Its power systems are developing very differently from those of the rich world",
    "tags": [
     "Business"
    ]
@@ -890,7 +1470,7 @@
    "title": "Venezuela could be one of Donald Trump’s greatest foreign triumphs",
    "link": "https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
    "published": "2026-12-27T14:01:53.000Z",
-   "description": "Cuba is another matter. But an earlier foreign intervention is looking remarkably successful",
+   "description": "There is a long way to go. But progress is remarkable",
    "tags": [
     "The Americas"
    ]
@@ -1290,7 +1870,7 @@
    "title": "Cover Story newsletter: How we made our Christmas issue",
    "link": "https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue",
    "published": "2026-12-19T09:52:11.000Z",
-   "description": "An exclusive look at how we designed our cover",
+   "description": "Josie Delap, editor of our festive edition, explains how it came together",
    "tags": [
     "The World This Week"
    ]
@@ -3932,6 +4512,200 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "published": "2026-12-30T17:05:55.000Z",
+   "description": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
+   "tags": [
+    "International Relations",
+    "Espionage and Intelligence Services",
+    "Legal Profession"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+   "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+   "published": "2026-12-30T16:56:36.000Z",
+   "description": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+   "image": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+   "tags": [
+    "Snap Inc",
+    "Social Media",
+    "Suits and Litigation (Civil)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "title": "12 Trend Predictions for Life in 2027",
+   "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "published": "2026-12-30T16:46:07.000Z",
+   "description": "What we’ll eat, wear and worry about next year.",
+   "tags": [
+    "Two Thousand Twenty Seven",
+    "United States Politics and Government",
+    "Diet and Nutrition"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "published": "2026-12-30T16:27:15.000Z",
+   "description": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
+   "tags": [
+    "Ukraine",
+    "Kyiv (Ukraine)",
+    "Kryvyi Rih (Ukraine)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "published": "2026-12-30T16:14:52.000Z",
+   "description": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+   "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Computers and the Internet",
+    "Anthropic AI LLC"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
+   "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "published": "2026-12-30T15:31:37.000Z",
+   "description": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+   "tags": [
+    "National Weather Service",
+    "Rain",
+    "Floods"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+   "title": "Searching for Meaning in a ‘Biological Age Test’",
+   "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+   "published": "2026-12-30T15:00:05.000Z",
+   "description": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
+   "image": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
+   "tags": [
+    "Tests (Medical)",
+    "Longevity",
+    "Age, Chronological"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "published": "2026-12-30T14:46:48.000Z",
+   "description": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
+   "tags": [
+    "Courts and the Judiciary",
+    "Law Schools",
+    "Elections, Courts and the Judiciary"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "published": "2026-12-30T14:22:20.000Z",
+   "description": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
+   "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Regulation and Deregulation of Industry",
+    "Federal-State Relations (US)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "published": "2026-12-30T13:54:41.000Z",
+   "description": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Communism (Theory and Philosophy)",
+    "Midterm Elections (2026)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "published": "2026-12-30T13:33:52.000Z",
+   "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "US-Cuba Conflict (2026- )",
+    "Cuba",
+    "Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+   "title": "The Year in Photos",
+   "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+   "published": "2026-12-30T12:11:13.000Z",
+   "description": "We look back on some of the best images captured by Times photojournalists.",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
+   "tags": [
+    "internal-storyline-no",
+    "internal-open-access-from-nl",
+    "Two Thousand Twenty Six"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+   "published": "2026-12-30T11:00:23.000Z",
+   "description": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
+   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "United States International Relations",
+    "US and Israeli Attack on Iran (2026)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "published": "2026-12-30T10:18:27.000Z",
+   "description": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+   "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+   "tags": [
+    "Nvidia Security Controversy",
+    "United States Politics and Government",
+    "Industrial Espionage"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "title": "America Is Making Drugs Again. Thank GLP-1s.",
+   "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+   "published": "2026-12-30T10:01:33.000Z",
+   "description": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Drugs (Pharmaceuticals)",
+    "United States Politics and Government",
+    "Factories and Manufacturing"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
    "title": "How Can Congress Help Peace in the Middle East? Acknowledge Reality.",
    "link": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
@@ -3945,16 +4719,16 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "published": "2026-12-30T05:01:06.000Z",
-   "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+   "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "published": "2026-12-30T03:59:06.000Z",
+   "description": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
    "tags": [
     "US-Cuba Conflict (2026- )",
     "Cuba",
-    "Defense and Military Forces"
+    "North Korea"
    ]
   },
   {
@@ -4070,6 +4844,19 @@
     "Wang, Alexandr (Technology Executive)",
     "Meta Platforms Inc",
     "Artificial Intelligence"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+   "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+   "link": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+   "published": "2026-12-29T22:04:05.000Z",
+   "description": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
+   "tags": [
+    "Cuban-Americans",
+    "US-Cuba Conflict (2026- )",
+    "United States International Relations"
    ]
   },
   {
@@ -5577,6 +6364,653 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
+   "title": "‘Who is living there?’: Argentine film-maker’s passion project reveals Falkland islanders as they are",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
+   "published": "2026-12-30T17:00:27.000Z",
+   "description": "Pablo Aparo spent eight years making The Victors about the inhabitants of the south Atlantic archipelago long claimed by Buenos AiresIt was not the review that Pablo Aparo had been hoping for. “They told me I was a British spy,” the Argentinian docum...",
+   "image": "https://i.guim.co.uk/img/media/f402bf076c54faa6bc8d3ea214924792a21bb10e/693_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=a6cf8a780388e1106383334532a78e85",
+   "tags": [
+    "Falkland Islands",
+    "Argentina",
+    "Documentary films"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+   "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026",
+   "link": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+   "published": "2026-12-30T17:00:26.000Z",
+   "description": "This year, AI helped churn out the same old health myths even faster and with an awful flair. Experts tell us what AI wellness slop looks like and who’s behind itThe online wellness community has long been a house of horrors where influencers run amo...",
+   "image": "https://i.guim.co.uk/img/media/29312a81adf35fa42a441841d9783be9e65df5a2/571_0_2698_2160/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=3505c2e87a3be0bbd992e21156cdd510",
+   "tags": [
+    "Well actually",
+    "Health & wellbeing",
+    "Health"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+   "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+   "link": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+   "published": "2026-12-30T16:49:05.000Z",
+   "description": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so badA family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life.David Parkes, 61, receiv...",
+   "image": "https://i.guim.co.uk/img/media/2c967780ffc3dfc56371690ace31663513030eef/55_821_2872_2297/master/2872.jpg?width=140&quality=85&auto=format&fit=max&s=d4049b04bec7435dcf2aaca52a50c313",
+   "tags": [
+    "Animal welfare",
+    "South Yorkshire",
+    "Dogs"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "published": "2026-12-30T16:45:53.000Z",
+   "description": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial modelsImages of alleged Cuban drones leave experts skeptical over threat to USin MiamiWhen Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return o...",
+   "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+   "tags": [
+    "Cuba",
+    "US news",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2026/dec/30/kyiv-starlings-and-a-nepalese-new-year-dance-photos-of-the-day-wednesday",
+   "title": "Kyiv starlings and a Nepalese new year dance: photos of the day – Wednesday",
+   "link": "https://www.theguardian.com/news/gallery/2026/dec/30/kyiv-starlings-and-a-nepalese-new-year-dance-photos-of-the-day-wednesday",
+   "published": "2026-12-30T16:38:15.000Z",
+   "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/326d9be438be96a4d4e9bbb7ebe86b6a6ef9a956/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=2039757c96b90a29ac1694f51abcdef1",
+   "tags": [
+    "World news",
+    "Photography"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+   "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+   "published": "2026-12-30T16:34:47.000Z",
+   "description": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereigntyUS attack on Cuba – latest updatesKemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Chris...",
+   "image": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=489c87e088e606e5c864f9a55a348a79",
+   "tags": [
+    "Foreign policy",
+    "Kemi Badenoch",
+    "Nigel Farage"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+   "title": "Snapchat owner settles child privacy lawsuit for $500m and agrees to add safety features",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+   "published": "2026-12-30T16:26:17.000Z",
+   "description": "The funds may be used for crisis and suicide lifelines, youth mental health programs and youth-focused initiativesSnap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violat...",
+   "image": "https://i.guim.co.uk/img/media/e8a578d89c3d333db6d84fe7baf65980ebc54b3a/921_488_4491_3593/master/4491.jpg?width=140&quality=85&auto=format&fit=max&s=2c12398dbca1d540f277c42cf0a01b81",
+   "tags": [
+    "Snapchat",
+    "US news",
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "published": "2026-12-30T16:21:40.000Z",
+   "description": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fas...",
+   "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
+   "tags": [
+    "Luxury goods sector",
+    "Gucci",
+    "Fashion industry"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "published": "2026-12-30T16:02:46.000Z",
+   "description": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefire...",
+   "image": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=55a3d371194d409075489c8d9c407260",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "published": "2026-12-30T16:02:15.000Z",
+   "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.Worst hit is the ...",
+   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+   "tags": [
+    "El Niño southern oscillation",
+    "Pacific islands",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+   "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+   "published": "2026-12-30T16:00:26.000Z",
+   "description": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrelyThe past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for...",
+   "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Technology",
+    "Sam Altman"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+   "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
+   "published": "2026-12-30T16:00:25.000Z",
+   "description": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waningIn December 2025, the pollsters More in Common asked the British public to make predictions on ...",
+   "image": "https://i.guim.co.uk/img/media/c11b2fee64ac3195c5d23df65135c80a9520eb61/468_0_4680_3746/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=b7bb55b0c30ab9d45df26745219aa409",
+   "tags": [
+    "Politics",
+    "UK news",
+    "Elon Musk"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/30/nicola-jennings-donald-trump-attack-cuba-cartoon",
+   "title": "Nicola Jennings on Donald Trump and the attack on Cuba – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/30/nicola-jennings-donald-trump-attack-cuba-cartoon",
+   "published": "2026-12-30T15:56:06.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/e8bd0e5a1b266f84d0bd158b86d38a632a42d3ea/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c18c2f95027639881e4e48a789ea4653",
+   "tags": [
+    "Donald Trump",
+    "US foreign policy",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+   "link": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+   "published": "2026-12-30T15:43:44.000Z",
+   "description": "25-year-old dies with infant son, mother and nannyDiógenes had emerged as Santos’s starting goalkeeperThe Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The ac...",
+   "image": "https://i.guim.co.uk/img/media/8648c6cb54943ec26ff6092b4fb1f96384d66170/985_265_3008_2406/master/3008.jpg?width=140&quality=85&auto=format&fit=max&s=d32c33406ab6474f0d9f7e743b681766",
+   "tags": [
+    "Santos",
+    "Brazil",
+    "Football"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+   "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+   "published": "2026-12-30T15:37:27.000Z",
+   "description": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strikeA statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitali...",
+   "image": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=140&quality=85&auto=format&fit=max&s=77fe2315c696bb6d061220e1ddd3bf5d",
+   "tags": [
+    "US politics",
+    "Democratic socialism",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+   "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+   "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+   "published": "2026-12-30T15:00:24.000Z",
+   "description": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves• Don’t get Pushing Buttons delivered to your inbox? Sign up hereHappy new year, Pushing Buttons readers! As is tradition, we’re rounding out t...",
+   "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb",
+   "tags": [
+    "Games",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+   "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+   "link": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+   "published": "2026-12-30T15:00:23.000Z",
+   "description": "The former presenter of France’s version of Pop Idol and star of fluffy romcoms is now an award-winning actor. She puts her success, including her latest film, All of a Sudden, down to the directorsFor a long time, Virginie Efira felt insecure about ...",
+   "image": "https://i.guim.co.uk/img/media/9be2c6ba1216ef6c7175cdcd860d1c2b11cf6309/337_0_4236_3390/master/4236.jpg?width=140&quality=85&auto=format&fit=max&s=7c2d255122850ecfba33adb25e583c3a",
+   "tags": [
+    "Film",
+    "Culture",
+    "France"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+   "link": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+   "published": "2026-12-30T15:00:23.000Z",
+   "description": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impactWhen an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just t...",
+   "image": "https://i.guim.co.uk/img/media/619d6e52bebd42e920882bbeea1b3350564119d8/9_60_4620_3695/master/4620.jpg?width=140&quality=85&auto=format&fit=max&s=1705a8d41a3dd7b68b5ff761cf81fb16",
+   "tags": [
+    "Protest",
+    "UK security and counter-terrorism",
+    "Counter-terrorism policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+   "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+   "published": "2026-12-30T14:36:14.000Z",
+   "description": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitementIsraeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match i...",
+   "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=d06c5e0e158d7149dffa2c6f684dec0b",
+   "tags": [
+    "Israel",
+    "Middle East and north Africa",
+    "Fifa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "published": "2026-12-30T14:12:45.000Z",
+   "description": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US coupleCampaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who ...",
+   "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=be9e6b34dd5db0c4af90e9610404423a",
+   "tags": [
+    "UK news",
+    "Ireland",
+    "Philomena"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+   "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
+   "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+   "published": "2026-12-30T14:00:26.000Z",
+   "description": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter?Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinite...",
+   "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
+   "tags": [
+    "Science",
+    "Research and development",
+    "Australia news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+   "title": "There is a sense of Australian cricket falling apart after miserable year to forget | Geoff Lemon",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+   "published": "2026-12-30T14:00:26.000Z",
+   "description": "As a Test team, Australia have had a dismal 2026, a year that was hyped as the start of a legacy-defining odysseyA year and three days ago, during England’s victory lap at the Melbourne Cricket Ground, the celebration was as hollow as a drum. Not jus...",
+   "image": "https://i.guim.co.uk/img/media/3a18e8a88a5c48a04d961c72086b48f85ff1699f/274_137_2318_1854/master/2318.jpg?width=140&quality=85&auto=format&fit=max&s=d288292e377bcc455642fd36bcd7810c",
+   "tags": [
+    "Australia cricket team",
+    "New Zealand cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
+   "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
+   "link": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
+   "published": "2026-12-30T14:00:25.000Z",
+   "description": "As more Americans buck traditional religion, they’re finding ‘re-enchantment’ in alternative spiritualityThere are now more pagans in the United States than Presbyterians. There are three times as many shops selling occult, magic and new age merchand...",
+   "image": "https://i.guim.co.uk/img/media/5085d284749fdbefd421f6ee2bf8c7e82521988a/0_11_1942_1554/master/1942.jpg?width=140&quality=85&auto=format&fit=max&s=fa3b4e332545be633dc3905049688391",
+   "tags": [
+    "Religion",
+    "Books",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+   "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+   "published": "2026-12-30T14:00:25.000Z",
+   "description": "The cool water triggers something ancient in all of us – and connects us with other creatures great and smallWant to know the difference between an early morning ocean dip in Australia versus New Zealand? It’s the involuntary vocal sounds upon entry ...",
+   "image": "https://i.guim.co.uk/img/media/bdb8b0a918b6af2aac159a4d6cfdcdffe9c87f98/115_0_2117_1694/master/2117.jpg?width=140&quality=85&auto=format&fit=max&s=35cfd1c9c186aa015769f99a0e336fab",
+   "tags": [
+    "Oceans",
+    "Environment",
+    "Swimming"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/31/buy-the-cheapest-mustard-except-dijon-my-lessons-from-eating-237-supermarket-products-in-2026",
+   "title": "Buy the cheapest mustard – except Dijon: my lessons from eating 237 supermarket products in 2026",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/31/buy-the-cheapest-mustard-except-dijon-my-lessons-from-eating-237-supermarket-products-in-2026",
+   "published": "2026-12-30T14:00:25.000Z",
+   "description": "To maximise deliciousness on a budget go for the cheapest options for some products and spend big on othersIf you value our independent journalism, we hope you’ll consider supporting us todayRecently I was asked what my expert topic on a quizshow wou...",
+   "image": "https://i.guim.co.uk/img/media/87c9ef0910c0670a5a0ddacd25087d29f7dfabc7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=010aa6bca29e09c706f4925751a0a4e8",
+   "tags": [
+    "Australian food and drink",
+    "Life and style",
+    "Food"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games",
+   "title": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
+   "link": "https://www.theguardian.com/culture/ng-interactive/2026/dec/31/the-best-of-the-best-2026s-most-unmissable-books-shows-films-music-and-games",
+   "published": "2026-12-30T14:00:24.000Z",
+   "description": "If you couldn’t keep up with new releases – and have been overwhelmed by all the year-end lists – here’s a wrap of the Guardian’s favourites to keep you occupied over the holidays*** Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/1b134dfddd82a255bd0b40aad70157efaab1af2d/0_664_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=6fa329969b5f2abb37e4f13785141484",
+   "tags": [
+    "Film",
+    "Television",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/fashion/2026/dec/30/jess-cartner-morley-on-fashion-embrace-the-lazy-days-of-twixmas-in-style",
+   "title": "Jess Cartner-Morley on fashion: embrace the lazy days of Twixmas in style",
+   "link": "https://www.theguardian.com/fashion/2026/dec/30/jess-cartner-morley-on-fashion-embrace-the-lazy-days-of-twixmas-in-style",
+   "published": "2026-12-30T14:00:24.000Z",
+   "description": "A cashmere jumper, cosy pyjamas, a knitted dress (not the clingy kind) – this kind of luxury is not about labels or price tags, but feeling cosy and sereneAnd breathe. The streets are empty, the to-do list has been knocked off the No 1 spot on your N...",
+   "image": "https://i.guim.co.uk/img/media/9f4af27fcaf9622fb0540f52830ac9a64273a31c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=688ec9139ea3b4e946429394e65599ca",
+   "tags": [
+    "Fashion",
+    "Dresses",
+    "Christmas"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+   "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
+   "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+   "published": "2026-12-30T14:00:23.000Z",
+   "description": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is a stra...",
+   "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Computing",
+    "Chatbots"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres",
+   "title": "A little taste of Spain: three comforting winter recipes from chef José Andrés",
+   "link": "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres",
+   "published": "2026-12-30T14:00:23.000Z",
+   "description": "These three dishes are a deeply personal tour of Andrés’s native country, taken from his cookbook Spain My WayDownload the Guardian’s Feast app, featuring more than 8,000 recipes by dozens of global chefsThere’s a lovely lull between Christmas and Ne...",
+   "image": "https://i.guim.co.uk/img/media/d62c01a155c11831355d2e34bacd4a3e91150df4/0_428_6192_4954/master/6192.jpg?width=140&quality=85&auto=format&fit=max&s=22b3ae60cfc64954cd15f853d2c47158",
+   "tags": [
+    "Food",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+   "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+   "link": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+   "published": "2026-12-30T13:04:08.000Z",
+   "description": "A forward who has hit 30 goals this season and Feyenoord’s youngest captain feature on our listMen’s transfer window: all the deals from Europe’s top five leaguesThe 24-year-old forward made no secret of his interest in moving to England before Chris...",
+   "image": "https://i.guim.co.uk/img/media/511fd5df84ad3864562d7507c5ab1156f822b20d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0e18fe51221d04d08724dd9028d2fcd7",
+   "tags": [
+    "Transfer window",
+    "Football",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+   "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+   "published": "2026-12-30T13:00:21.000Z",
+   "description": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survivalOfficially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record...",
+   "image": "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=140&quality=85&auto=format&fit=max&s=ad0428a43ad2780e759c94c4a47c285b",
+   "tags": [
+    "Animals",
+    "Mammals",
+    "Wildlife"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump",
+   "title": "A new synthetic opioid is killing on Ohio’s streets. That is a problem for Trump",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump",
+   "published": "2026-12-30T13:00:21.000Z",
+   "description": "Cychlorphine, up to 10 times deadlier than fentanyl, fuels an overdose crisis as Trump policies imperil at-risk AmericansOn a typical Friday night, about 30 women who are sex workers come to Esther Flores’s drop-in center for at-risk women in Columbu...",
+   "image": "https://i.guim.co.uk/img/media/b7263a42a854a9a9a6848ef04271445ec1b5abfa/415_0_4151_3321/master/4151.jpg?width=140&quality=85&auto=format&fit=max&s=a3768aa6466ffaf845b0eef756117b9a",
+   "tags": [
+    "Ohio",
+    "Drugs",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/2026/dec/23/your-diaspora-year-in-culture-sport-and-events",
+   "title": "Your diaspora year in culture, sport and events",
+   "link": "https://www.theguardian.com/news/2026/dec/23/your-diaspora-year-in-culture-sport-and-events",
+   "published": "2026-12-30T12:35:48.000Z",
+   "description": "From essential literature to landmark exhibitions, these are the dates already filling up the Long Wave team’s new-year diaries• Don’t get The Long Wave delivered to your inbox? Sign up hereFor me, the best part about Betwixtmas is realising that all...",
+   "image": "https://i.guim.co.uk/img/media/54af3913362309223f99d6315a3c2468ed162f4d/0_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fc9380279e61138a632a86e368900883",
+   "tags": [
+    "Culture",
+    "Sport",
+    "Film"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+   "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+   "link": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+   "published": "2026-12-30T12:30:20.000Z",
+   "description": "Year-end lists are all about new music – but what about the older records that crept up on our writers this year? Turns out it’s never too late to get into Madonna, and even artists in your sweet spot can elude you for decades• More on the best music...",
+   "image": "https://i.guim.co.uk/img/media/3c0ec6a2845a768fd92dc428bd5b1080873a45f2/0_23_1888_1510/master/1888.jpg?width=140&quality=85&auto=format&fit=max&s=d27d84e0a163fdfd41acc8f754d852d7",
+   "tags": [
+    "Culture",
+    "Music",
+    "Pop and rock"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+   "title": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
+   "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+   "published": "2026-12-30T12:10:13.000Z",
+   "description": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responsesTo mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her generation has been.Born into Labour’s welfare state, ...",
+   "image": "https://i.guim.co.uk/img/media/7af420c3f56722b130d69a5f73620086a8eb19ff/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=d4ce9006146ca3ff8be6a0c814fcd4ae",
+   "tags": [
+    "Older people",
+    "Economics",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+   "published": "2026-12-30T12:00:20.000Z",
+   "description": "The AI boom has completely changed life in San Francisco, especially for job seekersRecently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same...",
+   "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Robots",
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction",
+   "title": "The space arms race is pushing us towards destruction. But it can be stopped – and this is how | Laura Grego",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction",
+   "published": "2026-12-30T12:00:19.000Z",
+   "description": "At times of high tension, catastrophic errors of judgment become more likely. Act now, and we might avert a devastating chain reaction‘Was that the starting gun of the space arms race?” I’ve heard this sobering question many times since the US secret...",
+   "image": "https://i.guim.co.uk/img/media/cf438aa5a6e6fb7a3a430ed33f585c138c79fd06/1460_0_3458_2768/master/3458.jpg?width=140&quality=85&auto=format&fit=max&s=12442da0dacff0f69047b98ea895f31a",
+   "tags": [
+    "Space",
+    "Nuclear weapons",
+    "Arms trade"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+   "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+   "link": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+   "published": "2026-12-30T11:56:43.000Z",
+   "description": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right• Share your memories of northern soul and Wigan CasinoTributes have been paid to the pioneering northern soul DJ Russ Winstanley, who ...",
+   "image": "https://i.guim.co.uk/img/media/03ad97336c4720d4de027431119fcc55bea7f815/0_0_2039_1632/master/2039.jpg?width=140&quality=85&auto=format&fit=max&s=0f2596b5b601bb3031e2af3d1ff6300c",
+   "tags": [
+    "Northern soul",
+    "Soul",
+    "Music"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "published": "2026-12-30T11:46:55.000Z",
+   "description": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptopsNext year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year,...",
+   "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=140&quality=85&auto=format&fit=max&s=a0bc5c7c531c09a4ca5427a94b101416",
+   "tags": [
+    "AI (artificial intelligence)",
+    "DeepMind",
+    "Microsoft"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+   "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+   "link": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+   "published": "2026-12-30T11:04:31.000Z",
+   "description": "The novelist, who regularly offers cultural criticism on X, backtracked on her critique of The Invite and its ‘heavyset’ star, after Rogen’s mother called her ‘not a nice person’Joyce Carol Oates has apologised to Seth Rogen’s mother over a series of...",
+   "image": "https://i.guim.co.uk/img/media/54e49f37412195e421f92a657a26a9feffaf1956/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=463918a66189e896b96c7289a516cac2",
+   "tags": [
+    "Film",
+    "The Invite",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+   "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+   "published": "2026-12-30T11:00:19.000Z",
+   "description": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have diedA state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership wit...",
+   "image": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=140&quality=85&auto=format&fit=max&s=9f5daa38420f713c1e4e490b3f41c292",
+   "tags": [
+    "US immigration",
+    "US news",
+    "US politics"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+   "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+   "published": "2026-12-30T10:58:37.000Z",
+   "description": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UKA new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast.The H...",
+   "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=140&quality=85&auto=format&fit=max&s=25d7c12c0ce052541aac86c7c2c6e7ae",
+   "tags": [
+    "Immigration and asylum",
+    "Home Office",
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/the-womens-cricket-team-of-the-year-spin",
+   "title": "The women’s cricket team of the year",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/the-womens-cricket-team-of-the-year-spin",
+   "published": "2026-12-30T10:53:18.000Z",
+   "description": "The Spin’s 2026 women’s World XI, covering three formats, seven countries and a heap of captain’s innings (and spells)Inevitably, the women’s cricket highlights of 2026 mostly involved Australia. The biggest moment of the year was probably Sophie Mol...",
+   "image": "https://i.guim.co.uk/img/media/be9cfce0232884c107a7727f6d29bd055821b150/0_0_4987_3990/master/4987.jpg?width=140&quality=85&auto=format&fit=max&s=dd652cb962e6b8d7d57380f63325a370",
+   "tags": [
+    "Women's cricket",
+    "Sport",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+   "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+   "published": "2026-12-30T10:19:47.000Z",
+   "description": "Accessories and slogans worn by TV contestants to reflect their identity or political leanings are regularly being digitally removed for broadcast. Is this the start of a new culture war – or something much bigger?Emmeline Hague-Wright couldn’t belie...",
+   "image": "https://i.guim.co.uk/img/media/e74fd14410479dae60ea647f721976172314aa25/383_0_3812_3051/master/3812.jpg?width=140&quality=85&auto=format&fit=max&s=224c274ab143f312165d6ce5234b4ac1",
+   "tags": [
+    "Television",
+    "Culture",
+    "Television & radio"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
+   "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
+   "link": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
+   "published": "2026-12-30T10:00:19.000Z",
+   "description": "The oil-dependent African country is aiming to boost its cultural economy, but some question whether the reforms will improve the lives of struggling artists and other citizens‘There are other priorities,” says Kailany Arrulo, a young resident of Lua...",
+   "image": "https://i.guim.co.uk/img/media/b36c51fd3be04e476a266fcf7bbbc8b1906209d8/365_100_4676_3740/master/4676.jpg?width=140&quality=85&auto=format&fit=max&s=0e86f6e3fb02e18f895098cd9b12fe91",
+   "tags": [
+    "Global development",
+    "Angola",
+    "Africa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/30/has-trout-taken-the-crown-from-king-of-fishes-salmon",
+   "title": "Has trout taken the crown from ‘king of fishes’ salmon?",
+   "link": "https://www.theguardian.com/food/2026/dec/30/has-trout-taken-the-crown-from-king-of-fishes-salmon",
+   "published": "2026-12-30T10:00:19.000Z",
+   "description": "Pink, rich in omegas and increasingly prized by food writers and chefs, trout can be a more ethical and flavourful choiceWhat’s pink, prized and rich in omega-3s? The answer, once upon a time, was salmon; the anadromous fish formerly known as the “ki...",
+   "image": "https://i.guim.co.uk/img/media/36f583e88f3b330f1cb7a93004cc1ba16ee6f142/2605_1907_4440_3554/master/4440.jpg?width=140&quality=85&auto=format&fit=max&s=1ccbfa323672d6e523a1773853f91c89",
+   "tags": [
+    "Food",
+    "Fish",
+    "Fishing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-resolution-i-kept-i-quit-reading-celebrity-gossip-and-learned-some-hard-truths",
+   "title": "The resolution I kept: I quit reading celebrity gossip – and learned some hard truths",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-resolution-i-kept-i-quit-reading-celebrity-gossip-and-learned-some-hard-truths",
+   "published": "2026-12-30T10:00:18.000Z",
+   "description": "My habit of gawking at pop stars’ cellulite and actors’ breakups was spiralling. When I decided to give it up, it was surprisingly difficult to stopIt was 2016, the year Donald Trump first got elected, a slew of beloved celebrities died, and the Brex...",
+   "image": "https://i.guim.co.uk/img/media/24ace75bfc881dd6fceccfdfdad841c258e61f8f/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=5d761ea767aed1e6c1f6067c5030ab2c",
+   "tags": [
+    "Life and style",
+    "Media",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+   "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+   "link": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+   "published": "2026-12-30T10:00:18.000Z",
+   "description": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first child, she reflects on a career spent breaking barriersMuch of Kathryn Nesbitt’s officiati...",
+   "image": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=d50e8572ae1cf2d274a0ff0ef303a308",
+   "tags": [
+    "Football",
+    "World Cup",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/fashion/2026/dec/30/sali-hughes-best-beauty-products-2026",
+   "title": "Sali Hughes’s best new beauty products of 2026",
+   "link": "https://www.theguardian.com/fashion/2026/dec/30/sali-hughes-best-beauty-products-2026",
+   "published": "2026-12-30T10:00:17.000Z",
+   "description": "Mac rediscovered its mojo, foundations got a makeover, and a bargain eye cream stole my heart. Here are the products I’ll be sticking with in 2027As is traditional, I’ve been reflecting on last year’s big beauty launches and pondering on which will s...",
+   "image": "https://i.guim.co.uk/img/media/c32deff8d3a4506f7e3a932ef19d4820093c70aa/0_0_9286_7428/master/9286.jpg?width=140&quality=85&auto=format&fit=max&s=b845de1d189cca4ba2437ef937cbdee8",
+   "tags": [
+    "Beauty",
+    "Fashion",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+   "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+   "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+   "published": "2026-12-30T09:33:30.000Z",
+   "description": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price optionsWhile many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications thro...",
+   "image": "https://i.guim.co.uk/img/media/4a1e391f4d9dae1e9b4631bcbf0e59aed2cb9281/466_0_4602_3682/master/4602.jpg?width=140&quality=85&auto=format&fit=max&s=dc6d08c891776126b255b85cef0748f6",
+   "tags": [
+    "Weight-loss drugs",
+    "Science",
+    "UK news"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
    "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
@@ -5600,6 +7034,19 @@
     "Fiction",
     "Young adult",
     "Fantasy books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+   "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+   "link": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+   "published": "2026-12-30T09:00:17.000Z",
+   "description": "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly isThe Dallas Cowboys are enduring one of the most disappointing seasons in their hi...",
+   "image": "https://i.guim.co.uk/img/media/9d3c7d3b4bb92573e115c71351815364ee24ccfa/874_0_5665_4534/master/5665.jpg?width=140&quality=85&auto=format&fit=max&s=6753c41165f812767f7c2eaf7f7e5802",
+   "tags": [
+    "Dallas Cowboys",
+    "Sport",
+    "NFL"
    ]
   },
   {
@@ -5633,25 +7080,12 @@
    "title": "Emma Raducanu confident in body before latest comeback at United Cup",
    "link": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
    "published": "2026-12-30T08:45:05.000Z",
-   "description": "Briton scheduled to play at the United Cup in Sydney World No 107 returning after more than six months outEmma Raducanu insists she feels confident in her body as she prepares to make her latest injury comeback. The former US Open champion has been s...",
+   "description": "Briton scheduled to play for GB in SydneyWorld No 107 returning after more than six months outEmma Raducanu says she is “confident in her body” as she prepares to make her long-awaited return from injury at the United Cup this week, but admits she is...",
    "image": "https://i.guim.co.uk/img/media/1f5239baba71d8105342ce8292d4633fd05c8230/696_204_4689_3751/master/4689.jpg?width=140&quality=85&auto=format&fit=max&s=30cd215bbe4b9ac78bc518ad9d1622b4",
    "tags": [
     "Emma Raducanu",
     "Tennis",
     "Sport"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-   "title": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
-   "link": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-   "published": "2026-12-30T08:32:24.000Z",
-   "description": "Three confirmed dead after speedboats incidents Diógenes’s teammate Neymar posts emotional pleaThe Santos goalkeeper Diógenes is missing after a boat accident in ⁠the resort town of Búzios in Rio de Janeiro state, with Neymar making an emotional plea...",
-   "image": "https://i.guim.co.uk/img/media/dcd04c7b6dacdcf50982200f387ffc7745829b43/867_98_690_552/master/690.jpg?width=140&quality=85&auto=format&fit=max&s=e10664bcb0dbd2b5161729c27fd4a125",
-   "tags": [
-    "Santos",
-    "Brazil",
-    "Football"
    ]
   },
   {
@@ -5711,8 +7145,8 @@
    "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
    "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
    "published": "2026-12-30T08:00:15.000Z",
-   "description": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too realRecession alarm bells started to clang when the US and Israel attacked Iran at the end of Februar...",
-   "image": "https://i.guim.co.uk/img/media/fb21addab73f0e4c6bd1708eee233f59537b2d8a/393_0_3589_2871/master/3589.jpg?width=140&quality=85&auto=format&fit=max&s=d0b43180bfea5402954197587ed87e12",
+   "description": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too realAnalysis: Five charts that underpin the UK economy in 2027Recession alarm bells started to clang ...",
+   "image": "https://i.guim.co.uk/img/media/f81aae41981b225836446c5c640f77f2035315ef/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94e1e8347de1d31548ab695bd09a7c6d",
    "tags": [
     "Economics",
     "AI (artificial intelligence)",
@@ -5785,7 +7219,7 @@
   },
   {
    "id": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
-   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 20 years",
    "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
    "published": "2026-12-30T07:00:13.000Z",
    "description": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in JanuaryIn a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail.It coul...",
@@ -5979,19 +7413,6 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-   "published": "2026-12-30T00:05:50.000Z",
-   "description": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s LawPhilomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said.Lee was forced to give up her ...",
-   "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=be9e6b34dd5db0c4af90e9610404423a",
-   "tags": [
-    "Forced adoption",
-    "Philomena",
-    "Adoption"
-   ]
-  },
-  {
    "id": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
    "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
    "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
@@ -6002,6 +7423,19 @@
     "Business",
     "Older people",
     "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+   "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+   "published": "2026-12-29T22:50:03.000Z",
+   "description": "Making a perfect feelgood romantic comedy about a life-limiting disease ought to be impossible. But this moving, informative show from Vicar of Dibley co-writer Paul Mayhew-Archer – who has the disease – is very nearly it A romcom meetcute in the wai...",
+   "image": "https://i.guim.co.uk/img/media/bc1acedcb3683daa80753f97f8049a9d52ae7ba5/265_0_3568_2854/master/3568.jpg?width=140&quality=85&auto=format&fit=max&s=b551cabd52553146a3914ab4868a78cb",
+   "tags": [
+    "Television",
+    "Television & radio",
+    "Culture"
    ]
   },
   {
@@ -6182,6 +7616,19 @@
     "Elizabeth Holmes",
     "US news",
     "Theranos"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2026/dec/29/festive-cocktail-mocktail-recipes",
+   "title": "Smoky, spiced and fiery: five cocktails – and mocktails – for the holidays",
+   "link": "https://www.theguardian.com/food/2026/dec/29/festive-cocktail-mocktail-recipes",
+   "published": "2026-12-29T20:17:32.000Z",
+   "description": "Smokin’ Rudolph, carol fuel, a twist on the classic negroni and spicy non-alcoholic bevs for any holiday guestDownload the Guardian’s Feast app, featuring more than 8,000 recipes by dozens of global chefsWant to offer your guests something other than...",
+   "image": "https://i.guim.co.uk/img/media/f4b9de493e9c7742bba8877d9208ab7c010a537b/0_1308_2502_2002/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=111a989d946c5d0c43ace57120a7528e",
+   "tags": [
+    "Cocktails",
+    "Spirits",
+    "Food"
    ]
   },
   {
