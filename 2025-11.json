@@ -1,0 +1,17 @@
+{
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html",
+   "title": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
+   "link": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html",
+   "published": "2025-11-19T10:00:55.000Z",
+   "description": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
+   "image": "https://static01.nyt.com/images/2025/11/06/us/politics/dc-hoa-1/dc-hoa-1-mediumSquareAt3X.jpg",
+   "tags": [
+    "Homeowners&#39; Associations",
+    "Alexandria (Va)",
+    "Capone, Frank M (1974- )"
+   ]
+  }
+ ]
+}
