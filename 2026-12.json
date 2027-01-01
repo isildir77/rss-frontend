@@ -1,26 +1,35 @@
 {
  "https://www.ft.com/rss/home": [
   {
-   "id": "8926a9f4-670c-436a-afd2-c8eab8d94893",
-   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "published": "2026-12-31T19:38:25.000Z",
-   "description": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-   "tags": []
-  },
-  {
    "id": "84a0eb67-c37c-427c-9ffa-6889de124063",
-   "title": "Canada faces looming Trump tariff deadline",
+   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "published": "2026-12-31T18:05:18.000Z",
-   "description": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+   "published": "2026-12-31T23:41:46.000Z",
+   "description": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
+   "id": "8926a9f4-670c-436a-afd2-c8eab8d94893",
+   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "published": "2026-12-31T23:03:47.000Z",
+   "description": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7106f94a-4180-4860-b678-db151163b75e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "7c30454e-41ca-47d1-a855-e5093e6a6459",
+   "title": "US stocks post slim gains in worst year since 2022",
+   "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+   "published": "2026-12-31T21:03:17.000Z",
+   "description": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb7a12d13-2350-4f3f-97fb-9731564a6f07.png?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
-   "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+   "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
    "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
    "published": "2026-12-31T17:32:38.000Z",
    "description": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
@@ -4761,6 +4770,97 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "published": "2026-12-31T23:45:29.000Z",
+   "description": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
+   "tags": [
+    "National Capital Planning Commission",
+    "Reyes, Ana C",
+    "Trump, Donald J"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+   "published": "2026-12-31T23:09:09.000Z",
+   "description": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Ethics and Official Misconduct",
+    "Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+   "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+   "published": "2026-12-31T23:03:12.000Z",
+   "description": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-spy-lgmh/31dc-spy-lgmh-mediumSquareAt3X.jpg",
+   "tags": [
+    "Espionage and Intelligence Services",
+    "Legal Profession",
+    "United States International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "published": "2026-12-31T22:59:52.000Z",
+   "description": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "United States International Relations",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+   "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "published": "2026-12-31T21:26:24.000Z",
+   "description": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Floods",
+    "Global Warming",
+    "Weather"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+   "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+   "link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+   "published": "2026-12-31T20:34:16.000Z",
+   "description": "With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg",
+   "tags": [
+    "White, Terri (1953-2026)",
+    "Theater",
+    "Music"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+   "title": "In a Washington Suburb, an End to a War Over Décor",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+   "published": "2026-12-31T20:21:55.000Z",
+   "description": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
+   "tags": [
+    "Homeowners&#39; Associations",
+    "Suits and Litigation (Civil)",
+    "Capone, Frank M (1974- )"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
    "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
    "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
@@ -4774,19 +4874,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-   "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-   "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-   "published": "2026-12-31T19:46:31.000Z",
-   "description": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
-   "tags": [
-    "Floods",
-    "Global Warming",
-    "Weather"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
    "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
    "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
@@ -4797,19 +4884,6 @@
     "Stocks and Bonds",
     "Artificial Intelligence",
     "Interest Rates"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "published": "2026-12-31T19:02:46.000Z",
-   "description": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-   "tags": [
-    "National Capital Planning Commission",
-    "Reyes, Ana C",
-    "Trump, Donald J"
    ]
   },
   {
@@ -5040,19 +5114,6 @@
     "Artificial Intelligence",
     "Mathematics",
     "OpenAI Labs"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-   "title": "In a Washington Suburb, an End to a War Over Décor",
-   "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-   "published": "2026-12-31T10:00:10.000Z",
-   "description": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
-   "tags": [
-    "Homeowners&#39; Associations",
-    "Suits and Litigation (Civil)",
-    "Capone, Frank M (1974- )"
    ]
   },
   {
@@ -7115,6 +7176,123 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "published": "2026-12-31T23:30:03.000Z",
+   "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap riseAndy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart ...",
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "tags": [
+    "Andy Burnham",
+    "Politics",
+    "UK cost of living crisis"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "published": "2026-12-31T23:20:27.000Z",
+   "description": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, r...",
+   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+   "tags": [
+    "Canada",
+    "Trump tariffs",
+    "Automotive industry"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "published": "2026-12-31T22:45:18.000Z",
+   "description": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claimsUkrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Rus...",
+   "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=140&quality=85&auto=format&fit=max&s=71c362babc69ed7bb10571a7b07128af",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend",
+   "title": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
+   "link": "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend",
+   "published": "2026-12-31T22:40:21.000Z",
+   "description": "Singer-songwriter says she is ‘super happy to be at the finish line’ with her first albums in four years, both set to be released on 16 AprilThe new year came early for Lana Del Rey fans: the singer-songwriter has announced two new albums, the previo...",
+   "image": "https://i.guim.co.uk/img/media/6fb0bc3c0faf0143de52776fe613b6af54972c2c/197_0_3069_2456/master/3069.jpg?width=140&quality=85&auto=format&fit=max&s=1999d76c5479b4874a657ce93e551bb3",
+   "tags": [
+    "Lana Del Rey",
+    "Music",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "published": "2026-12-31T22:14:26.000Z",
+   "description": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identityMary Bell, who was convicted of killing two small children in the 1960s, has died aged 69.Bell, Britain’s youngest female killer,...",
+   "image": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=140&quality=85&auto=format&fit=max&s=1182efd909534334d87cb65a11fe7f3b",
+   "tags": [
+    "Crime",
+    "Newcastle",
+    "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
+   "title": "New year celebrations around the world – in pictures",
+   "link": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
+   "published": "2026-12-31T21:44:20.000Z",
+   "description": "Revellers across the globe welcome the arrival of 2027 with spectacular fireworks and festivities Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/21fb42b4bdc87a190f7ba29c3bd1e6d45acd7c90/334_0_3332_2666/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=4b12f408542b377269cc2f8384c3027e",
+   "tags": [
+    "UK news",
+    "Europe",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+   "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+   "link": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+   "published": "2026-12-31T21:28:55.000Z",
+   "description": "Popovic is the first foreign manager to take charge of Ulsan HD FCHe announced his exit following the postponement of the Asian CupFormer Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after ...",
+   "image": "https://i.guim.co.uk/img/media/f6dce9b86a8b40867585ee3304fcd8869dbe2cd5/524_0_4132_3304/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=f3fe42dd4b1601c4b29889194b75c5eb",
+   "tags": [
+    "Football",
+    "Australia",
+    "Australia sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+   "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+   "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+   "published": "2026-12-31T21:00:19.000Z",
+   "description": "Blues given permission to talk to Spain strikerEverton hope to have new owners for 2027-28 seasonEverton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release s...",
+   "image": "https://i.guim.co.uk/img/media/723800460ce8599b18fa2e1f7b857ad00ea3e53f/532_128_3046_2437/master/3046.jpg?width=140&quality=85&auto=format&fit=max&s=186c08fb58f47a03d43d9479a9206518",
+   "tags": [
+    "Transfer window",
+    "Everton",
+    "Espanyol"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+   "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+   "published": "2026-12-31T20:53:04.000Z",
+   "description": "The National Capital Planning Commission held vote days before it loses Republican members in the new yearA key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and golf course ...",
+   "image": "https://i.guim.co.uk/img/media/354e1073ccf4994a0cd952b39963f013fa978d64/262_0_4338_3470/master/4338.jpg?width=140&quality=85&auto=format&fit=max&s=1f0c383fbb9b171cf7e5fa6299f65627",
+   "tags": [
+    "Washington DC",
+    "Public lands",
+    "Access to green space"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
    "title": "India, Thailand, China and South Korea welcome in 2027 as world celebrates New Year’s Eve – live",
    "link": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
@@ -7243,19 +7421,6 @@
    ]
   },
   {
-   "id": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "published": "2026-12-31T15:55:50.000Z",
-   "description": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claimsUkrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Rus...",
-   "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=140&quality=85&auto=format&fit=max&s=71c362babc69ed7bb10571a7b07128af",
-   "tags": [
-    "Ukraine",
-    "Russia",
-    "Europe"
-   ]
-  },
-  {
    "id": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
    "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
    "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
@@ -7300,7 +7465,7 @@
    "link": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
    "published": "2026-12-31T14:49:08.000Z",
    "description": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The record-breaking El Niño, a periodic climatic event in whi...",
-   "image": "https://i.guim.co.uk/img/media/4e823dd0dd6682496a2c4b2b243f3d9d1754304f/357_0_2560_2047/master/2560.jpg?width=140&quality=85&auto=format&fit=max&s=7ab8d649c6e966aac39487b614403e3b",
+   "image": "https://i.guim.co.uk/img/media/fd474f7b567af7ddd669af253dffb91f8b0e225d/232_0_2560_2047/master/2560.jpg?width=140&quality=85&auto=format&fit=max&s=d390989d54c720c245a37e70a4fb0f52",
    "tags": [
     "El Niño southern oscillation",
     "India",
@@ -7361,15 +7526,15 @@
   },
   {
    "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am",
-   "title": "My mother made us ill and we had to miss Christmas. Should I tell her how disappointed I am?",
+   "title": "My mother made us ill and we had to miss Christmas. Should I tell her how disappointed I am? | Leading questions",
    "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am",
    "published": "2026-12-31T14:00:54.000Z",
-   "description": "There’s no collective agreement on etiquette around sickness, writes advice columnist Eleanor Gordon-Smith, but anger may not change your mother’s behaviourGet our weekend culture and lifestyle emailI’m trying so hard not to be angry with my mother, ...",
+   "description": "There’s no collective agreement on etiquette around sickness, writes advice columnist Eleanor Gordon-Smith. But anger may not change your mother’s behaviourI’m trying so hard not to be angry with my mother, but I’m failing. My partner and I went to s...",
    "image": "https://i.guim.co.uk/img/media/ff05d99457a0547a3911a62b1a7269f4a89edb51/6268_3747_4225_3381/master/4225.jpg?width=140&quality=85&auto=format&fit=max&s=a3c62949fc8e891a009c19498a0cf2ba",
    "tags": [
     "Family",
-    "Life and style",
-    "Health & wellbeing"
+    "Australian lifestyle",
+    "Life and style"
    ]
   },
   {
@@ -7534,7 +7699,7 @@
    "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "published": "2026-12-31T12:00:49.000Z",
    "description": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consentAt the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had ...",
-   "image": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=140&quality=85&auto=format&fit=max&s=caea834b3f10edb78a3316ad2aeeb44f",
+   "image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774",
    "tags": [
     "Technology",
     "Google",

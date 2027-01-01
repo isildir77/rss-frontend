@@ -1,0 +1,131 @@
+{
+ "https://www.ft.com/rss/home": [
+  {
+   "id": "62a58427-9b1d-4b9e-b87a-68a6b61a485e",
+   "title": "Why China is worried about AI’s encryption threat",
+   "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+   "published": "2027-01-01T01:00:17.000Z",
+   "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdd839cf7-fa7e-4179-8fc2-ad0b30574ecb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  }
+ ],
+ "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "published": "2027-01-01T01:16:43.000Z",
+   "description": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
+   "tags": [
+    "Customs (Tariff)",
+    "Trump, Donald J",
+    "International Trade and World Market"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+   "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+   "published": "2027-01-01T01:16:35.000Z",
+   "description": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "Private and Sectarian Schools",
+    "Vouchers",
+    "Education (K-12)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "published": "2027-01-01T00:56:34.000Z",
+   "description": "See how people across the globe ushered in the new year.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
+   "tags": [
+    "New Year",
+    "Two Thousand Twenty Seven",
+    "vis-photo"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+   "title": "California Faces Flooding as Storm Disrupts New Years Plans",
+   "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+   "published": "2027-01-01T00:43:13.000Z",
+   "description": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+   "tags": [
+    "California",
+    "Floods",
+    "Rain"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "published": "2027-01-01T00:21:33.000Z",
+   "description": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+   "tags": [
+    "Canada",
+    "Customs (Tariff)",
+    "Automobiles"
+   ]
+  }
+ ],
+ "https://www.theguardian.com/international/rss": [
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+   "title": "UK, Europe, Middle East and Africa welcome in 2027 as world celebrates New Year’s Eve – live",
+   "link": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+   "published": "2027-01-01T01:02:26.000Z",
+   "description": "Millions around the world celebrate new year with street parties and fireworksWe now have some early images of the New Year’s Eve fireworks display in Auckland, New Zealand:Turning to Ukraine, where Moscow and Kyiv have begun a 48-hour ceasefire toda...",
+   "image": "https://i.guim.co.uk/img/media/b0de17ddb9da135c8fb2f5bfa6f15c3bb9fd0869/978_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=420f1a85011ddb140b59dddd73afd87d",
+   "tags": [
+    "New year",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
+   "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
+   "published": "2027-01-01T00:07:01.000Z",
+   "description": "When else are you going to develop a sudden interest in modern pentathlon, rhythmic gymnastics or slalom paddle?To begin, a confession: I had no idea what modern pentathlon was until I looked it up just now. This, however, will not stem the flow of m...",
+   "image": "https://i.guim.co.uk/img/media/5cf8d7baa751ccbebbda04b67c9e70d09871e87d/422_0_3972_3176/master/3972.jpg?width=140&quality=85&auto=format&fit=max&s=9efaadb32b965b681c2a1b5bd7298ebc",
+   "tags": [
+    "Olympic Games",
+    "Brisbane Olympic Games 2032",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+   "title": "27 for 2027: unmissable sporting events over the next 12 months",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+   "published": "2027-01-01T00:01:03.000Z",
+   "description": "Coming soon: a home men’s and women’s Ashes, a European Ryder Cup, a Women’s World Cup in Brazil and a men’s Rugby World Cup in AustraliaThe first grand slam of the year will, to some extent, be defined by absence, with Jannik Sinner not expected to ...",
+   "image": "https://i.guim.co.uk/img/media/4f24269a97ba9727eb7dc7806f2441345995afed/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=445257368b58488178c489688e84097a",
+   "tags": [
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+   "title": "Premier League: 10 things to look out for this weekend",
+   "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+   "published": "2027-01-01T00:00:05.000Z",
+   "description": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exitLatest table | Top scorers | Follow us on TikTok tooVictory at Elland Road on Friday night would propel Leeds into the top four on g...",
+   "image": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2cb5f0e3a7cdbfd4676543fa100c868e",
+   "tags": [
+    "Premier League",
+    "Leeds United",
+    "Everton"
+   ]
+  }
+ ]
+}
