@@ -1,11 +1,38 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "published": "2027-01-01T15:45:08.000Z",
+   "description": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "065c1514-0498-46a5-a3df-0e6c93dc016a",
+   "title": "Trump, Cuba and a recipe for global conflict",
+   "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+   "published": "2027-01-01T14:19:19.000Z",
+   "description": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa845c618-fabb-403a-a666-d6530d72556d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "470ddea8-5ff0-41c5-9807-4b1a2f30723d",
+   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+   "published": "2027-01-01T11:17:08.000Z",
+   "description": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F30f81e8d-97de-431e-98ae-0628d564fa9c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "c5fcd454-3558-4c20-998f-03db45ed1fd8",
    "title": "Did we misread the youth mental health crisis?",
    "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
    "published": "2027-01-01T05:00:19.000Z",
-   "description": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+   "description": "It is not clear that labelling phantom trends as spiralling problems has helped those worst affected",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5f01592e-f572-400b-a35c-ba8890187c61.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
@@ -38,10 +65,10 @@
   },
   {
    "id": "be786d1e-2ac9-4f7f-a899-f5fbe545ae13",
-   "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
    "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
    "published": "2027-01-01T05:00:19.000Z",
-   "description": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+   "description": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92a28c51-4f97-46c9-b81c-7f500683f212.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
@@ -92,6 +119,213 @@
   }
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "published": "2027-01-01T18:04:27.000Z",
+   "description": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+   "tags": [
+    "Israel-Gaza War (2023- )",
+    "Gaza Strip",
+    "Israel"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "published": "2027-01-01T17:58:41.000Z",
+   "description": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "United States Politics and Government",
+    "United States International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
+   "title": "How Democrats Can Form a Lasting Governing Majority",
+   "link": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
+   "published": "2027-01-01T17:29:08.000Z",
+   "description": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+   "tags": [
+    "Democratic Party",
+    "Midterm Elections (2026)",
+    "Presidential Election of 2028"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+   "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+   "published": "2027-01-01T17:03:40.000Z",
+   "description": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Appointments and Executive Changes",
+    "Kennedy Center Honors"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+   "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+   "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+   "published": "2027-01-01T16:54:45.000Z",
+   "description": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-mediumSquareAt3X.jpg",
+   "tags": [
+    "New York City",
+    "Mamdani, Zohran",
+    "Mayors"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+   "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
+   "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+   "published": "2027-01-01T16:52:35.000Z",
+   "description": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Law and Legislation",
+    "States (US)",
+    "Two Thousand Twenty Seven"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+   "title": "How One Democrat Overcame Attacks on Transgender Issues",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+   "published": "2027-01-01T16:33:26.000Z",
+   "description": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg",
+   "tags": [
+    "Brown, Sherrod",
+    "Democratic Party",
+    "Ohio"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "published": "2027-01-01T16:06:53.000Z",
+   "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+   "tags": [
+    "Avalanches",
+    "Deaths (Fatalities)",
+    "Snow and Snowstorms"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+   "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+   "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+   "published": "2027-01-01T13:48:22.000Z",
+   "description": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+   "tags": [
+    "Mobile Homes and Trailers",
+    "Tornadoes",
+    "Altadena (Calif)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
+   "title": "Your Anti-Resolutions",
+   "link": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
+   "published": "2027-01-01T11:05:34.000Z",
+   "description": "What readers are resolving not to do in 2027",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01themorning-nl-Lead-tkzl/01themorning-nl-Lead-tkzl-mediumSquareAt3X.jpg",
+   "tags": [
+    "internal-storyline-no",
+    "internal-open-access-from-nl",
+    "Two Thousand Twenty Seven"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
+   "title": "Kevin McCarthy: My Advice to Hakeem Jeffries",
+   "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
+   "published": "2027-01-01T11:00:25.000Z",
+   "description": "Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02mccarthy-chpg/02mccarthy-chpg-mediumSquareAt3X.jpg",
+   "tags": [
+    "Jeffries, Hakeem",
+    "Democratic Party",
+    "House of Representatives"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "published": "2027-01-01T10:08:46.000Z",
+   "description": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+   "tags": [
+    "War and Armed Conflicts",
+    "Houthis",
+    "Riyadh (Saudi Arabia)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+   "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+   "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+   "published": "2027-01-01T10:01:33.000Z",
+   "description": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Democratic Party",
+    "Republican Party",
+    "House of Representatives"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+   "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+   "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+   "published": "2027-01-01T10:01:01.000Z",
+   "description": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Law and Legislation",
+    "Attorneys General"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "published": "2027-01-01T10:00:45.000Z",
+   "description": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+   "image": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
+   "tags": [
+    "Social Security (US)",
+    "live-detached",
+    "Medicare"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "published": "2027-01-01T10:00:25.000Z",
+   "description": "The alarming consequences of offloading our cognitive tasks to machines.",
+   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Computers and the Internet",
+    "Search Engines"
+   ]
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
    "title": "New Year’s 2027: Celebrations Around the World",
@@ -212,13 +446,13 @@
    "id": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
    "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "published": "2027-01-01T02:39:53.000Z",
+   "published": "2027-01-01T02:39:54.000Z",
    "description": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
    "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
    "tags": [
-    "Customs (Tariff)",
-    "Trump, Donald J",
-    "International Trade and World Market"
+    "Canada",
+    "Carney, Mark J",
+    "United States International Relations"
    ]
   },
   {
@@ -256,12 +490,530 @@
    "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
    "tags": [
     "Canada",
-    "Customs (Tariff)",
+    "Carney, Mark J",
     "Automobiles"
    ]
   }
  ],
  "https://www.theguardian.com/international/rss": [
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+   "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+   "published": "2027-01-01T17:30:25.000Z",
+   "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trendIt is one of the most baffling...",
+   "image": "https://i.guim.co.uk/img/media/35142d02632f0283952ef16e472f76500f72b341/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=d85cddbf0d0a544fd8e9ba2ae2645d74",
+   "tags": [
+    "Cancer",
+    "Health",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+   "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+   "link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+   "published": "2027-01-01T17:10:35.000Z",
+   "description": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art style poster depicts Aaron Ramsey as a superhero, red cap...",
+   "image": "https://i.guim.co.uk/img/media/c8afd274602218848534d3b6aa9ede1c9fa5fe77/243_0_4008_3205/master/4008.jpg?width=140&quality=85&auto=format&fit=max&s=a437b29088ded08ad2130e3e5d2fbc00",
+   "tags": [
+    "Championship",
+    "Bristol City",
+    "West Ham United"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/england-stuck-on-no-3-for-decider-as-south-africa-return-to-happy-hunting-ground",
+   "title": "England stuck on No 3 for decider as South Africa return to happy hunting ground",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/england-stuck-on-no-3-for-decider-as-south-africa-return-to-happy-hunting-ground",
+   "published": "2027-01-01T17:02:48.000Z",
+   "description": "Stephen Fleming has to decide who will bat at first drop for the series finale on a turning Newlands pitchThe first time England played a Test match at Newlands, in 1889, they won so quickly and easily – South Africa were bowled out for 47 and 43, lo...",
+   "image": "https://i.guim.co.uk/img/media/ea441139fb6cb9f8dc1b90308687e2c643ed715b/512_175_3445_2756/master/3445.jpg?width=140&quality=85&auto=format&fit=max&s=c89a1216560cd0a3dca39c494919a6ec",
+   "tags": [
+    "England in South Africa 2026-27",
+    "England cricket team",
+    "South Africa cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+   "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+   "link": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+   "published": "2027-01-01T16:51:59.000Z",
+   "description": "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 DecemberThe Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns.Sales,...",
+   "image": "https://i.guim.co.uk/img/media/9048d5a5d541de736367a9c328814d86628a6c45/781_281_3817_3053/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=749cfc5c863ca27a00092cb7eeac7662",
+   "tags": [
+    "Football",
+    "South Africa",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+   "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+   "published": "2027-01-01T16:36:22.000Z",
+   "description": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of Ame...",
+   "image": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=e72927b0dd657f84c43816e5f55676fd",
+   "tags": [
+    "Donald Trump",
+    "US politics",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+   "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+   "published": "2027-01-01T16:00:23.000Z",
+   "description": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage. It’s time to confront himIn the age of Donald Trump, western leaders have repeatedly talked of the importance of international...",
+   "image": "https://i.guim.co.uk/img/media/c1697d34bb5fe8577b4ed703e3104d0dfd105861/537_0_2763_2211/master/2763.jpg?width=140&quality=85&auto=format&fit=max&s=f4e637d73fbdbc4039ac54a25df365e1",
+   "tags": [
+    "Donald Trump",
+    "International law",
+    "Trump administration"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+   "title": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
+   "link": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+   "published": "2027-01-01T15:57:13.000Z",
+   "description": "Last eight continues from 7pm GMT at Alexandra PalaceHumphries v Gilding, Littler v Cross to come | Email RobJoyce breaks! Soutar 0-1 Joyce (2-3) Joyce takes the first set with a 106 average. He took control of the leg by hitting his second 180 of th...",
+   "image": "https://i.guim.co.uk/img/media/fb6d81b1932a97a9ee4caaeccd78cd5820625d04/264_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8880e3fff8d9e81bbd28f929c5c69d62",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "published": "2027-01-01T15:56:35.000Z",
+   "description": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West BankIsraeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since...",
+   "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53",
+   "tags": [
+    "Gaza",
+    "Israel",
+    "West Bank"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "published": "2027-01-01T15:49:49.000Z",
+   "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of EbolaThe Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict ...",
+   "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+   "tags": [
+    "Democratic Republic of the Congo",
+    "Ebola",
+    "Africa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+   "title": "What’s behind the rise of the ROM (ripped older man)?",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+   "published": "2027-01-01T15:00:23.000Z",
+   "description": "From Gordon Ramsay to Jeff Bezos, hench middle-aged men are taking over. What’s driving them – and how can you join their ranks? The first thing to know is that you aren’t insane. The creeping sensation that Ben Shephard’s nipples are stalking you ar...",
+   "image": "https://i.guim.co.uk/img/media/73c8dbafb3713f9a175ce83df4ce75010d508bf4/441_542_6044_4838/master/6044.jpg?width=140&quality=85&auto=format&fit=max&s=d74c24056c1e5a0837c9c50874b7b7b6",
+   "tags": [
+    "Fitness",
+    "Health & wellbeing",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "published": "2027-01-01T15:00:23.000Z",
+   "description": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilledIf you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understa...",
+   "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Technology",
+    "Computing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "published": "2027-01-01T14:59:02.000Z",
+   "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David AttenboroughLondon’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of it...",
+   "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
+   "tags": [
+    "New year",
+    "London",
+    "Sadiq Khan"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+   "title": "Martin Rowson on new year 2027 – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+   "published": "2027-01-01T14:18:39.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/af6818a9a5378f5ef7e466f0074ae00ee446bd2b/0_0_4227_3380/master/4227.jpg?width=140&quality=85&auto=format&fit=max&s=cde464a98460a9a02bb54d2c54b5fe73",
+   "tags": [
+    "New year",
+    "Politics",
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "published": "2027-01-01T14:11:33.000Z",
+   "description": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testingChina has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or caus...",
+   "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
+   "tags": [
+    "AI (artificial intelligence)",
+    "China",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/my-sultry-summer-at-25-i-slept-with-men-across-europe-nursed-several-broken-hearts-and-it-felt-great",
+   "title": "My sultry summer: At 25, I slept with men across Europe, nursed several broken hearts – and it felt great",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/my-sultry-summer-at-25-i-slept-with-men-across-europe-nursed-several-broken-hearts-and-it-felt-great",
+   "published": "2027-01-01T14:00:24.000Z",
+   "description": "All along I’d been complaining to my flatmate about the men I’d been seeing, until one said: ‘You’re just as bad as any of us’It was 2004. I was 25 and it was my second-to-last night in London. I’d come to do the young playwright’s program at the Roy...",
+   "image": "https://i.guim.co.uk/img/media/868fce7314ba43fda4a543da09ae6bc9c8c03390/0_66_2418_1934/master/2418.jpg?width=140&quality=85&auto=format&fit=max&s=cb492fd8d403ecddfe4db3ae3919a8be",
+   "tags": [
+    "Relationships",
+    "Dating",
+    "Sex"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/new-zealand-beige-brigade-adding-new-noise-to-international-test-cricket",
+   "title": "New Zealand’s ‘Beige Brigade’ adding new noise to international Test cricket",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/new-zealand-beige-brigade-adding-new-noise-to-international-test-cricket",
+   "published": "2027-01-01T14:00:23.000Z",
+   "description": "The Kiwis’ spirited performances against Australia on the field are being matched by a vibrant, growing fanbase off it“All day, Razor Rae”, the thousands of Kiwis roared in Adelaide and Melbourne in recognition of the lion-hearted efforts of fast bow...",
+   "image": "https://i.guim.co.uk/img/media/7703434b9ab392683338a985803ded9d9568df3f/562_0_5422_4340/master/5422.jpg?width=140&quality=85&auto=format&fit=max&s=6de92a763d69d4447372ede2205f7cdf",
+   "tags": [
+    "New Zealand cricket team",
+    "Australia cricket team",
+    "Cricket"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+   "title": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+   "published": "2027-01-01T14:00:22.000Z",
+   "description": "Dmitry Glukhovsky’s Registration depicts the harsh reality of Putin’s war in Russian provincial towns and among the urban middle class who once opposed it In the northern Russian city of Vologda, Ulyana, a young woman working in a beauty salon, finds...",
+   "image": "https://i.guim.co.uk/img/media/6fdac720a400dc9808b78cc942b204f638c2d513/317_0_4097_3278/master/4097.jpg?width=140&quality=85&auto=format&fit=max&s=a1a790543004ff64d2aa26db1b05d38f",
+   "tags": [
+    "Russia",
+    "Europe",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+   "title": "Black Box: The Chatbots | The Line | Episode 5",
+   "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+   "published": "2027-01-01T14:00:22.000Z",
+   "description": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue...",
+   "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Computing",
+    "Chatbots"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+   "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+   "link": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+   "published": "2027-01-01T14:00:21.000Z",
+   "description": "Frenchman says former United players ‘killing’ the sidePochettino: ‘The team really appreciate the support’Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary Neville and other...",
+   "image": "https://i.guim.co.uk/img/media/bf0b2cbbf538c4deb349861c00ea97eac10d0cb4/306_11_1358_1087/master/1358.jpg?width=140&quality=85&auto=format&fit=max&s=80c2ad47f4204bea98f0b71d848451a6",
+   "tags": [
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Paul Pogba"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "published": "2027-01-01T13:49:01.000Z",
+   "description": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 peopleSwitzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of ...",
+   "image": "https://i.guim.co.uk/img/media/ec6c7915e4307094084c176f0c0d510321434f55/986_0_4931_3945/master/4931.jpg?width=140&quality=85&auto=format&fit=max&s=203ffb2103f5bcf79be5a4aff65c6e12",
+   "tags": [
+    "Crans-Montana fire",
+    "Switzerland",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/01/mog-offs-teenagers-silly-in-public-social-media-real-world",
+   "title": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/01/mog-offs-teenagers-silly-in-public-social-media-real-world",
+   "published": "2027-01-01T13:40:04.000Z",
+   "description": "Kids prancing and preening outside a small-town branch of Next, in front of a giggling crowd? At least they’ve found something to do in the ‘real world’It’s the TikTok trend terrorising Britain, coming to you straight from the heart of the toxic mano...",
+   "image": "https://i.guim.co.uk/img/media/7d2678d24083637bc09bab91a9b72bb1b78f06bf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5b206db0bf7cd52731ab8eab07900e51",
+   "tags": [
+    "Young people",
+    "Social media ban",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "published": "2027-01-01T13:26:36.000Z",
+   "description": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resol...",
+   "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Europe"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "published": "2027-01-01T13:24:26.000Z",
+   "description": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave islandRaúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Hava...",
+   "image": "https://i.guim.co.uk/img/media/cd69c862568671ee1e53ce0ae8b5dcce6266fa5d/390_0_5133_4108/master/5133.jpg?width=140&quality=85&auto=format&fit=max&s=ab953589da231235acde167737ad2604",
+   "tags": [
+    "Cuba",
+    "Raúl Castro",
+    "US foreign policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "published": "2027-01-01T13:00:20.000Z",
+   "description": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law...",
+   "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=140&quality=85&auto=format&fit=max&s=e40ffe4da4e400025ea82ebc7623175f",
+   "tags": [
+    "Nuclear power",
+    "Energy",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2027/jan/01/pickleback-martini-recipe-cocktail-of-the-week-tavern-london",
+   "title": "Cocktail of the week: Tavern’s pickleback martini – recipe | The good mixer",
+   "link": "https://www.theguardian.com/food/2027/jan/01/pickleback-martini-recipe-cocktail-of-the-week-tavern-london",
+   "published": "2027-01-01T13:00:20.000Z",
+   "description": "Inspired by the pickleback shot, this chilli-infused pick-me-up has a welcome savoury, spicy edgePickles are having a real moment, which shows no sign of going anywhere soon. Leaning into that trend, we’ve come up with this savoury take on another on...",
+   "image": "https://i.guim.co.uk/img/media/7830995d9d1c998b983e826a2fc8770b87cf2aed/0_333_3335_2667/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=59f3878dba920124362ef2f2e1710337",
+   "tags": [
+    "Cocktails",
+    "Spirits",
+    "Food"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "published": "2027-01-01T12:56:21.000Z",
+   "description": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy?Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, ...",
+   "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3",
+   "tags": [
+    "UK news",
+    "Gucci",
+    "Pope Leo XIV"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/gallery/2027/jan/01/coffin-prayers-and-snow-cricket-photos-of-the-day-friday",
+   "title": "Coffin prayers and snow cricket: photos of the day – Friday",
+   "link": "https://www.theguardian.com/news/gallery/2027/jan/01/coffin-prayers-and-snow-cricket-photos-of-the-day-friday",
+   "published": "2027-01-01T12:04:54.000Z",
+   "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world  Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/05df729e2c146be530d619903e871f2fac8f12b3/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=fa56bf423825ffeaaa125c55d0f7fc60",
+   "tags": [
+    "Photography",
+    "Art and design",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+   "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+   "link": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+   "published": "2027-01-01T12:00:18.000Z",
+   "description": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard workThe Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversit...",
+   "image": "https://i.guim.co.uk/img/media/e1710673986fe61c069d09b5c0a3b5c32a907c3b/342_0_5639_4510/master/5639.jpg?width=140&quality=85&auto=format&fit=max&s=6a19c1a6006ea5b8256a3aa381d063f8",
+   "tags": [
+    "Guardian Footballer of the Year",
+    "Football",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
+   "title": "The best recent poetry – review roundup",
+   "link": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
+   "published": "2027-01-01T12:00:18.000Z",
+   "description": "Variations on No Theme by Durs Grünbein; The Fisher King by Rebecca Tamás; Asterism by Michael Grieve; If You Love That Lady by Maya C Popa Variations on No Theme by Durs Grünbein, translated by Michael Hofmann (Faber, £12.99)     Politics is a spect...",
+   "image": "https://i.guim.co.uk/img/media/5786d791a31e90237ec283d7963b05221f1f08d9/830_0_5441_4355/master/5441.jpg?width=140&quality=85&auto=format&fit=max&s=6534b76421be45c54a93aaecbf0536d6",
+   "tags": [
+    "Poetry",
+    "Books",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "published": "2027-01-01T11:52:54.000Z",
+   "description": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trappedDeep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official h...",
+   "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
+   "tags": [
+    "Avalanches",
+    "Kashmir",
+    "India"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+   "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+   "link": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+   "published": "2027-01-01T11:33:45.000Z",
+   "description": "The son of a black GI soldier was born in BristolDefender played 119 times for Wrexham in the 1960sTributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at th...",
+   "image": "https://i.guim.co.uk/img/media/7393b9b30c7b36a232c9aa932a224b6cf8ef0c77/152_0_4964_3972/master/4964.jpg?width=140&quality=85&auto=format&fit=max&s=d9f35715c833ce88351fd7d264ad67f3",
+   "tags": [
+    "Football",
+    "Wrexham",
+    "Charlton Athletic"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+   "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+   "link": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+   "published": "2027-01-01T11:30:16.000Z",
+   "description": "News of Tan Qindong’s death rekindled outrage about his jailing in a case that epitomised the helplessness of ordinary peopleThe death of a doctor in China has provoked an outpouring of sadness and anger online, years after he was imprisoned for almo...",
+   "image": "https://i.guim.co.uk/img/media/65ca2ed91f33aec0a42ebd96f3ca6a9c011c54ea/0_137_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=cc78f86216dca638664b43d6881de180",
+   "tags": [
+    "China",
+    "Asia Pacific",
+    "Health"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+   "title": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain unfulfilled",
+   "link": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+   "published": "2027-01-01T11:00:18.000Z",
+   "description": "Belief in Trump has turned to frustration as US appears more interested in oil deals than ensuring the return of electionsTears filled Juraima Palacios’s eyes as she described what she and millions of fellow Venezuelans have been through in recent ye...",
+   "image": "https://i.guim.co.uk/img/media/b899596e317ed2dc544ed1edd7c2508ad3e04d57/1101_827_2144_1715/master/2144.jpg?width=140&quality=85&auto=format&fit=max&s=679ece53eff9b54b1bac0ca8eab47531",
+   "tags": [
+    "Venezuela",
+    "Trump administration",
+    "Delcy Rodríguez"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+   "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+   "published": "2027-01-01T11:00:17.000Z",
+   "description": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphonesAs prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics ove...",
+   "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a",
+   "tags": [
+    "Technology",
+    "AI (artificial intelligence)",
+    "Computing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/picture/2027/jan/01/new-year-new-you-the-stephen-collins-cartoon",
+   "title": "New year, new you? The Stephen Collins cartoon",
+   "link": "https://www.theguardian.com/lifeandstyle/picture/2027/jan/01/new-year-new-you-the-stephen-collins-cartoon",
+   "published": "2027-01-01T10:30:16.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/c3ba3330983e958b09889e2061e5eec4f512641c/68_0_1038_830/master/1038.jpg?width=140&quality=85&auto=format&fit=max&s=693e9ce115a5e70735d9f593257526c5",
+   "tags": [
+    "Life and style",
+    "New year"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/the-resolution-i-kept-i-quit-being-a-vegetarian-and-never-looked-back",
+   "title": "The resolution I kept: I decided to eat more adventurously – and never looked back",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/the-resolution-i-kept-i-quit-being-a-vegetarian-and-never-looked-back",
+   "published": "2027-01-01T10:23:37.000Z",
+   "description": "My parents gave me vegan sausage rolls as a treat. So when I grew up and moved to London, with its infinite dining possibilities, I dived in fork-firstI was 18 the first time I ate proper Chinese food, sushi or fried chicken. When I moved to London f...",
+   "image": "https://i.guim.co.uk/img/media/1b79b49db20d43aedc2d9bd78aafa41f0778ba1c/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=90c1b2e2b4f8973405d9088ad4ee9414",
+   "tags": [
+    "Life and style",
+    "Vegetarianism",
+    "Food"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
+   "title": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
+   "link": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
+   "published": "2027-01-01T10:00:16.000Z",
+   "description": "The In Memoriam author on wanting to be like JRR Tolkien, falling out of love with Kingsley Amis – and the giddying brilliance of James BaldwinMy earliest reading memory    I was slow to read. (Dyslexia.) As a small child I had the Comtesse de Ségur’...",
+   "image": "https://i.guim.co.uk/img/media/00c7ed7c7559e14bba097675d8f6ddf953728722/0_757_3000_2399/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=48deb8c1e5aba9e4709e5f3684359620",
+   "tags": [
+    "Books",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "published": "2027-01-01T10:00:15.000Z",
+   "description": "New book highlights intense diplomacy and personalities behind declaration that drew line under TroublesThe sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and t...",
+   "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=b1cbb443d950db0b333f53084959d370",
+   "tags": [
+    "Northern Ireland",
+    "Good Friday agreement",
+    "John Major"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+   "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+   "link": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+   "published": "2027-01-01T09:59:43.000Z",
+   "description": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Lo...",
+   "image": "https://i.guim.co.uk/img/media/57426d982c6651b0a9e997652107da4e5cd1832a/207_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f5fdce71684e2e25fca9e81d7f6b34e",
+   "tags": [
+    "Music",
+    "Pop and rock",
+    "Folk music"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+   "link": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "published": "2027-01-01T09:47:06.000Z",
+   "description": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters CaliforniaAt least 30 people have died and dozens more remain missing after an avalanche struck Gund Gul Sheikh village in the remote Gurez valley of Indian-ad...",
+   "image": "https://i.guim.co.uk/img/media/31e61069c0144854720dbbcc582cf5667c13e79d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=17954c2c5d07ac5f4e46578ebc22bf4f",
+   "tags": [
+    "Avalanches",
+    "India",
+    "California"
+   ]
+  },
   {
    "id": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
    "title": "World welcomes in 2027 with sparkling New Year’s Eve celebrations – live",
@@ -324,6 +1076,19 @@
     "iPhone",
     "Apple",
     "Computing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2027/jan/01/young-men-pressure-fitness-appearance-diet-looksmaxxing",
+   "title": "Young men: are you under pressure over your fitness and appearance?",
+   "link": "https://www.theguardian.com/society/2027/jan/01/young-men-pressure-fitness-appearance-diet-looksmaxxing",
+   "published": "2027-01-01T09:00:16.000Z",
+   "description": "How do you feel about the way you look? Are you taking steps to try to change it? We would like to hear from youAs we enter the new year, we again face the annual push to lose weight, join the gym and get fit.There has long been an expectation on you...",
+   "image": "https://i.guim.co.uk/img/media/dab916f99f3a65c7fe1bd3b22596b044beec675e/317_0_4275_3420/master/4275.jpg?width=140&quality=85&auto=format&fit=max&s=e81d56e67811c6c284775489240a8911",
+   "tags": [
+    "Health",
+    "Diets and dieting",
+    "Eating disorders"
    ]
   },
   {
@@ -683,6 +1448,38 @@
     "Premier League",
     "Leeds United",
     "Everton"
+   ]
+  }
+ ],
+ "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "e4b87c18-14f8-4aef-b86c-4032859bf8c2",
+   "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+   "link": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
+   "published": "2027-01-01T12:49:54.000Z",
+   "description": "An exclusive look at how we designed our cover",
+   "tags": [
+    "The World This Week"
+   ]
+  },
+  {
+   "id": "7e40111c-2ee1-4197-bffc-7f06340a0fb6",
+   "title": "Future-grazing: our predictions for 2027",
+   "link": "https://www.economist.com/podcasts/2027/01/01/future-grazing-our-predictions-for-2027",
+   "published": "2027-01-01T10:30:00.000Z",
+   "description": "Our “World Ahead” analysis, and the conclusion of our night-sky-wonderment series",
+   "tags": [
+    "Podcasts"
+   ]
+  },
+  {
+   "id": "ec856341-5c84-44fb-afac-f07a11c0896f",
+   "title": "Dating with autism: a parents’ guide",
+   "link": "https://www.economist.com/interactive/1843/2027/01/01/dating-with-autism-a-parents-guide",
+   "published": "2027-01-01T09:10:19.000Z",
+   "description": "For families of autistic adults, the hardest question is when to let go",
+   "tags": [
+    "Interactive"
    ]
   }
  ]
