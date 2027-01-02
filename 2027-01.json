@@ -1,6 +1,42 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "bd11f3ce-65b6-4442-9604-65edcbbde3c9",
+   "title": "Trump’s Iran strikes deepen rift with western allies",
+   "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+   "published": "2027-01-02T12:15:03.000Z",
+   "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "573a552b-e90b-4888-95d1-1ff81c9b3e56",
+   "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+   "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+   "published": "2027-01-02T12:10:25.000Z",
+   "description": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "479ba59a-bc23-4b32-9f00-530fb9ad3e40",
+   "title": "Attacks severely disrupt Gulf air travel",
+   "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+   "published": "2027-01-02T11:06:48.000Z",
+   "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "01183fa8-c6a2-4106-98cb-d3b879bd9219",
+   "title": "Trump gambles against battle-hardened Iran",
+   "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+   "published": "2027-01-02T06:19:12.000Z",
+   "description": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc9f18c45-12d1-4e6f-b08a-f11a05619d3b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "bffc22de-4530-4c97-9213-6dac391d81a5",
    "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
    "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
@@ -41,7 +77,7 @@
    "title": "Trump pins legacy on revival of Iran war",
    "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
    "published": "2027-01-02T04:08:13.000Z",
-   "description": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+   "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
@@ -49,6 +85,15 @@
    "id": "6bc16f2a-7ec0-4594-aae4-815ec422362e",
    "title": "Congress vs Trump",
    "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+   "published": "2027-01-02T03:53:24.000Z",
+   "description": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F88cfee0c-be83-4e6f-adc3-7e21b27a13a7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "6bc16f2a-7ec0-4594-aae4-815ec422362e",
+   "title": "Iran tests the Democrats’ power",
+   "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
    "published": "2027-01-02T03:53:24.000Z",
    "description": "From Iran to impeachment: the looming disputes between the Democrats and the president",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F88cfee0c-be83-4e6f-adc3-7e21b27a13a7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
@@ -210,6 +255,118 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "published": "2027-01-02T13:20:23.000Z",
+   "description": "Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "Iran",
+    "Iran-Israel War (2025- )"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html",
+   "title": "A Public School Fight Pitting Boomers Against Young Families",
+   "link": "https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html",
+   "published": "2027-01-02T12:00:12.000Z",
+   "description": "The conversation about closing schools should start with the needs of children.",
+   "image": "https://static01.nyt.com/images/2027/01/03/multimedia/02grose99-zjtp/02grose99-zjtp-mediumSquareAt3X.jpg",
+   "tags": [
+    "Rural Areas",
+    "School Boards",
+    "New Hampshire"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "title": "Return to War",
+   "link": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "published": "2027-01-02T11:38:20.000Z",
+   "description": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/02themorning-iran/02themorning-iran-mediumSquareAt3X.jpg",
+   "tags": [
+    "internal-storyline-no",
+    "internal-open-access-from-nl",
+    "US and Israeli Attack on Iran (2026)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+   "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+   "link": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+   "published": "2027-01-02T10:01:30.000Z",
+   "description": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.",
+   "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02pol-mail-voting-zjpk/02pol-mail-voting-zjpk-mediumSquareAt3X.jpg",
+   "tags": [
+    "Trump, Donald J",
+    "Bellows, Shenna",
+    "Midterm Elections (2026)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+   "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+   "link": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+   "published": "2027-01-02T10:01:20.000Z",
+   "description": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
+   "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02nat-trump-accounts-1-bklt/02nat-trump-accounts-1-bklt-mediumSquareAt3X.jpg",
+   "tags": [
+    "One Big Beautiful Bill Act (2025)",
+    "Trump, Donald J",
+    "Dell, Michael S"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+   "title": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+   "link": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+   "published": "2027-01-02T10:01:01.000Z",
+   "description": "Long-serving lawmakers and a few newer faces will lead Democrats’ efforts to push through major policy changes and drive investigations of the Trump administration.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/2026-12-28-dem-power-key-players-index/2026-12-28-dem-power-key-players-index-mediumSquareAt3X-v3.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Democratic Party",
+    "House of Representatives"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+   "title": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+   "link": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+   "published": "2027-01-02T10:00:50.000Z",
+   "description": "A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00nat-ice-officers-02-cktl/00nat-ice-officers-02-cktl-mediumSquareAt3X.jpg",
+   "tags": []
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
+   "title": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
+   "link": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
+   "published": "2027-01-02T10:00:34.000Z",
+   "description": "The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.",
+   "tags": [
+    "Movies",
+    "Books and Literature",
+    "Bond, James (Fictional Character)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "published": "2027-01-02T07:31:33.000Z",
+   "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg",
+   "tags": [
+    "Aviation Accidents, Safety and Disasters",
+    "Fort Lauderdale (Fla)",
+    "Florida"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
    "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
    "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
@@ -261,19 +418,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "published": "2027-01-02T03:13:26.000Z",
-   "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
-   "tags": [
-    "Aviation Accidents, Safety and Disasters",
-    "Fort Lauderdale (Fla)",
-    "Florida"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
    "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
    "link": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
@@ -290,7 +434,7 @@
    "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
    "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
    "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
-   "published": "2027-01-02T02:39:09.000Z",
+   "published": "2027-01-02T02:39:10.000Z",
    "description": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
    "tags": [
@@ -768,15 +912,648 @@
  "https://www.theguardian.com/international/rss": [
   {
    "id": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "published": "2027-01-02T05:35:38.000Z",
-   "description": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of HormuzUS and Israel launch airstrikes against Iran as Trump issues new threatWhat w...",
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+   "published": "2027-01-02T13:16:00.000Z",
+   "description": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is availableFull report: US-Israeli airstrikes provoke retaliation by IranAnalysis: Trump lashes out with madness and fireWhat we know so far about the latest strikesIncoming U...",
+   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
    "tags": [
     "US-Israel war on Iran",
     "World news",
     "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "title": "Brighton v Manchester United: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "published": "2027-01-02T13:15:35.000Z",
+   "description": "⚽ Premier League updates from the 12.30pm GMT kick-off⚽ Live scores | Table | Follow us on Instagram | Mail BarryMauricio Pochettino: As the latest ringmaster of the Premier League’s most dysfunctional circus, Mauricio Pochettino was asked for his th...",
+   "image": "https://i.guim.co.uk/img/media/69874972e0127225557d510a3b63d15b1c0448bd/0_0_4761_3809/master/4761.jpg?width=140&quality=85&auto=format&fit=max&s=3f8d67e2b49554e727cf8e576e9c0e5d",
+   "tags": [
+    "Premier League",
+    "Football",
+    "Brighton & Hove Albion"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+   "link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "published": "2027-01-02T13:11:18.000Z",
+   "description": "⚽ Seven Premier League games in store, 12.30pm GMT start⚽ Today’s games | Latest tables | Top scorers | Email AlexSo if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices?Is Virgil van Dijk a dishwa...",
+   "image": "https://i.guim.co.uk/img/media/c176b7c4fb49fb673d3de1ad659f1a4dca8d0060/14_84_3032_2424/master/3032.jpg?width=140&quality=85&auto=format&fit=max&s=5f52e3a0b8bfc1c070403f4b5e712d7e",
+   "tags": [
+    "Football",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/minneapolis-after-the-ice-raids",
+   "title": "Empty school chairs and ‘collective trauma’: the incalculable toll of ICE raids in Minneapolis",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/minneapolis-after-the-ice-raids",
+   "published": "2027-01-02T13:00:50.000Z",
+   "description": "The city counts its scars a year after Operation Metro Surge and looks for accountability for ICE killingsThe day after state officials charged a border patrol agent with second-degree murder for the killing of Alex Pretti, mourners stopped by the me...",
+   "image": "https://i.guim.co.uk/img/media/0ba0e55a2807889ce7db6f7357b15c9a2b0d1e21/718_0_4148_3319/master/4148.jpg?width=140&quality=85&auto=format&fit=max&s=f5f5af378b05b7fd2baa4b92f9155d31",
+   "tags": [
+    "Minneapolis",
+    "Minnesota ICE shootings",
+    "ICE (US Immigration and Customs Enforcement)"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+   "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+   "link": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+   "published": "2027-01-02T13:00:50.000Z",
+   "description": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive declineNova is an adorable puppy – and like all good dogs, keeps guard for her owner. She is there to warn them if they are doing somethi...",
+   "image": "https://i.guim.co.uk/img/media/804c47f0fd1f6c7db43a6c7ad869db9fc7eb6488/264_84_812_649/master/812.jpg?width=140&quality=85&auto=format&fit=max&s=83d82021f307ee84d9c1933a28d85d8f",
+   "tags": [
+    "Robots",
+    "AI (artificial intelligence)",
+    "Social care"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+   "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+   "published": "2027-01-02T13:00:49.000Z",
+   "description": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this yearIf your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, cloth...",
+   "image": "https://i.guim.co.uk/img/media/a87ab3156bd497e07bae4a65e5b3494ba28e884c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6a98df9abf3de628adedd1cae7e5c5f6",
+   "tags": [
+    "Fashion",
+    "Life and style",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+   "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "published": "2027-01-02T13:00:48.000Z",
+   "description": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next yearSteady growth or rough landing? What City and Wall Street analysts are predicting for 2027The Bank of England is facing the biggest c...",
+   "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=140&quality=85&auto=format&fit=max&s=72861cb753cdd5acef17fb4b5cb05d41",
+   "tags": [
+    "Bank of England",
+    "Inflation",
+    "Interest rates"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "published": "2027-01-02T12:46:06.000Z",
+   "description": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 saysUS and Israel attack Iran – latest updatesFull reportAndy Burnham attempted to persuade Donald Trump to consider “alternatives” to attackin...",
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "tags": [
+    "US-Israel war on Iran",
+    "Andy Burnham",
+    "Israel"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/love-after-60-meet-someone-new-relationships-surprising-benefits",
+   "title": "Think you’re too old to meet someone new? Think again … we found love after 60",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/love-after-60-meet-someone-new-relationships-surprising-benefits",
+   "published": "2027-01-02T12:33:33.000Z",
+   "description": "From the sexual radical to the slow-burn romantics, late-life lovers reveal the surprising benefits of starting again“Nothing surprises me more than the life I am living right now,” says Emmanuel. “I thought I would grow old with my husband – we had ...",
+   "image": "https://i.guim.co.uk/img/media/4029fbedf49bc82e0ae3915b1e95d015ac8b4425/0_1085_6221_4972/master/6221.jpg?width=140&quality=85&auto=format&fit=max&s=e4e5b26ee247e2478f1eb1c7b02015aa",
+   "tags": [
+    "Relationships",
+    "Dating",
+    "Sex"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
+   "title": "US-Israeli airstrikes provoke missile attacks by Iran on multiple targets",
+   "link": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
+   "published": "2027-01-02T12:26:24.000Z",
+   "description": "Renewed offensive confirmed by Donald Trump ends months of military stalemate and stalled diplomacyUS and Israel attack Iran – latest updatesUS and Israeli war planes have attacked dozens of targets across Iran, including members of its leadership, o...",
+   "image": "https://i.guim.co.uk/img/media/82ea16a71e1fa327958c9552679f443e9659dc78/0_0_938_750/master/938.jpg?width=140&quality=85&auto=format&fit=max&s=51539985e87d9d5197d0202105e83601",
+   "tags": [
+    "US-Israel war on Iran",
+    "Iran",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+   "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+   "link": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+   "published": "2027-01-02T12:00:49.000Z",
+   "description": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk againUS-Israel attacks on Iran – latest updatesFull report: US and Israel launch airstrikes against IranAs Donald Trump launched his thi...",
+   "image": "https://i.guim.co.uk/img/media/3d5cad9ef67ce0abd5959fdf3a0f06d90fa637c0/455_0_4291_3433/master/4291.jpg?width=140&quality=85&auto=format&fit=max&s=ddcdef2c5d8dc391cab9407609ccda17",
+   "tags": [
+    "US-Israel war on Iran",
+    "Iran",
+    "Middle East and north Africa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2027/jan/02/these-beans-are-going-to-save-us-how-i-got-soaking-and-joined-the-leguminati",
+   "title": "‘These beans are going to save us’: how I got soaking and joined the leguminati",
+   "link": "https://www.theguardian.com/environment/2027/jan/02/these-beans-are-going-to-save-us-how-i-got-soaking-and-joined-the-leguminati",
+   "published": "2027-01-02T12:00:49.000Z",
+   "description": "Swapping meat for pulses is one of the easiest ways to reduce our dietary carbon footprint. But how easy is it to cook with dried beans?I’m full of beans. My editor has tasked me with making my diet more climate friendly, and I’m living off legumes.B...",
+   "image": "https://i.guim.co.uk/img/media/74fb60b7092ee99813c4412e6530db34ba050446/739_248_6009_4810/master/6009.jpg?width=140&quality=85&auto=format&fit=max&s=f23c15c4eb772aa945f78af7bb213c59",
+   "tags": [
+    "Food",
+    "Beans, pulses and legumes",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+   "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+   "published": "2027-01-02T12:00:48.000Z",
+   "description": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legalAdam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey, says he intends to u...",
+   "image": "https://i.guim.co.uk/img/media/32caa3624e92ab5d08de58c1ed116cc2dbada642/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=88a2481312f5bb8cc5191fb0ebf3a4dc",
+   "tags": [
+    "Democrats",
+    "Gaza",
+    "House of Representatives"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+   "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+   "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+   "published": "2027-01-02T12:00:48.000Z",
+   "description": "Vertical Aerospace is seeking a big investor to help it bring its electric aircraft into commercial service as competition intensifiesPlane nerds love Cotswold airport. The bones of old passenger jets loom at the end of bucolic country lanes at a bre...",
+   "image": "https://i.guim.co.uk/img/media/5830ad6b300a7da9139dfdf470a229a960ad1193/500_0_3760_3008/master/3760.jpg?width=140&quality=85&auto=format&fit=max&s=095e5793d1513f53249faba9ce099c0a",
+   "tags": [
+    "Airline industry",
+    "Air transport",
+    "Aerospace industry"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2027/jan/02/wandavision-helped-me-survive-brain-surgery",
+   "title": "WandaVision helped me survive brain surgery",
+   "link": "https://www.theguardian.com/culture/2027/jan/02/wandavision-helped-me-survive-brain-surgery",
+   "published": "2027-01-02T12:00:47.000Z",
+   "description": "I felt broken and incapable of being loved in the wake of my operation, but the Marvel series gave me a sense of hope when I needed it mostAt the beginning of 2021, I was 16 and awaiting neurosurgery for Chiari malformation, a condition where the low...",
+   "image": "https://i.guim.co.uk/img/media/3b3365b556ebda32c4a65f4d76ef1aedb277e64e/9_0_2322_1857/master/2322.jpg?width=140&quality=85&auto=format&fit=max&s=e0eefe9329b5941ec5aa71042262a3b2",
+   "tags": [
+    "Culture",
+    "Marvel",
+    "Television"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+   "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+   "published": "2027-01-02T11:00:47.000Z",
+   "description": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon saysWhen Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizin...",
+   "image": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=39c0a8d13efa8b4223fb8f6ca0d9eb2a",
+   "tags": [
+    "Trump administration",
+    "Donald Trump",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+   "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+   "link": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+   "published": "2027-01-02T11:00:46.000Z",
+   "description": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operationsDoctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately w...",
+   "image": "https://i.guim.co.uk/img/media/ff7fb4c4b516085b0cf3e3d07a8d0eb937cb372f/590_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=131c5def55586e0a99f51e095b17dcc6",
+   "tags": [
+    "Medical research",
+    "Heart disease",
+    "Children's health"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2027/jan/02/samuel-ojo-content-creators-invading-personal-space-cartoon",
+   "title": "Samuel Ojo on content creators invading your personal space – cartoon",
+   "link": "https://www.theguardian.com/commentisfree/picture/2027/jan/02/samuel-ojo-content-creators-invading-personal-space-cartoon",
+   "published": "2027-01-02T11:00:46.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/b0e5290b5158a45188493622db499a09a8ce2cf8/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=27f1a93dadf1ded3ee9265e4f50a2b21",
+   "tags": [
+    "Social media",
+    "Digital media",
+    "Privacy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters",
+   "title": "Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters",
+   "published": "2027-01-02T11:00:46.000Z",
+   "description": "A​ rare lunch ​between siblings in Saudi Arabia ​found its mirror image in this gathering of sparrowsWhile Susan Fowler and her two sisters grew up in Dublin, more have flown the nest than have remained. Fowler, a scientist, has lived in Cambridge, E...",
+   "image": "https://i.guim.co.uk/img/media/2b2ce0798d53af436c1a07990d3f42b7263777e3/491_0_2870_2296/master/2870.jpg?width=140&quality=85&auto=format&fit=max&s=4f4b652b9998e7b8c27ee018bcc4c7f7",
+   "tags": [
+    "Photography",
+    "Life and style",
+    "Art"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/north-of-north-pride-arctic-canada-indigenous-inuit",
+   "title": "‘When they speak Inuktitut, it’s hard not to be moved’: why North of North is the pride of the Arctic",
+   "link": "https://www.theguardian.com/world/2027/jan/02/north-of-north-pride-arctic-canada-indigenous-inuit",
+   "published": "2027-01-02T10:00:47.000Z",
+   "description": "As well as making its Indigenous heroine a star, the Netflix sitcom set in northernmost part of Canada has made Inuit people feel seenWhen Anna Lambe was growing up in the remote Canadian Arctic, she could not see herself reflected in popular culture...",
+   "image": "https://i.guim.co.uk/img/media/8d10dd1b24ecd5d18d67ca0ad2a48282ce6c5401/570_175_2570_2056/master/2570.jpg?width=140&quality=85&auto=format&fit=max&s=544f9ff8d7c8f0494ec5bb4a0650c012",
+   "tags": [
+    "Indigenous peoples",
+    "Television",
+    "Canada"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+   "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+   "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+   "published": "2027-01-02T10:00:46.000Z",
+   "description": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in regionIn the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the country’s nation...",
+   "image": "https://i.guim.co.uk/img/media/b9fffb672ff42c030cb16250434d7f8c4eb26064/1042_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=50da18375044cec31946d7d34e7762fe",
+   "tags": [
+    "Solar power",
+    "Access to energy",
+    "Energy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/the-screen-film-raise-awareness-online-child-sextortion",
+   "title": "‘I thought it was the end of the world’: sextortion victim creates film inspired by childhood ordeal",
+   "link": "https://www.theguardian.com/world/2027/jan/02/the-screen-film-raise-awareness-online-child-sextortion",
+   "published": "2027-01-02T10:00:46.000Z",
+   "description": "The Screen is based on director’s own experience of being coerced and threatened by online predators at 13When Hugo André was 13 years old, a woman asked him to perform sexual acts in front of his webcam. He did not know she was recording. Afterwards...",
+   "image": "https://i.guim.co.uk/img/media/377047bc563847b5a25ffa03f244e1bd67ca0a38/153_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=2bb5d3f1757115474cd517f58ea5d920",
+   "tags": [
+    "Sextortion",
+    "Child protection",
+    "Children"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "published": "2027-01-02T10:00:46.000Z",
+   "description": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures showDrivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows.As the 12 days of...",
+   "image": "https://i.guim.co.uk/img/media/35d838c6fc7b5e20dfc85f5e6a202029ff0451e3/0_0_2883_2307/master/2883.jpg?width=140&quality=85&auto=format&fit=max&s=956a47392961880404c0db23c5546afe",
+   "tags": [
+    "Road safety",
+    "Motoring",
+    "Aristocracy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+   "title": "Lyricist Bernie Taupin: ‘After surviving my youth, nothing scares me about ageing’",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+   "published": "2027-01-02T10:00:45.000Z",
+   "description": "The Elton John collaborator on being saved from drowning, X-ray vision, and splitting his pants in front of Princess MargaretBorn in Lincolnshire, Bernie Taupin, 76, began collaborating with Elton John in 1967. Their long partnership produced hits su...",
+   "image": "https://i.guim.co.uk/img/media/3cb40b9e5e33d24a338b4e2bc81c7d6991e575ea/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=90e4f9b14cc72e2cea2d704cbf0c6bf9",
+   "tags": [
+    "Life and style",
+    "Pop and rock",
+    "Elton John"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/the-resolution-i-kept-i-set-aside-my-fears-and-started-cycling-in-the-city",
+   "title": "The resolution I kept: I set aside my fears – and started cycling in the city",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/the-resolution-i-kept-i-set-aside-my-fears-and-started-cycling-in-the-city",
+   "published": "2027-01-02T10:00:45.000Z",
+   "description": "One taste of glorious, intoxicating freedom was all I needed. Goodbye walking. Goodbye public transport. Welcome to a new appreciation of my homeThere comes a time in everyone’s life when you need to face your fears. For me, that moment came when £50...",
+   "image": "https://i.guim.co.uk/img/media/41cc0975d5a1badf186d85637366563b041b4d8b/0_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=4917e693a738ace74a69b08a070133e6",
+   "tags": [
+    "Christmas",
+    "Life and style",
+    "Cycling"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "published": "2027-01-02T09:01:35.000Z",
+   "description": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversariesUS-Israel attacks on Iran – latest updatesIf there were any doubts that Donald Trump’s lame-duck status at home would make him fa...",
+   "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+   "tags": [
+    "Donald Trump",
+    "Trump administration",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/books/ng-interactive/2027/jan/02/the-books-to-look-out-for-in-2027",
+   "title": "The books to look out for in 2027",
+   "link": "https://www.theguardian.com/books/ng-interactive/2027/jan/02/the-books-to-look-out-for-in-2027",
+   "published": "2027-01-02T09:00:45.000Z",
+   "description": "Unlock the most exciting new fiction and nonfiction for the year aheadNew novels by Kazuo Ishiguro, Ottessa Moshfegh and Percival Everett are among the highlights Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/26c8884fc4c6d1df35b2418087a6df58a1f4d459/11_12_2017_1613/master/2017.jpg?width=140&quality=85&auto=format&fit=max&s=c34ea9d3200d1409b566ecbc7a43b122",
+   "tags": [
+    "Fiction",
+    "History books",
+    "Biography books"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+   "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
+   "link": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+   "published": "2027-01-02T09:00:44.000Z",
+   "description": "Donald Trump wants the UFC to stage fights on military bases. After the US strikes on Cuba, could the promotion take its show to Guantánamo Bay?At approximately 3.10am Havana time on Monday 28 December 2026, four US air force F-35A aircraft operating...",
+   "image": "https://i.guim.co.uk/img/media/3363c513b7435615e7b472c469777fcac06e5c3e/642_0_6397_5121/master/6397.jpg?width=140&quality=85&auto=format&fit=max&s=5f888cf068853ad8dc43be7fd71d00be",
+   "tags": [
+    "UFC",
+    "Cuba",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+   "title": "Books to look out for in 2027 – debuts",
+   "link": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+   "published": "2027-01-02T09:00:44.000Z",
+   "description": "A witty will-they-won’t they romance, a literary take on catsitting, and a cinematic family saga set in 1970s upstate New YorkFallow     Sarah Anderson (Jonathan Cape, January)     Natalie hates her callcentre job, so she takes a new one as an in-hou...",
+   "image": "https://i.guim.co.uk/img/media/f5e3f41153d9442ea469a2ea290e0d8ca43f4834/0_0_2953_2362/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=b73fa52aa245dffe34ab534dd4c53917",
+   "tags": [
+    "Culture",
+    "Books",
+    "Fiction"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "published": "2027-01-02T08:00:45.000Z",
+   "description": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisisA global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over exis...",
+   "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=140&quality=85&auto=format&fit=max&s=786b67566b7beb6f97e3b06276a72bbf",
+   "tags": [
+    "Climate finance",
+    "Climate crisis",
+    "Environment"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+   "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+   "link": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+   "published": "2027-01-02T08:00:44.000Z",
+   "description": "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for footballThe countdown to the 2027 World Cup is on and in Brazil we are ready to welcome you with open arms. We d...",
+   "image": "https://i.guim.co.uk/img/media/b5a7e91b93aa747042cd95200adefca7187a0842/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=22e3d10794fee652f1f2ab46e24ba494",
+   "tags": [
+    "Women's World Cup 2027",
+    "Women's World Cup",
+    "Women's football"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+   "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+   "link": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+   "published": "2027-01-02T08:00:44.000Z",
+   "description": "Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 gamesSeldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers. Celtic will cross Glas...",
+   "image": "https://i.guim.co.uk/img/media/7ecdc5732048580613302c6dcf1ff62eecea276f/404_349_4109_3287/master/4109.jpg?width=140&quality=85&auto=format&fit=max&s=f0eb12af1ca33df7b1cbc80e5d77d878",
+   "tags": [
+    "Scottish Premiership",
+    "Rangers",
+    "Celtic"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/02/my-2027-rugby-wishlist-england-to-win-in-dublin-and-a-blockbuster-world-cup-for-the-minnows",
+   "title": "My 2027 rugby wishlist: England to win in Dublin and a blockbuster World Cup for the minnows | Ugo Monye",
+   "link": "https://www.theguardian.com/sport/2027/jan/02/my-2027-rugby-wishlist-england-to-win-in-dublin-and-a-blockbuster-world-cup-for-the-minnows",
+   "published": "2027-01-02T08:00:44.000Z",
+   "description": "Six Nations promises to be special, history awaits women’s Lions and Springboks era will come to a closeThe first match of any tournament sets the tone for the campaign – just look at the pressure that was on England before they beat Australia in Nov...",
+   "image": "https://i.guim.co.uk/img/media/179e12853b8e2ad21603fffa87269f809bcbc7cc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a2311969abb511dd9264db04fe63f532",
+   "tags": [
+    "Rugby union",
+    "Rugby World Cup 2027",
+    "Rugby World Cup"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+   "title": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+   "link": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+   "published": "2027-01-02T08:00:43.000Z",
+   "description": "Where once fumes filled the air, most journeys in French capital are now on foot. What’s the secret of its success?In 1971 France’s then president, Georges Pompidou, declared that Paris “must adapt to the car”. Boulevards became snarling traffic jams...",
+   "image": "https://i.guim.co.uk/img/media/d59eb1fc3e550a7b63a6e0e5309049edd8dc04c8/196_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7cc6016307b9ef21b06c92433e8838d5",
+   "tags": [
+    "Paris",
+    "Walking",
+    "France"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal",
+   "title": "‘He wanted to help’: how a 2002 report kickstarted the transformation of a Malawi village",
+   "link": "https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal",
+   "published": "2027-01-02T08:00:43.000Z",
+   "description": "Guardian charity appeal’s support for Gumbi Education Fund has roots in a visit by journalist John VidalDonate to the 2026 Guardian charity appeal hereJames Gomani had no idea the stranger who walked into his classroom 24 years ago would transform hi...",
+   "image": "https://i.guim.co.uk/img/media/08ca9a66c4d170a3b0d5a9aabe20b4a777763800/571_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=abe0fabdf949ded20e951ca1c41a0bc4",
+   "tags": [
+    "Malawi",
+    "Climate crisis",
+    "Greenhouse gas emissions"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
+   "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
+   "published": "2027-01-02T08:00:42.000Z",
+   "description": "The re-emergence of Mers has raised fears of an imminent Covid-style outbreak – but there are clear lessons we can take from 2021 to get ahead of thatProf Devi Sridhar is chair of global public health at the University of Edinburgh Three cases of hum...",
+   "image": "https://i.guim.co.uk/img/media/4514322b738fb288a9f6899fcd0d2d964c44d1e3/743_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f5083a0ace2317dd77e8c4ee793f3388",
+   "tags": [
+    "Infectious diseases",
+    "Health",
+    "Health policy"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips",
+   "title": "10 alternative city breaks: readers’ favourite European getaways",
+   "link": "https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips",
+   "published": "2027-01-02T07:00:43.000Z",
+   "description": "From medieval La Mancha and Sardinia’s seaside capital to Malmö’s contemporary art scene, here are some of your urban highlightsCheck out thousands more readers’ travel tips hereÅlesund is one of the most beautiful stops on Norway’s spectacular west ...",
+   "image": "https://i.guim.co.uk/img/media/5eb9f242256006fbe6b9add7b939d627fbce2156/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d54b88c069d0742e9bf4074dc8146efc",
+   "tags": [
+    "City breaks",
+    "Travel",
+    "Norway holidays"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/culture/2026/dec/30/the-big-culture-questions-of-2027",
+   "title": "The Guide #276: The big culture questions of 2027",
+   "link": "https://www.theguardian.com/culture/2026/dec/30/the-big-culture-questions-of-2027",
+   "published": "2027-01-02T07:00:43.000Z",
+   "description": "In this week’s newsletter: Because 2026 is so last year, what can we expect from the coming 12 months in TV, film, music and more?• Don’t get The Guide delivered to your inbox? Sign up hereHappy new year! I hope you had a restful festive break, and m...",
+   "image": "https://i.guim.co.uk/img/media/a9b1d0b1d8b959d2a22b68ccdd02ab06bf38e88e/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5ffe5185fd096dfe0c82a5901fd9eccd",
+   "tags": [
+    "Culture",
+    "Film",
+    "Music"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/the-relationship-that-made-me-michelle-my-aunt-who-taught-me-that-joy-really-matters",
+   "title": "The relationship that made me: Michelle, my aunt, who taught me that joy really matters",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/the-relationship-that-made-me-michelle-my-aunt-who-taught-me-that-joy-really-matters",
+   "published": "2027-01-02T07:00:42.000Z",
+   "description": "When I was a child, we lived with her for a while on her boat in Mallorca. There I learned about bohemianism, love and funAunt Michelle, my father’s sister, was one of the most colourful influences in my life. My brother Jamie and I adored her becaus...",
+   "image": "https://i.guim.co.uk/img/media/34eded7fcaffb3d16b0a5867f670a6e74d34b4d9/0_0_2500_2000/master/2500.png?width=140&quality=85&auto=format&fit=max&s=baf5f48083bf91b18dfbcd9a5286f510",
+   "tags": [
+    "Family",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/what-links-amelia-dimoldenberg-with-ed-gamble-and-james-acaster-the-saturday-quiz",
+   "title": "What links Amelia Dimoldenberg with Ed Gamble and James Acaster? The Saturday quiz",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/what-links-amelia-dimoldenberg-with-ed-gamble-and-james-acaster-the-saturday-quiz",
+   "published": "2027-01-02T07:00:41.000Z",
+   "description": "From bluetooth and insulin to the world wide web and X-rays, test your knowledge with the Saturday quiz1 What did former England footballer Steve Hodge sell for £7m in 2022?    2 Greek artist Danae Stratou is claimed to be the inspiration for which s...",
+   "image": "https://i.guim.co.uk/img/media/2fb76d00fb8a8e0aebea4c34635714b8dcaf5ae2/59_0_3382_2705/master/3382.jpg?width=140&quality=85&auto=format&fit=max&s=ffd0064d43d8832b1f493d42f9f24799",
+   "tags": [
+    "Quiz and trivia games",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "published": "2027-01-02T06:42:20.000Z",
+   "description": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communitiesOne of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an...",
+   "image": "https://i.guim.co.uk/img/media/18833b8f4ba46234f54c504d15aa9f75a52b1017/1271_0_6721_5377/master/6721.jpg?width=140&quality=85&auto=format&fit=max&s=31d6694470c40a0238f0b3bef2d0724f",
+   "tags": [
+    "Police",
+    "West Midlands",
+    "Maccabi Tel Aviv"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/02/teenage-son-stockpiling-end-of-world-young-people-parent-children",
+   "title": "I found my teenage son stockpiling for the end of the world. It’s time to reflect on how much we tell young people | Allison Saunders",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/teenage-son-stockpiling-end-of-world-young-people-parent-children",
+   "published": "2027-01-02T06:00:44.000Z",
+   "description": "It used to be a parent’s job to carefully pull back the curtain on the world. Now children are bombarded with terrifying informationLast week, I was reading Harry Potter to my youngest child (Harry had just got his wand from Ollivanders) and I went s...",
+   "image": "https://i.guim.co.uk/img/media/0562f0fd2ab907324023c040ece1241379768340/396_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=14ae8176e9ffb65589afe62a2a51aa40",
+   "tags": [
+    "Young people",
+    "Emergency planning",
+    "Society"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "published": "2027-01-02T06:00:43.000Z",
+   "description": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AIThe rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agent...",
+   "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Computing",
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/02/cricket-scorecards-joy-of-six",
+   "title": "The Joy of Six: spectacular and eye-popping cricket scorecards",
+   "link": "https://www.theguardian.com/sport/2027/jan/02/cricket-scorecards-joy-of-six",
+   "published": "2027-01-02T06:00:43.000Z",
+   "description": "From epic rearguards to comical collapses, we pick half-a-dozen cards that should be hung in the LouvreGlamorgan (562-3 dec & 109) lost to Middlesex (584 & 88-0) by 10 wickets Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/e9a6a6ba30fc67eac593bffd78fe7484fbad3969/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e75614cecd1c257d4f7171cf02a15028",
+   "tags": [
+    "Cricket",
+    "Sport",
+    "England cricket team"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/blind-date-liz-paul",
+   "title": "Blind date: ‘We got into bike chat and he lost me for a while’",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/blind-date-liz-paul",
+   "published": "2027-01-02T06:00:43.000Z",
+   "description": "Liz, 62, a retired IT manager and trainer, meets Paul, 61, a local authority lawyerWhat were you hoping for?    A good meal, pleasant and interesting company and (who knows) true love? Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/806c018d87bf421e9bbfa5bfaa30ea5e7078e134/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=255fbcd1593e341ba5b3ef1ab6afdde2",
+   "tags": [
+    "Dating",
+    "Relationships",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/02/tim-dowling-my-wife-has-given-me-a-simple-task-what-could-possibly-go-wrong",
+   "title": "Tim Dowling: my wife has given me a simple task – what could possibly go wrong?",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/tim-dowling-my-wife-has-given-me-a-simple-task-what-could-possibly-go-wrong",
+   "published": "2027-01-02T06:00:43.000Z",
+   "description": "It seems that in the bleak midwinter, all I’m doing is waiting for packages to arriveI’m kneeling on the kitchen floor with the dog in a headlock while my wife attempts to squirt some medicine into its left ear with a syringe. As soon as the plunger ...",
+   "image": "https://i.guim.co.uk/img/media/89a3a62fc79607d316466ffcf33061cc21b2c6bf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7e8153cc68dbc7d4fc952583cb4e769f",
+   "tags": [
+    "Family",
+    "Life and style"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/food/2027/jan/02/chickpea-kofta-potato-tomato-hotpot-vegan-recipe-stosie-madi",
+   "title": "Stosie Madi’s vegan recipe for chickpea kofta, potato and tomato hotpot | The new vegan",
+   "link": "https://www.theguardian.com/food/2027/jan/02/chickpea-kofta-potato-tomato-hotpot-vegan-recipe-stosie-madi",
+   "published": "2027-01-02T06:00:42.000Z",
+   "description": "Layered savoury dishes are a staple of Lebanese cooking culture, but they can be very time-consuming. This hotpot delivers all the deliciousness of a much more involved meal but without all the hard workLayered savoury dishes are popular family meals...",
+   "image": "https://i.guim.co.uk/img/media/e3d998ecc30c979ff0a87856949a42cd9f78af1b/0_850_3673_2937/master/3673.jpg?width=140&quality=85&auto=format&fit=max&s=1a90c3e5ec1e71b4453f8ac05177bbec",
+   "tags": [
+    "Food",
+    "Vegan food and drink",
+    "Beans, pulses and legumes"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
+   "title": "Jack O’Connell on class, career choices and channelling a legendary tabloid editor: ‘The intoxication of money and power is very addictive’",
+   "link": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
+   "published": "2027-01-02T06:00:40.000Z",
+   "description": "From Oscar-winning Sinners to 28 Years Later, the East Midlands actor has played more than his share of villains and sociopaths. He talks about his new dad era, why it’s tough for working-class actors and how he got in the head of the Sun’s Larry Lam...",
+   "image": "https://i.guim.co.uk/img/media/036e3126b76b53bbb649a157d63c93f5fb0c1577/0_360_3648_2918/master/3648.jpg?width=140&quality=85&auto=format&fit=max&s=82c4fc647a31ce3924a163de9fc546a4",
+   "tags": [
+    "Jack O'Connell",
+    "Film",
+    "Culture"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/picture/2027/jan/02/breast-isnt-always-best-the-edith-pritchett-cartoon",
+   "title": "Breast isn’t always best: the Edith Pritchett cartoon",
+   "link": "https://www.theguardian.com/lifeandstyle/picture/2027/jan/02/breast-isnt-always-best-the-edith-pritchett-cartoon",
+   "published": "2027-01-02T06:00:40.000Z",
+   "description": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/e0dd28e508aead2f010301d8496fd6f479763684/6_0_913_730/master/913.jpg?width=140&quality=85&auto=format&fit=max&s=449fdfcd5a3c9bf9afa95897e38e4e19",
+   "tags": [
+    "Life and style",
+    "Parents and parenting",
+    "Family"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2027/jan/02/country-diary-a-pearl-appears-in-the-sky-its-a-rare-nacreous-cloud",
+   "title": "Country diary: A pearl appears in the sky – it’s a rare nacreous cloud | Amanda Thomson",
+   "link": "https://www.theguardian.com/environment/2027/jan/02/country-diary-a-pearl-appears-in-the-sky-its-a-rare-nacreous-cloud",
+   "published": "2027-01-02T05:30:39.000Z",
+   "description": "Loch Mallachie, Abernethy Forest: On a single walk, the colours of the day change twice beyond recognition, culminating in this precious sightIt’s a dreich day when I start my walk, and though the drizzle stops and the sky clears, the colours of the ...",
+   "image": "https://i.guim.co.uk/img/media/948c356708750c7a917e727f6bb1c4f2e5e08bbb/0_325_1650_1319/master/1650.jpg?width=140&quality=85&auto=format&fit=max&s=b2105072f94e9a97a6ea68159203d681",
+   "tags": [
+    "UK weather",
+    "Rural affairs",
+    "The sun"
    ]
   },
   {
@@ -785,7 +1562,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
    "published": "2027-01-02T05:00:39.000Z",
    "description": "With France, Germany, Spain and others on rightward paths, prospect of a markedly less friendly continent feels existential for KyivLooming over Kyiv and the Dnipro River, the Ukrainian Motherland monument stands 102 metres (335ft) tall. The stainles...",
-   "image": "https://i.guim.co.uk/img/media/a80a6e3dee99005cdcbe3f6a8b4d078ee50913bb/777_461_2859_2288/master/2859.jpg?width=140&quality=85&auto=format&fit=max&s=6585720f1f4a793e178922ee236cd8f7",
+   "image": "https://i.guim.co.uk/img/media/a80a6e3dee99005cdcbe3f6a8b4d078ee50913bb/354_231_3444_2755/master/3444.jpg?width=140&quality=85&auto=format&fit=max&s=cc868aac66428356e223a2cc9302f510",
    "tags": [
     "Ukraine",
     "The far right",
@@ -823,7 +1600,7 @@
    "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
    "link": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
    "published": "2027-01-02T03:59:28.000Z",
-   "description": "Raducanu beats Diane Parry in her first match for six monthsGreat Britain get off to winning start against France in SydneyDeep into her first set of competitive tennis match in six months, Emma Raducanu found herself flitting from side-to-side in de...",
+   "description": "Raducanu beats Parry in her first match for six monthsBritain get off to winning start against France in SydneyDeep into her first set of competitive tennis in six months, Emma Raducanu found herself flitting from side-to-side in desperate pursuit of...",
    "image": "https://i.guim.co.uk/img/media/b314c75fff14d1d77d74d04db3b5ba0e480a08a3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d2abfa2d8c44dc76f6112895e754dca2",
    "tags": [
     "Tennis",
@@ -881,6 +1658,19 @@
     "Premier League",
     "Leeds United",
     "Everton"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "published": "2027-01-01T21:32:45.000Z",
+   "description": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death rowCalifornia’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with dea...",
+   "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=140&quality=85&auto=format&fit=max&s=2d49347fc69db364c7bd8aef3804b1f9",
+   "tags": [
+    "Gavin Newsom",
+    "California",
+    "Capital punishment"
    ]
   },
   {
@@ -1943,6 +2733,16 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "01626061-3a02-457a-a10d-6c4e80d33415",
+   "title": "The man behind the covers",
+   "link": "https://www.economist.com/podcasts/2027/01/02/the-man-behind-the-covers",
+   "published": "2027-01-02T10:00:07.000Z",
+   "description": "A tribute to the Economist’s cover designer",
+   "tags": [
+    "Podcasts"
+   ]
+  },
   {
    "id": "4269435e-2cc0-422f-b8ef-17ae8db80385",
    "title": "The “Checks and Balance” mailbag",
