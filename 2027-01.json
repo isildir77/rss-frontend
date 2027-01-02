@@ -1,6 +1,24 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "title": "US launches new strikes on Iran",
+   "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "published": "2027-01-01T23:14:46.000Z",
+   "description": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdcbd4c28-51fb-437c-abf0-f3bac2a7cf0c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "7473531f-33d5-4d9e-a89d-22665fa9ad0d",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "published": "2027-01-01T21:57:45.000Z",
+   "description": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8fc64e70-9daf-479b-9af3-7786753b41c1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "9d9681ef-65b3-48aa-8d2e-a9081c545b38",
    "title": "Hakeem Jeffries calls for pause of advanced AI models",
    "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
@@ -16,6 +34,15 @@
    "published": "2027-01-01T14:19:19.000Z",
    "description": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa845c618-fabb-403a-a666-d6530d72556d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "cad27cdd-30f8-4877-898c-bdc356647ca9",
+   "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+   "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+   "published": "2027-01-01T12:30:09.000Z",
+   "description": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4397f79b-c417-44dc-b686-9cc76fc1ee35.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -73,6 +100,15 @@
    "tags": []
   },
   {
+   "id": "bb1cc352-1e00-4351-9a54-f9c8a5e05555",
+   "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+   "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+   "published": "2027-01-01T05:00:19.000Z",
+   "description": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F03c78af1-225f-4f47-911a-66f24b0e7ce6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "7d0859f6-6813-4a54-964d-371945b87c80",
    "title": "The world in business for 2027",
    "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
@@ -120,6 +156,162 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+   "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+   "published": "2027-01-01T23:59:16.000Z",
+   "description": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
+   "tags": [
+    "Iran",
+    "Trump, Donald J",
+    "War and Armed Conflicts"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "published": "2027-01-01T23:59:15.000Z",
+   "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+   "tags": [
+    "Aviation Accidents, Safety and Disasters",
+    "Fort Lauderdale (Fla)",
+    "Florida"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+   "title": "Trump’s War With Iran Has Weakened America",
+   "link": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+   "published": "2027-01-01T23:57:55.000Z",
+   "description": "The president should at long last recognize the ineptitude of his impulsive, go-it-alone approach.",
+   "image": "https://static01.nyt.com/images/2026/04/12/multimedia/12iran-editorial-vpqw/12iran-editorial-vpqw-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "Trump, Donald J",
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
+   "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+   "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
+   "published": "2027-01-01T23:56:08.000Z",
+   "description": "People up and down the state are facing days of heavy rain and snow.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01wea-california-storm-visuals-qmcw/01wea-california-storm-visuals-qmcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "Floods",
+    "Rain",
+    "Coastal Areas"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "published": "2027-01-01T22:47:56.000Z",
+   "description": "The alarming consequences of offloading our cognitive tasks to machines.",
+   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+   "tags": [
+    "Artificial Intelligence",
+    "Computers and the Internet",
+    "Search Engines"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
+   "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+   "link": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
+   "published": "2027-01-01T22:04:40.000Z",
+   "description": "“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-tornadoes-are-rare-zvkm-copy/01calif-storms-live-tornadoes-are-rare-zvkm-copy-mediumSquareAt3X.jpg",
+   "tags": [
+    "Tornadoes",
+    "Weather",
+    "Winter (Season)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+   "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+   "link": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+   "published": "2027-01-01T21:46:13.000Z",
+   "description": "The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove inside the vehicle, the police said.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Fires and Firefighters",
+    "Explosions (Accidental)",
+    "Bellevue Hospital Center"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "published": "2027-01-01T21:28:26.000Z",
+   "description": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+   "tags": [
+    "International Trade and World Market",
+    "Customs (Tariff)",
+    "Factories and Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "published": "2027-01-01T20:25:15.000Z",
+   "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+   "tags": [
+    "Avalanches",
+    "Deaths (Fatalities)",
+    "Snow and Snowstorms"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+   "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+   "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+   "published": "2027-01-01T18:46:27.000Z",
+   "description": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
+   "tags": [
+    "Law and Legislation",
+    "States (US)",
+    "Two Thousand Twenty Seven"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+   "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+   "published": "2027-01-01T18:18:52.000Z",
+   "description": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Appointments and Executive Changes",
+    "Kennedy Center Honors"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+   "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+   "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+   "published": "2027-01-01T18:15:09.000Z",
+   "description": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "Law and Legislation",
+    "Attorneys General"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
    "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
@@ -158,19 +350,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-   "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-   "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-   "published": "2027-01-01T17:03:40.000Z",
-   "description": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
-   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg",
-   "tags": [
-    "United States Politics and Government",
-    "Appointments and Executive Changes",
-    "Kennedy Center Honors"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
    "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
    "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
@@ -184,19 +363,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-   "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
-   "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-   "published": "2027-01-01T16:52:35.000Z",
-   "description": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
-   "tags": [
-    "Law and Legislation",
-    "States (US)",
-    "Two Thousand Twenty Seven"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
    "title": "How One Democrat Overcame Attacks on Transgender Issues",
    "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
@@ -207,19 +373,6 @@
     "Brown, Sherrod",
     "Democratic Party",
     "Ohio"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "published": "2027-01-01T16:06:53.000Z",
-   "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
-   "tags": [
-    "Avalanches",
-    "Deaths (Fatalities)",
-    "Snow and Snowstorms"
    ]
   },
   {
@@ -288,19 +441,6 @@
    ]
   },
   {
-   "id": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-   "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
-   "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-   "published": "2027-01-01T10:01:01.000Z",
-   "description": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
-   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
-   "tags": [
-    "United States Politics and Government",
-    "Law and Legislation",
-    "Attorneys General"
-   ]
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
    "title": "The Coming Collision Between Congress’s Wish List and Social Security",
    "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
@@ -311,19 +451,6 @@
     "Social Security (US)",
     "live-detached",
     "Medicare"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
-   "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-   "published": "2027-01-01T10:00:25.000Z",
-   "description": "The alarming consequences of offloading our cognitive tasks to machines.",
-   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
-   "tags": [
-    "Artificial Intelligence",
-    "Computers and the Internet",
-    "Search Engines"
    ]
   },
   {
@@ -497,6 +624,135 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "published": "2027-01-01T23:53:12.000Z",
+   "description": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and MashhadMiddle East crisis liveThe United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed o...",
+   "image": "https://i.guim.co.uk/img/media/b6a2802aae92c4fa1a50530a23c7cdd26ff016a1/477_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=85e1340c7632d00d3563f838c6decfa7",
+   "tags": [
+    "US-Israel war on Iran",
+    "Iran",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+   "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+   "published": "2027-01-01T23:36:54.000Z",
+   "description": "Littler defeats Cross as Humphries eases past GildingSmith and Joyce into last four for first timeLuke Littler set up a blockbuster World Darts Championship semi-final against Luke Humphries after a statement victory over Rob Cross.The back-to-back w...",
+   "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/168_0_4730_3784/master/4730.jpg?width=140&quality=85&auto=format&fit=max&s=a25585d39cf74795320a090599c8c02b",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+   "link": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "published": "2027-01-01T23:20:45.000Z",
+   "description": "Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftie...",
+   "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=140&quality=85&auto=format&fit=max&s=8a7f5417413717a807f0a8487660bd76",
+   "tags": [
+    "Premier League",
+    "Leeds United",
+    "Everton"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+   "published": "2027-01-01T21:20:29.000Z",
+   "description": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New YorkFive people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Vi...",
+   "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=140&quality=85&auto=format&fit=max&s=05a87d6c24b35a5c4773fc69836243c5",
+   "tags": [
+    "New York",
+    "US news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+   "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+   "link": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+   "published": "2027-01-01T19:55:31.000Z",
+   "description": "Granma site in Havana is used to maintain and store weaponry but has another role repairing kitchen stoves and manufacturing metal goodsEager to show Cuba is no threat to the US, flotilla captain Lazaro Hernandez Gomez of the Revolutionary Navy led a...",
+   "image": "https://i.guim.co.uk/img/media/d8088a4958ba417805142d307f8cbdedf8ae7ed7/318_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27bfc9311d41ab66cd07d85079707e4a",
+   "tags": [
+    "Cuba",
+    "World news",
+    "Caribbean"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+   "title": "California starts new year drenched by powerful winter storm",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+   "published": "2027-01-01T19:29:08.000Z",
+   "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstormsAnother powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and ...",
+   "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953",
+   "tags": [
+    "California",
+    "US weather",
+    "West Coast"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+   "published": "2027-01-01T19:07:23.000Z",
+   "description": "Wake Forest and Texas to meet on Saturday at 4pm ETRoads around Pasadena stadium submerged by floodingRose Parade postponed for first time in 138 yearsThe Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread fl...",
+   "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+   "tags": [
+    "College football",
+    "College sports",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "published": "2027-01-01T18:28:40.000Z",
+   "description": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missingDeep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, off...",
+   "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
+   "tags": [
+    "Kashmir",
+    "Avalanches",
+    "India"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
+   "title": "The week around the world in 20 pictures",
+   "link": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
+   "published": "2027-01-01T18:01:35.000Z",
+   "description": "The new year in Gaza, US airstrikes in Cuba, snow in Kashmir and the Loony Dook swim in Edinburgh – the past seven days as captured by the world’s leading photojournalists Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/dc72cd6598ef48f47ba4a9128d265f0067fd9f52/441_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=defd73bf67eb693c5f1f2ef80ee136cd",
+   "tags": [
+    "Photography",
+    "Art and design",
+    "World news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/01/in-defence-harry-brook-england-south-africa-cricket",
+   "title": "In defence of Harry Brook: a wild, luminous talent trapped in cricket’s identity crisis | Barney Ronay",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/in-defence-harry-brook-england-south-africa-cricket",
+   "published": "2027-01-01T18:00:25.000Z",
+   "description": "Dismissal against South Africa attracted rage but if he seems confused, maybe what he’s being asked to do is confusingWhen Stravinsky’s Rite of Spring was first performed in Paris in 1913 there was a spontaneous fistfight in the theatre, so enraged w...",
+   "image": "https://i.guim.co.uk/img/media/93963a4b50403efda11480afd5076ccdd7923afc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2c295cdd0a144a4a152ca96c71790a61",
+   "tags": [
+    "Harry Brook",
+    "England cricket team",
+    "Sport"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
    "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
    "link": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
@@ -520,6 +776,19 @@
     "Championship",
     "Bristol City",
     "West Ham United"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+   "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+   "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+   "published": "2027-01-01T17:06:05.000Z",
+   "description": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figuresHow £72m from crypto billionaires is transforming Reform’s gameplanReform UK has sharply increased its spending on online advertising an...",
+   "image": "https://i.guim.co.uk/img/media/12aeea9aeaea41f07d564b437b4cfb8bfdc9ba11/622_0_6195_4959/master/6195.jpg?width=140&quality=85&auto=format&fit=max&s=fc0341fbdfb8875fbff2d36f61d6d83b",
+   "tags": [
+    "Reform UK",
+    "Party funding",
+    "UK news"
    ]
   },
   {
@@ -589,10 +858,10 @@
   },
   {
    "id": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
    "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
    "published": "2027-01-01T15:56:35.000Z",
-   "description": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West BankIsraeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since...",
+   "description": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West BankIsraeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day sinc...",
    "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53",
    "tags": [
     "Gaza",
@@ -643,7 +912,7 @@
    "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
    "title": "London offers ‘message of togetherness’ as world welcomes in new year",
    "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-   "published": "2027-01-01T14:59:02.000Z",
+   "published": "2027-01-01T14:59:01.000Z",
    "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David AttenboroughLondon’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of it...",
    "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
    "tags": [
@@ -871,19 +1140,6 @@
     "Poetry",
     "Books",
     "Culture"
-   ]
-  },
-  {
-   "id": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "published": "2027-01-01T11:52:54.000Z",
-   "description": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trappedDeep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official h...",
-   "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
-   "tags": [
-    "Avalanches",
-    "Kashmir",
-    "India"
    ]
   },
   {
@@ -1452,6 +1708,16 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "4269435e-2cc0-422f-b8ef-17ae8db80385",
+   "title": "The “Checks and Balance” mailbag",
+   "link": "https://www.economist.com/podcasts/2027/01/01/the-checks-and-balance-mailbag",
+   "published": "2027-01-01T16:15:00.000Z",
+   "description": "Our weekly podcast on America. This week, we kick off 2027 by answering your questions",
+   "tags": [
+    "Podcasts"
+   ]
+  },
   {
    "id": "e4b87c18-14f8-4aef-b86c-4032859bf8c2",
    "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
