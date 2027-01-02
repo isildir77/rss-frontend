@@ -1,39 +1,102 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "434af4cf-3128-4196-84c2-052852cda372",
+   "title": "Trump is doubling down on a poor Iran bet",
+   "link": "https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1",
+   "published": "2027-01-02T18:22:09.000Z",
+   "description": "The question now is who will curb the US president’s growing belligerence",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff7ce064c-82c4-48df-8a04-e2c433317eeb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "058b2816-8d3f-4cca-827c-b6d3d463531b",
+   "title": "Why Eisenkot took Israel back to war with Iran",
+   "link": "https://www.ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b",
+   "published": "2027-01-02T17:57:55.000Z",
+   "description": "Despite previously saying Tehran posed no ‘immediate threat’, new prime minister has hardened his stance since meeting Donald Trump",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e172462-a165-4933-bf27-2a39fd352b19.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "761a8590-05ec-467a-ba8c-9edf282261ce",
+   "title": "Iran’s elusive supreme leader becomes a target",
+   "link": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
+   "published": "2027-01-02T17:42:25.000Z",
+   "description": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe28c09d8-0644-4e1c-bbff-cb02673597d2.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "32152138-c1ff-4e6a-ab8b-721b7742223d",
+   "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+   "link": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+   "published": "2027-01-02T17:20:04.000Z",
+   "description": "Renewed US-Israeli strikes and Iranian retaliation threaten to disrupt oil and gas exports from the region",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1a39c7c5-9fce-40ba-9a21-0590a0d37110.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "573a552b-e90b-4888-95d1-1ff81c9b3e56",
+   "title": "Iran’s Mojtaba Khamenei killed in US-Israeli strikes, Trump says",
+   "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+   "published": "2027-01-02T16:54:16.000Z",
+   "description": "President vows to continue conflict ‘until all military objectives are completed’",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "638e5d26-7092-44db-b300-c3bda5804b88",
+   "title": "Tehran residents brace for prolonged conflict",
+   "link": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
+   "published": "2027-01-02T15:44:17.000Z",
+   "description": "Renewed US-Israeli strikes on the Iranian capital overnight were the most intense since the first weeks of the war last year",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa906f55b-1111-424b-b9ca-632cb4d53211.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "bd11f3ce-65b6-4442-9604-65edcbbde3c9",
    "title": "Trump’s Iran strikes deepen rift with western allies",
    "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
-   "published": "2027-01-02T12:15:03.000Z",
+   "published": "2027-01-02T15:35:53.000Z",
    "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
-   "id": "573a552b-e90b-4888-95d1-1ff81c9b3e56",
-   "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
-   "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
-   "published": "2027-01-02T12:10:25.000Z",
-   "description": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "id": "479ba59a-bc23-4b32-9f00-530fb9ad3e40",
+   "title": "Over 1,000 flights across the Middle East cancelled",
+   "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+   "published": "2027-01-02T15:34:32.000Z",
+   "description": "Dozens of airlines pull or divert services after a wave of attacks by the US and Israel against Iran",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
-   "id": "479ba59a-bc23-4b32-9f00-530fb9ad3e40",
-   "title": "Attacks severely disrupt Gulf air travel",
-   "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
-   "published": "2027-01-02T11:06:48.000Z",
-   "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "id": "b7d2e8a5-a02a-42ac-a1dd-1584455cd311",
+   "title": "Trump pins legacy on revival of Iran war",
+   "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "published": "2027-01-02T15:34:22.000Z",
+   "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
    "id": "01183fa8-c6a2-4106-98cb-d3b879bd9219",
    "title": "Trump gambles against battle-hardened Iran",
    "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
-   "published": "2027-01-02T06:19:12.000Z",
+   "published": "2027-01-02T14:08:40.000Z",
    "description": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc9f18c45-12d1-4e6f-b08a-f11a05619d3b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f",
+   "title": "What is the ‘Mother of all bombs’?",
+   "link": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+   "published": "2027-01-02T13:51:36.000Z",
+   "description": "The GBU-43/B weighs almost 10,000kg and has a payload so powerful it creates a blast wave that stretches for a mile in every direction",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9be96ad0-72f7-4955-98d2-0aecb29dd575.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -70,15 +133,6 @@
    "published": "2027-01-02T05:00:10.000Z",
    "description": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F513837f9-2e80-4b33-9b23-f718017b569f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-   "tags": []
-  },
-  {
-   "id": "b7d2e8a5-a02a-42ac-a1dd-1584455cd311",
-   "title": "Trump pins legacy on revival of Iran war",
-   "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
-   "published": "2027-01-02T04:08:13.000Z",
-   "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -255,12 +309,25 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html",
+   "title": "John Kerry: We Have Weakened Our Position in the World",
+   "link": "https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html",
+   "published": "2027-01-02T19:05:34.000Z",
+   "description": "America is turning friends into adversaries and adversaries into friends.",
+   "image": "https://static01.nyt.com/images/2027/01/02/opinion/02Kerry-Photo-Illo-centcom-AP/02Kerry-Photo-Illo-centcom-AP-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "War and Armed Conflicts",
+    "US-Cuba Conflict (2026- )"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
    "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
    "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-   "published": "2027-01-02T13:20:23.000Z",
-   "description": "Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.",
-   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg",
+   "published": "2027-01-02T18:42:11.000Z",
+   "description": "Iranians woke up to explosions early Saturday, as sites across the country were attacked by the United States and Israel.",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X-v3.jpg",
    "tags": [
     "US and Israeli Attack on Iran (2026)",
     "Iran",
@@ -269,9 +336,9 @@
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html",
-   "title": "A Public School Fight Pitting Boomers Against Young Families",
+   "title": "Angry Retirees, Empty Classrooms and the Future of Low Birthrates",
    "link": "https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html",
-   "published": "2027-01-02T12:00:12.000Z",
+   "published": "2027-01-02T14:47:22.000Z",
    "description": "The conversation about closing schools should start with the needs of children.",
    "image": "https://static01.nyt.com/images/2027/01/03/multimedia/02grose99-zjtp/02grose99-zjtp-mediumSquareAt3X.jpg",
    "tags": [
@@ -387,9 +454,9 @@
    "description": "The system can hold vast amounts, and what it cannot is channeled to the aquifer.",
    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-dams-ghbv/01calif-storms-live-dams-ghbv-mediumSquareAt3X.jpg",
    "tags": [
-    "Floods",
-    "Levees and Dams",
-    "Infrastructure (Public Works)"
+    "Los Angeles (Calif)",
+    "Rain",
+    "Floods"
    ]
   },
   {
@@ -438,9 +505,9 @@
    "description": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
    "tags": [
-    "United States Politics and Government",
     "US and Israeli Attack on Iran (2026)",
-    "US-Cuba Conflict (2026- )"
+    "US-Cuba Conflict (2026- )",
+    "Democratic Party"
    ]
   },
   {
@@ -519,6 +586,19 @@
     "Fires and Firefighters",
     "Explosions (Accidental)",
     "Bellevue Hospital Center"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "published": "2027-01-01T21:45:26.000Z",
+   "description": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+   "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
+   "tags": [
+    "Movies",
+    "Box Office Sales",
+    "AMC Entertainment Holding Inc"
    ]
   },
   {
@@ -911,16 +991,276 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/sport/live/2027/jan/02/pdc-world-darts-semi-finals-ross-smith-v-ryan-joyce-luke-littler-v-luke-humphries-live",
+   "title": "PDC world darts semi-finals: Ross Smith v Ryan Joyce, Luke Littler v Luke Humphries – live",
+   "link": "https://www.theguardian.com/sport/live/2027/jan/02/pdc-world-darts-semi-finals-ross-smith-v-ryan-joyce-luke-littler-v-luke-humphries-live",
+   "published": "2027-01-02T19:01:49.000Z",
+   "description": "Darts updates from 7.30pm GMT: first to six setsBeau Greaves on becoming a trailblazer | Mail RobTournament averages1. Luke Littler (102.88)4. Luke Humphries (100.58)6. Ross Smith (100.20)46. Ryan Joyce (92.71)7.45pm Ross Smith (7) v Ryan Joyce (27)9...",
+   "image": "https://i.guim.co.uk/img/media/3c11ac2df23b98953ce1052958cafe90186c027c/81_0_3648_2918/master/3648.jpg?width=140&quality=85&auto=format&fit=max&s=96e90cef2c974a81f977c9b9db505c20",
+   "tags": [
+    "PDC World Darts Championship",
+    "Darts",
+    "Luke Littler"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live",
+   "title": "Bournemouth v Aston Villa: Premier League – live",
+   "link": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live",
+   "published": "2027-01-02T19:01:17.000Z",
+   "description": "Premier League news from the 5.30pm GMT kick-offLive scores | Table | Follow us on Instagram | Mail AlexMarco Rose is asked about Eli Junior Kroupi’s absence on Sky. “I think it’s everywhere and always about the club and the team – and everyone has t...",
+   "image": "https://i.guim.co.uk/img/media/89880bea9be1e3d2d5b80bb36d8565a664153516/468_146_2682_2145/master/2682.jpg?width=140&quality=85&auto=format&fit=max&s=02a6bae0945095ca913e4b569ff10eb4",
+   "tags": [
+    "Premier League",
+    "Bournemouth",
+    "Aston Villa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/lifeandstyle/2027/jan/03/the-moment-i-knew-thinking-of-her-during-a-dust-storm-this-incredible-warmth-ran-through-me",
+   "title": "The moment I knew: Thinking of her, during a dust storm, this incredible warmth ran through me",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/03/the-moment-i-knew-thinking-of-her-during-a-dust-storm-this-incredible-warmth-ran-through-me",
+   "published": "2027-01-02T19:00:05.000Z",
+   "description": "On their first date, Alex and Alison shared a passionate kiss. Two weeks later, he was smittenFind more stories from the moment I knew seriesI emigrated from the UK to Australia in 1977, and by 2009 I was twice divorced and experimenting, quite unsuc...",
+   "image": "https://i.guim.co.uk/img/media/2488419c80c3ac6ae51a2a689b6d34db7e8d7639/1150_859_2977_2381/master/2977.jpg?width=140&quality=85&auto=format&fit=max&s=1a8b70044f495e99315e769fd9addc78",
+   "tags": [
+    "Relationships",
+    "Australian lifestyle",
+    "Life and style"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+   "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "published": "2027-01-02T13:16:00.000Z",
-   "description": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is availableFull report: US-Israeli airstrikes provoke retaliation by IranAnalysis: Trump lashes out with madness and fireWhat we know so far about the latest strikesIncoming U...",
-   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
+   "published": "2027-01-02T18:57:55.000Z",
+   "description": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ IranFull report: Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrikesWhy have the US and Israel launched fresh...",
+   "image": "https://i.guim.co.uk/img/media/755ef0b99a6ce951cddf20d631ef20aede8c9776/274_0_4394_3515/master/4394.jpg?width=140&quality=85&auto=format&fit=max&s=6af61f3ebbc7de81150b02309ab9f6b6",
    "tags": [
     "US-Israel war on Iran",
     "World news",
     "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/world-abandoned-iranians-trapped-between-repression-and-foreign-bombs",
+   "title": "‘The world has abandoned us’: Iranians trapped between repression and foreign bombs",
+   "link": "https://www.theguardian.com/world/2027/jan/02/world-abandoned-iranians-trapped-between-repression-and-foreign-bombs",
+   "published": "2027-01-02T18:39:56.000Z",
+   "description": "Residents left terrified of more powerful missle attacks and fearful of increasing government controlOn the first night of 2027 many Iranians never went to bed, staying up to track worrying omens of war spreading across news websites and closed Teleg...",
+   "image": "https://i.guim.co.uk/img/media/4f824971f509232155e6b8d3b558f93e3d250f2b/687_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=e339e203d2e13795ffa52d4e69583323",
+   "tags": [
+    "US-Israel war on Iran",
+    "World news",
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report",
+   "title": "Nottingham Forest hold on despite Delap red to pile pressure on Fulham’s Arbeloa",
+   "link": "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report",
+   "published": "2027-01-02T17:29:53.000Z",
+   "description": "Neco Williams’s second-half winner clinched Nottingham Forest’s home win against Fulham and cranked up the pressure on Álvaro Arbeloa. Williams pounced on a mistake by Antonee Robinson to lash home the only goal in the 73rd minute to give Forest thei...",
+   "image": "https://i.guim.co.uk/img/media/e095e11418dadac2ec4b2f07e66020e877ad8bc3/403_0_3255_2604/master/3255.jpg?width=140&quality=85&auto=format&fit=max&s=e62bf1d42b4d6e5502fe873e97b63252",
+   "tags": [
+    "Premier League",
+    "Nottingham Forest",
+    "Fulham"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report",
+   "title": "Disasi’s last-gasp equaliser saves Crystal Palace in dramatic 4-4 draw at Brentford",
+   "link": "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report",
+   "published": "2027-01-02T17:11:19.000Z",
+   "description": "New year, old haunts for Thomas Frank. Familiar Crystal Palace failings, though when Axel Disasi, in the 99th minute, scored his equaliser, there was redemption for the defender culpable for two preventable Brentford goals.In coming back from 4-2 dow...",
+   "image": "https://i.guim.co.uk/img/media/ab956a6677fff1ce72752d293e66602de65f6081/298_104_3176_2541/master/3176.jpg?width=140&quality=85&auto=format&fit=max&s=6a81972939da46fc99e161b960a7909a",
+   "tags": [
+    "Premier League",
+    "Brentford",
+    "Crystal Palace"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+   "title": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+   "link": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+   "published": "2027-01-02T17:10:05.000Z",
+   "description": "Frank Lampard did his best to remain upbeat after an encouraging Coventry display, but there was no disguising his despair in the face of a gut-wrenching late defeat. Another telling contribution from Trey Nyoni, plus a 91st-minute winner from Alexis...",
+   "image": "https://i.guim.co.uk/img/media/5bdd9b61b398f988ab8130c2acd6bb1ed305f6e1/226_257_2289_1832/master/2289.jpg?width=140&quality=85&auto=format&fit=max&s=c514babd38478a00d28f00c3b9313848",
+   "tags": [
+    "Premier League",
+    "Liverpool",
+    "Coventry City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/sunderland-hull-premier-league-match-report",
+   "title": "Hull return to winning ways after Ajayi header deflates struggling Sunderland",
+   "link": "https://www.theguardian.com/football/2027/jan/02/sunderland-hull-premier-league-match-report",
+   "published": "2027-01-02T17:08:50.000Z",
+   "description": "Sunderland’s season is turning into an unwanted game of snakes and ladders.If a Boxing Day win at Everton bolstered Wearside hopes of escaping a relegation skirmish, Wednesday’s defeat at Manchester United, and now this reverse against Hull, have put...",
+   "image": "https://i.guim.co.uk/img/media/453eea0992c1f7fd2d6456de6703b7807aa88182/109_72_1776_1421/master/1776.jpg?width=140&quality=85&auto=format&fit=max&s=bf8f0eabad5a7347a7d3c99c14492a06",
+   "tags": [
+    "Premier League",
+    "Sunderland",
+    "Hull City"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+   "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+   "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+   "published": "2027-01-02T17:07:59.000Z",
+   "description": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and BahrainUS-Israel attacks on Iran – latest updatesA huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight count...",
+   "image": "https://i.guim.co.uk/img/media/4489f8e9fc0ed675d40b0bfcaa7f394b8658754e/716_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=2915aaa6e520cd452f9e6fc0bb0f0820",
+   "tags": [
+    "US-Israel war on Iran",
+    "US news",
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report",
+   "title": "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on",
+   "link": "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report",
+   "published": "2027-01-02T17:06:46.000Z",
+   "description": "Arsenal might be seven points clear of Brighton at the top of the Premier League but not everything is rosy in Mikel Arteta’s garden. After being booed off at half-time following a lacklustre first-half performance against the Premier League’s bottom...",
+   "image": "https://i.guim.co.uk/img/media/5058b1811d24f8afdeebf85f73af5fa175de6a79/222_72_2380_1904/master/2380.jpg?width=140&quality=85&auto=format&fit=max&s=259ae2fbf3a96c2ee3d2fcfd086896d8",
+   "tags": [
+    "Premier League",
+    "Arsenal",
+    "Ipswich Town"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+   "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+   "link": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+   "published": "2027-01-02T16:53:06.000Z",
+   "description": "Moscow accuses US and Israel of aggression, China condemns strikes and other global leaders appeal for end to escalationUS and Israel attack Iran – latest updatesWorld leaders have reacted to the US-Israeli strikes on Iran by urging all parties to ex...",
+   "image": "https://i.guim.co.uk/img/media/15f97d2b7b43aa47aa09452e9e24ee71a76836a1/389_0_4417_3532/master/4417.jpg?width=140&quality=85&auto=format&fit=max&s=cfed9056beb18916c87132e41ff0935e",
+   "tags": [
+    "US-Israel war on Iran",
+    "Iran",
+    "Middle East and north Africa"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/02/trump-bombs-iran-gangster-president",
+   "title": "As Trump bombs Iran, there are ways to stop this gangster president. We must now try | Simon Tisdall",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/trump-bombs-iran-gangster-president",
+   "published": "2027-01-02T16:23:12.000Z",
+   "description": "Forget the old checks and balances, it is obvious they don’t work. Time now to fight tough – and dirtyUS-Israel attacks on Iran – latest updatesIt’s hard to take down a gangster. Al Capone, the legendary Chicago hoodlum, was never charged over the no...",
+   "image": "https://i.guim.co.uk/img/media/57c949f9b549c343adc0520db2c0958da2329b1b/2270_1556_4585_3668/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=0946a4cad66f6da271509c44316920f3",
+   "tags": [
+    "Donald Trump",
+    "Trump administration",
+    "US-Israel war on Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
+   "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran",
+   "link": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
+   "published": "2027-01-02T16:10:06.000Z",
+   "description": "Representative Ro Khanna and representative-elect Angela Gonzales-Torres say they will work with other DemocratsMiddle East crisis – latest updatesWhat next for Cuba’s government and could Trump’s attack backfire? What you need to knowTwo Democrats h...",
+   "image": "https://i.guim.co.uk/img/media/e10a8437fe1b757f98d9872b1860d3d3e650ed28/334_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=bb0dcf5292543e38bb28bd674e86e61e",
+   "tags": [
+    "US-Israel war on Iran",
+    "Democrats",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+   "title": "California storm washes away roads and floods homes as river levees fail",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+   "published": "2027-01-02T15:53:22.000Z",
+   "description": "Victorville residents affected by flooding from Mojave River while officials in Hesperia urge people to shelter in placeRoads were washed away and homes were inundated in the California town of Victorville after levees failed along the Mojave River i...",
+   "image": "https://i.guim.co.uk/img/media/3941a63722a810f143a631908d7fa7a081652fce/0_0_7198_5760/master/7198.jpg?width=140&quality=85&auto=format&fit=max&s=6d0f445acc4b8bc9ce472c1ce8caf2e8",
+   "tags": [
+    "California",
+    "Flooding",
+    "Extreme weather"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/02/van-gogh-starry-night-red-paint",
+   "title": "Van Gogh’s Starry Night splashed with paint by man protesting US military aid to Israel",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/van-gogh-starry-night-red-paint",
+   "published": "2027-01-02T15:01:58.000Z",
+   "description": "Officials at New York’s Museum of Modern Art say painting’s condition is unchanged but still pulled it from viewingVincent van Gogh’s The Starry Night was temporarily pulled from viewing at the Museum of Modern of Art (Moma) in New York City on Frida...",
+   "image": "https://i.guim.co.uk/img/media/64e5710a7b182648c6e2e65f1433cd71efb5d524/828_0_4172_3337/master/4172.jpg?width=140&quality=85&auto=format&fit=max&s=3644e47e5d37bd1b1439682c37aea763",
+   "tags": [
+    "New York",
+    "Vincent van Gogh",
+    "US crime"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/02/root-smith-harry-brook-south-africa-pace-attack-england-third-test-cricket",
+   "title": "Root shrugs off Smith’s jibes that Brook is ‘scared’ of South Africa pace attack",
+   "link": "https://www.theguardian.com/sport/2027/jan/02/root-smith-harry-brook-south-africa-pace-attack-england-third-test-cricket",
+   "published": "2027-01-02T14:56:24.000Z",
+   "description": "Captain denies Rabada and Nortje intimidate batterEngland will reveal team and batting order at tossJoe Root has defended Harry Brook after the former South Africa captain Graeme Smith said he was “copping out and scared” of fast bowling. The England...",
+   "image": "https://i.guim.co.uk/img/media/c05f8587d4315632b984cd7a71c771f8c2dcfd7a/828_260_4351_3480/master/4351.jpg?width=140&quality=85&auto=format&fit=max&s=e344c1425cd54a0b311bb3e7b626dcd2",
+   "tags": [
+    "England in South Africa 2026-27",
+    "England cricket team",
+    "Harry Brook"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/football/2027/jan/02/brighton-manchester-united-premier-league-match-report",
+   "title": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+   "link": "https://www.theguardian.com/football/2027/jan/02/brighton-manchester-united-premier-league-match-report",
+   "published": "2027-01-02T14:43:07.000Z",
+   "description": "Manchester United have no cure for their travel sickness. They continue to labour under the worst away record in the Premier League. They remain the only team without a win on the road. And the first thing to say about this latest setback was that it...",
+   "image": "https://i.guim.co.uk/img/media/9acd50e946547681efa4e633f8a06f32da0e55aa/244_73_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=8a24a9fd5852cf1da11b33bc2ab062dd",
+   "tags": [
+    "Premier League",
+    "Brighton & Hove Albion",
+    "Manchester United"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
+   "title": "Crackdown on employers short-changing UK workers over holiday pay",
+   "link": "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
+   "published": "2027-01-02T14:00:51.000Z",
+   "description": "Move by the new Fair Work Agency comes after questions raised over treatment of agency staffThe UK’s new Fair Work Agency is launching a 2027 assault on employers suspected of withholding holiday pay, in an attempt to limit the apparent short-changin...",
+   "image": "https://i.guim.co.uk/img/media/4a0b9be8a8b49ebc98148eb28251ede1de4c31fb/431_0_4289_3433/master/4289.jpg?width=140&quality=85&auto=format&fit=max&s=1648088e43620fe8feeb4a48b07207ef",
+   "tags": [
+    "Business",
+    "Employment law",
+    "UK news"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
+   "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+   "link": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
+   "published": "2027-01-02T14:00:50.000Z",
+   "description": "From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian journalist Michael Safi spends an afternoon at the Double Six...",
+   "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+   "tags": [
+    "AI (artificial intelligence)",
+    "Computing",
+    "Chatbots"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
+   "title": "The Inaugural Patriarchy awards: my roundup of the heroes, horrors (and a horse) to watch out for in 2027 | Arwa Mahdawi",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
+   "published": "2027-01-02T14:00:50.000Z",
+   "description": "Obviously I’ve got to give Trump an award here. It would be disrespectful not toAs you will have heard, the extremely distinguished, not-at-all dodgy, Fifa peace prize seems to have come to an untimely end. There is a strong possibility Donald Trump ...",
+   "image": "https://i.guim.co.uk/img/media/ac11646e73271de1141b94f774cdc1412dd30a22/0_0_4518_3614/master/4518.jpg?width=140&quality=85&auto=format&fit=max&s=d283f0cbd501133c8e15c9d1d4a7ec3d",
+   "tags": [
+    "US news",
+    "Donald Trump",
+    "Trump administration"
    ]
   },
   {
@@ -1606,6 +1946,19 @@
     "Tennis",
     "Emma Raducanu",
     "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "published": "2027-01-02T02:24:40.000Z",
+   "description": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rantUS and Israel attack Iran – latest updatesThey used to call it the madman theory of diplo...",
+   "image": "https://i.guim.co.uk/img/media/343eab5122426444776ebaf9020a2fed70aa877d/500_0_3056_2445/master/3056.jpg?width=140&quality=85&auto=format&fit=max&s=11b73421ab16798e920868a15471db2a",
+   "tags": [
+    "Donald Trump",
+    "US-Israel war on Iran",
+    "Iran"
    ]
   },
   {
@@ -2733,6 +3086,16 @@
   }
  ],
  "https://www.economist.com/latest/rss.xml": [
+  {
+   "id": "e79e5b58-557c-4cd1-9317-e8401bfe5388",
+   "title": "Fresh strikes against Iran will achieve little",
+   "link": "https://www.economist.com/middle-east-and-africa/2027/01/02/fresh-strikes-against-iran-will-achieve-little",
+   "published": "2027-01-02T13:29:38.000Z",
+   "description": "America and Israel’s latest war looks as ill conceived as their previous one",
+   "tags": [
+    "Middle East and Africa"
+   ]
+  },
   {
    "id": "01626061-3a02-457a-a10d-6c4e80d33415",
    "title": "The man behind the covers",
