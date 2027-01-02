@@ -1,12 +1,66 @@
 {
  "https://www.ft.com/rss/home": [
   {
+   "id": "bffc22de-4530-4c97-9213-6dac391d81a5",
+   "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+   "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:21.000Z",
+   "description": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8cff07b8-a5df-4f33-8457-429a5c37078b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f",
+   "title": "Penguin Random House owner targets AI earnings boost",
+   "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:20.000Z",
+   "description": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4a376358-e2d8-4d87-931c-9c8a72f04f2b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "c063dd3b-804a-4a0e-bfba-290677cf3e12",
+   "title": "Western brands confront new reality in China",
+   "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:10.000Z",
+   "description": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff2f4ea20-b9bf-46a4-9a05-8318138691cb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "cdfa4334-6bc9-40e4-bce1-748165357bf0",
+   "title": "Brussels set to shake up EU copyright laws for the age of AI",
+   "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:10.000Z",
+   "description": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F513837f9-2e80-4b33-9b23-f718017b569f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "b7d2e8a5-a02a-42ac-a1dd-1584455cd311",
+   "title": "Trump pins legacy on revival of Iran war",
+   "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "published": "2027-01-02T04:08:13.000Z",
+   "description": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
+   "id": "6bc16f2a-7ec0-4594-aae4-815ec422362e",
+   "title": "Congress vs Trump",
+   "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+   "published": "2027-01-02T03:53:24.000Z",
+   "description": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F88cfee0c-be83-4e6f-adc3-7e21b27a13a7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "tags": []
+  },
+  {
    "id": "374f9b50-d1ec-422e-ad4b-47c06352010b",
-   "title": "US launches new strikes on Iran",
+   "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
    "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
    "published": "2027-01-01T23:14:46.000Z",
-   "description": "Donald Trump says Washington has launched missile, aerial and drone attacks",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdcbd4c28-51fb-437c-abf0-f3bac2a7cf0c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+   "description": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9acb193a-d5d4-4c9a-b096-efcbbbfb4181.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
    "tags": []
   },
   {
@@ -156,6 +210,96 @@
  ],
  "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": [
   {
+   "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "published": "2027-01-02T05:03:33.000Z",
+   "description": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg",
+   "tags": [
+    "US and Israeli Attack on Iran (2026)",
+    "United States International Relations",
+    "United States Politics and Government"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "title": "The Los Angeles Flood Control System Confronts a Deluge",
+   "link": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "published": "2027-01-02T03:45:05.000Z",
+   "description": "The system can hold vast amounts, and what it cannot is channeled to the aquifer.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-dams-ghbv/01calif-storms-live-dams-ghbv-mediumSquareAt3X.jpg",
+   "tags": [
+    "Floods",
+    "Levees and Dams",
+    "Infrastructure (Public Works)"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "title": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+   "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "published": "2027-01-02T03:38:48.000Z",
+   "description": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.",
+   "tags": [
+    "Computers and the Internet",
+    "Desktop Computers",
+    "Nineteen Hundred Sixties"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "published": "2027-01-02T03:37:19.000Z",
+   "description": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "US and Israeli Attack on Iran (2026)",
+    "United States International Relations"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "published": "2027-01-02T03:13:26.000Z",
+   "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+   "tags": [
+    "Aviation Accidents, Safety and Disasters",
+    "Fort Lauderdale (Fla)",
+    "Florida"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "link": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "published": "2027-01-02T02:56:43.000Z",
+   "description": "After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/01calif-storms-live-altadena1/01calif-storms-live-altadena1-mediumSquareAt3X.jpg",
+   "tags": [
+    "Southern California Wildfires (Jan 2025)",
+    "Rain",
+    "Disasters and Emergencies"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "published": "2027-01-02T02:39:09.000Z",
+   "description": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
+   "tags": [
+    "United States Politics and Government",
+    "US and Israeli Attack on Iran (2026)",
+    "US-Cuba Conflict (2026- )"
+   ]
+  },
+  {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
    "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
@@ -166,19 +310,6 @@
     "Iran",
     "Trump, Donald J",
     "War and Armed Conflicts"
-   ]
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-   "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "published": "2027-01-01T23:59:15.000Z",
-   "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
-   "tags": [
-    "Aviation Accidents, Safety and Disasters",
-    "Fort Lauderdale (Fla)",
-    "Florida"
    ]
   },
   {
@@ -250,13 +381,25 @@
    "id": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
    "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-   "published": "2027-01-01T21:28:26.000Z",
+   "published": "2027-01-01T21:28:27.000Z",
    "description": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
    "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
    "tags": [
     "International Trade and World Market",
     "Customs (Tariff)",
     "Factories and Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+   "title": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+   "link": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+   "published": "2027-01-01T20:49:56.000Z",
+   "description": "Banning Chinese E.V.s will put Detroit further behind the curve.",
+   "tags": [
+    "Electric and Hybrid Vehicles",
+    "Automobiles",
+    "China"
    ]
   },
   {
@@ -624,6 +767,84 @@
  ],
  "https://www.theguardian.com/international/rss": [
   {
+   "id": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "published": "2027-01-02T05:35:38.000Z",
+   "description": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of HormuzUS and Israel launch airstrikes against Iran as Trump issues new threatWhat w...",
+   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+   "tags": [
+    "US-Israel war on Iran",
+    "World news",
+    "Iran"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
+   "title": "‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe",
+   "link": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
+   "published": "2027-01-02T05:00:39.000Z",
+   "description": "With France, Germany, Spain and others on rightward paths, prospect of a markedly less friendly continent feels existential for KyivLooming over Kyiv and the Dnipro River, the Ukrainian Motherland monument stands 102 metres (335ft) tall. The stainles...",
+   "image": "https://i.guim.co.uk/img/media/a80a6e3dee99005cdcbe3f6a8b4d078ee50913bb/777_461_2859_2288/master/2859.jpg?width=140&quality=85&auto=format&fit=max&s=6585720f1f4a793e178922ee236cd8f7",
+   "tags": [
+    "Ukraine",
+    "The far right",
+    "Russia"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/china-boom-weight-loss-camps",
+   "title": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps?",
+   "link": "https://www.theguardian.com/world/2027/jan/02/china-boom-weight-loss-camps",
+   "published": "2027-01-02T05:00:39.000Z",
+   "description": "With soaring obesity, an estimated 1,000 companies across the country are offering residential packages Sweat dripping from his brow in the increasingly muggy hall, Zeng Zhiqiang doesn’t miss a beat. He squats, he jumps, he jogs, all while shouting e...",
+   "image": "https://i.guim.co.uk/img/media/a077f2af3cfb7d61b178368cc362e08a4147c252/78_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=3500c9b345ec5c5036726bdcb0b7f882",
+   "tags": [
+    "China",
+    "Obesity",
+    "Fitness"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+   "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+   "published": "2027-01-02T05:00:39.000Z",
+   "description": "The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my adviceFrom the White House through the Foreign Office to the European Commission, there is an atmosphere of gloomy resignatio...",
+   "image": "https://i.guim.co.uk/img/media/fe9d0f677b17936af8c52e3656e9b75eb5dfa5ba/21_0_3156_2525/master/3156.jpg?width=140&quality=85&auto=format&fit=max&s=969d7d50274a29660c376808e6eb1d7a",
+   "tags": [
+    "Foreign policy",
+    "Andy Burnham",
+    "Emmanuel Macron"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+   "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+   "link": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+   "published": "2027-01-02T03:59:28.000Z",
+   "description": "Raducanu beats Diane Parry in her first match for six monthsGreat Britain get off to winning start against France in SydneyDeep into her first set of competitive tennis match in six months, Emma Raducanu found herself flitting from side-to-side in de...",
+   "image": "https://i.guim.co.uk/img/media/b314c75fff14d1d77d74d04db3b5ba0e480a08a3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d2abfa2d8c44dc76f6112895e754dca2",
+   "tags": [
+    "Tennis",
+    "Emma Raducanu",
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+   "title": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+   "link": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+   "published": "2027-01-02T00:10:33.000Z",
+   "description": "Once symbols of postwar optimism, the austere aesthetic evolved in New Zealand with the use of local materialsWhile working in London in the early 1950s, architect Sir Miles Warren was inspired by the fledgling “new brutalism” movement. He returned t...",
+   "image": "https://i.guim.co.uk/img/media/bbc419aa2a959cbe370a5901923e6c775a7482a2/0_45_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=e46d44201d842fb38e33f9ac5654620f",
+   "tags": [
+    "New Zealand",
+    "Architecture",
+    "Design"
+   ]
+  },
+  {
    "id": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
    "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
@@ -671,6 +892,7 @@
    "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=140&quality=85&auto=format&fit=max&s=05a87d6c24b35a5c4773fc69836243c5",
    "tags": [
     "New York",
+    "Zohran Mamdani",
     "US news"
    ]
   },
@@ -906,6 +1128,19 @@
     "AI (artificial intelligence)",
     "Technology",
     "Computing"
+   ]
+  },
+  {
+   "id": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "title": "Inside the lobbying war over the US AI laws",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "published": "2027-01-01T15:00:22.000Z",
+   "description": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers sayThe billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will ...",
+   "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
+   "tags": [
+    "Technology",
+    "US politics",
+    "US news"
    ]
   },
   {
